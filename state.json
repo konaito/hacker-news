@@ -1,71 +1,7 @@
 {
   "version": 1,
-  "completed_at": "2026-12-02T03:35:38.898260+00:00",
+  "completed_at": "2026-12-02T04:27:05.274853+00:00",
   "candidates": [
-    {
-      "title": "イオングループ一部Webサイト不正アクセス(414件)",
-      "url": "https://scan.netsecurity.ne.jp/article/2026/11/19/56836.html",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "今回は再検索せず。ScanNetSecurity単独報道のまま持越し。"
-    },
-    {
-      "title": "Royal Thai Air Force・KFCへのGentlemenの主張",
-      "url": "https://www.derp.ca/ransomware/thegentlemen/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "再調査せず。攻撃者の主張のみで未検証。持越し。"
-    },
-    {
-      "title": "Domino's利用者アカウントへの不正ログイン",
-      "url": "https://www.malwarebytes.com/blog/news/2026/10/dominos-customers-targeted-in-credential-stuffing-attacks",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "時間配分上、本文再確認できず。持越し。"
-    },
-    {
-      "title": "hsc.mb.caに対するINC Ransomの公開主張",
-      "url": "https://www.ransomlook.io/group/inc%20ransom",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "再調査せず。攻撃者の主張のみ。持越し。"
-    },
-    {
-      "title": "BigIDに対するThe Gentlemenの公開主張",
-      "url": "https://www.ransomlook.io/group/the%20gentlemen",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "再調査せず。攻撃者の主張のみ。持越し。"
-    },
-    {
-      "title": "コーセー 店頭体験レッスン予約システムで個人情報流出",
-      "url": "https://www.security-next.com/category/news/#kose",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "今回の一覧(security-next.comトップ)にも該当記事は見当たらず、公式・報道未確認。持越し。"
-    },
-    {
-      "title": "債権回収事業者への不正アクセスで地銀の個人情報漏えい",
-      "url": "https://scan.netsecurity.ne.jp/article/2026/11/24/56871.html",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "今回は再調査せず。前回同様、一次情報と独立2媒体目が未確認。持越し。"
-    },
-    {
-      "title": "FWD navi 不正アクセス(最大9,000件閲覧可能)",
-      "url": "https://scan.netsecurity.ne.jp/article/2026/11/24/56875.html",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "今回は再調査せず。一次情報と独立2媒体目が未確認。持越し。"
-    },
     {
       "title": "West Virginia Legislature サイバーインシデント",
       "url": "https://therecord.media/west-virginia-legislature-cyberattack",
@@ -827,60 +763,188 @@
       "reason": "一覧の見出しで発見したのみで本文は未読。既存レコードとの照合・出典本文確認は次回以降。未公開。"
     },
     {
-      "title": "エポスカード等のKARTE不正アクセス(既存karte-plaid-2026との関係未照合)",
-      "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html",
-      "priority": "normal",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しで発見したのみで本文は未読。既存レコードとの照合・出典本文確認は次回以降。未公開。"
-    },
-    {
-      "title": "RAGTAG Online不正アクセス 延べ約120万件流出の可能性",
-      "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html",
-      "priority": "normal",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しで発見したのみで本文は未読。既存レコードとの照合・出典本文確認は次回以降。未公開。"
-    },
-    {
-      "title": "モスのネット注文 不正アクセス 最大10万件",
-      "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html",
-      "priority": "normal",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しで発見したのみで本文は未読。既存レコードとの照合・出典本文確認は次回以降。未公開。"
-    },
-    {
-      "title": "ミツカン コミュニティサイト情報改ざん・流出",
-      "url": "https://www.security-next.com/193576",
-      "priority": "normal",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しで発見したのみで本文は未読。既存レコードとの照合・出典本文確認は次回以降。未公開。"
-    },
-    {
-      "title": "NHK文化センター サイバー攻撃で受講者情報流出",
-      "url": "https://www.security-next.com/193565",
-      "priority": "normal",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しで発見したのみで本文は未読。既存レコードとの照合・出典本文確認は次回以降。未公開。"
-    },
-    {
-      "title": "内閣府 MS365 15アカウント不正アクセス",
-      "url": "https://www.security-next.com/193490",
-      "priority": "normal",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しで発見したのみで本文は未読。既存レコードとの照合・出典本文確認は次回以降。未公開。"
-    },
-    {
       "title": "Turnitin 11/30続報",
       "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
       "priority": "high",
       "decision": "deferred",
       "incident_id": null,
       "reason": "BleepingComputer本文を読了し既存の持越し候補(Turnitin)の続報として確認。一次の書簡は403、独立した他媒体なし。未公開。"
+    },
+    {
+      "title": "みずほ銀行の一部顧客情報が漏えい(KARTE)",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56940.html",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "ScanNetSecurity本文は確認(管理番号最大33,224件)。公式PDFはHTTP403で本文未確認、独立2媒体目もなく掲載せず持越し。"
+    },
+    {
+      "title": "モスのネット注文 最大10万件漏えいの可能性",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。本文・公式未確認で時間不足のため持越し。"
+    },
+    {
+      "title": "RAGTAG Online 不正アクセスで延べ約120万件流出の可能性",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。本文・公式未確認で時間不足のため持越し。"
+    },
+    {
+      "title": "テリロジーサービスウェア CloudTriage 不正アクセス",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56941.html",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。本文・公式未確認のため持越し。"
+    },
+    {
+      "title": "NHK文化センター サイバー攻撃で受講者の個人情報が流出",
+      "url": "https://www.security-next.com/193565",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。本文・公式未確認のため持越し。"
+    },
+    {
+      "title": "ミツカン コミュニティサイトで登録情報の改ざんや情報流出",
+      "url": "https://www.security-next.com/193576",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。本文・公式未確認のため持越し。"
+    },
+    {
+      "title": "内閣府 15件のMS 365アカウントに不正アクセス",
+      "url": "https://www.security-next.com/193490",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。本文・公式未確認のため持越し。"
+    },
+    {
+      "title": "リサーチパネル 不正アクセス",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56938.html",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。本文未確認のため持越し。"
+    },
+    {
+      "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+      "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。本文未確認のため持越し。"
+    },
+    {
+      "title": "Cyberattack on British government (DWP) was AI-enabled, PM says",
+      "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。AI関与は本文未確認で分類しない。持越し。"
+    },
+    {
+      "title": "SAT administrator College Board breached in AI-assisted attack",
+      "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。本文・一次情報未確認のため持越し。"
+    },
+    {
+      "title": "pCloud says hackers accessed encrypted password manager data",
+      "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。本文・一次情報未確認のため持越し。"
+    },
+    {
+      "title": "Boston Scientific data breach exposes 177,000 people",
+      "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。本文・一次情報未確認のため持越し。"
+    },
+    {
+      "title": "easyDNS data breach impacts customer information",
+      "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧で発見のみ。本文未確認のため持越し。"
+    },
+    {
+      "title": "イオングループ一部Webサイト不正アクセス(414件)",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/19/56836.html",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "再検索。ScanNetSecurityとrocket-boys等の要約のみで、イオン公式本文は取得できず。一次情報・独立2媒体目未確認のため持越し。"
+    },
+    {
+      "title": "債権回収事業者への不正アクセスで地銀の個人情報漏えい",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/24/56871.html",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "再検索したが該当事案の一次情報・追加報道は見つからず。持越し。"
+    },
+    {
+      "title": "FWD navi 不正アクセス(最大9,000件閲覧可能)",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/24/56875.html",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "再検索。FWD生命の公式本文は取得できず、二次的なブログ要約のみ。独立2媒体目未確認のため持越し。"
+    },
+    {
+      "title": "Royal Thai Air Force・KFCへのGentlemenの主張",
+      "url": "https://www.derp.ca/ransomware/thegentlemen/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "再検索。脅威インテル記事や攻撃者主張のみで被害組織の確認なし。未検証のまま持越し。"
+    },
+    {
+      "title": "Domino's利用者アカウントへの不正ログイン",
+      "url": "https://www.malwarebytes.com/blog/news/2026/10/dominos-customers-targeted-in-credential-stuffing-attacks",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "再検索。2026年の出典はMalwarebytesのみ(検索結果要約)で、本文の再確認と独立2媒体目は未了。持越し。"
+    },
+    {
+      "title": "hsc.mb.caに対するINC Ransomの公開主張",
+      "url": "https://www.ransomlook.io/group/inc%20ransom",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "再検索。INCとの関連を示す報道・公式発表は見つからず。攻撃者主張のみで持越し。"
+    },
+    {
+      "title": "BigIDに対するThe Gentlemenの公開主張",
+      "url": "https://www.ransomlook.io/group/the%20gentlemen",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "再検索。SOCRadarの記述のみでBigIDの声明なし。攻撃者主張のみで持越し。"
+    },
+    {
+      "title": "コーセー 店頭体験レッスン予約システムで個人情報流出",
+      "url": "https://www.security-next.com/category/news/#kose",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "再検索およびSecurity NEXT一覧(11/27-12/02)でも該当記事・公式発表は見当たらず。持越し。"
     },
     {
       "title": "内部サーバー侵害と過去の取引文書流出に関する続報を検証中",
@@ -976,17 +1040,17 @@
     "kenya-brs-2026": "2026-12-02T03:35:16.901397+00:00",
     "https://www.security-next.com/190739": "2026-11-27T09:07:31Z",
     "andover-town-schools-2026": "2026-12-02T03:35:16.901397+00:00",
-    "https://www.malwarebytes.com/blog/news/2026/10/dominos-customers-targeted-in-credential-stuffing-attacks": "2026-11-26T22:21:02Z",
+    "https://www.malwarebytes.com/blog/news/2026/10/dominos-customers-targeted-in-credential-stuffing-attacks": "2026-12-02T04:26:41.627923+00:00",
     "https://s-que.net/news/20261008/": "2026-11-27T23:28:13+00:00",
     "rhyne-industrial-company-2023": "2026-11-26T21:57:15.243074+00:00",
     "https://securityarsenal.com/blog/black-x-ransomware-gang-3-new-leak-site-claims-spanning-finance-tech-and-healthcare-targeting-analysis-and-detection-rules": "2026-11-27T05:03:29.751886+00:00",
     "https://www.vallanx.com/cyber-threat-monitor?pageb=53": "2026-11-27T05:03:29.751886+00:00",
-    "https://www.ransomlook.io/group/the%20gentlemen": "2026-11-26T22:21:02Z",
-    "https://www.ransomlook.io/group/inc%20ransom": "2026-11-26T22:21:02Z",
+    "https://www.ransomlook.io/group/the%20gentlemen": "2026-12-02T04:26:41.627923+00:00",
+    "https://www.ransomlook.io/group/inc%20ransom": "2026-12-02T04:26:41.627923+00:00",
     "https://www.security-next.com/190136": "2026-11-27T09:07:31Z",
     "https://www.ransomlook.io/recent": "2026-11-27T05:03:29.751886+00:00",
     "https://www.yazoul.net/intel/claim/2026-10-11-cnesten-ransomware-claim-by-qilin-october-2026/": "2026-11-27T15:03:15.974023+00:00",
-    "https://www.derp.ca/ransomware/thegentlemen/": "2026-11-26T22:21:02Z",
+    "https://www.derp.ca/ransomware/thegentlemen/": "2026-12-02T04:26:41.627923+00:00",
     "https://www.reddit.com/r/RecommandedVPN/comments/1x1fbsh/leaked_chat_logs_show_a_ransomware_gang_made_200/": "2026-11-27T05:03:29.751886+00:00",
     "https://haveibeenpwned.com/breach/neogen": "2026-11-27T23:28:13+00:00",
     "https://haveibeenpwned.com/breach/cyrusone": "2026-11-27T15:03:15.974023+00:00",
@@ -1027,10 +1091,10 @@
     "https://www.security-next.com/192657": "2026-11-27T09:07:31Z",
     "https://www.securityweek.com/california-sues-openai-seeking-court-ordered-changes-after-the-hugging-face-hack/": "2026-11-27T21:43:41.220739+00:00",
     "https://www.securityweek.com/cursor-supply-chain-attack-started-at-fireworks/": "2026-12-02T03:35:16.901397+00:00",
-    "https://scan.netsecurity.ne.jp/article/2026/11/19/56836.html": "2026-11-26T22:21:02Z",
+    "https://scan.netsecurity.ne.jp/article/2026/11/19/56836.html": "2026-12-02T04:26:41.627923+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/11/19/56841.html": "2026-12-02T03:35:16.901397+00:00",
     "https://www.security-next.com/193020": "2026-11-27T09:07:31Z",
-    "https://www.security-next.com/category/news/#kose": "2026-11-26T22:21:02Z",
+    "https://www.security-next.com/category/news/#kose": "2026-12-02T04:26:41.627923+00:00",
     "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/": "2026-11-27T15:03:15.974023+00:00",
     "https://www.security-next.com/192585": "2026-12-02T03:35:16.901397+00:00",
     "https://therecord.media/container-store-restores-systems-cyberattack": "2026-11-27T23:28:13+00:00",
@@ -1048,8 +1112,8 @@
     "https://therecord.media/austrian-foreign-ministry-says-website-hacked": "2026-12-02T03:35:16.901397+00:00",
     "https://www.security-next.com/193086": "2026-11-27T23:28:13+00:00",
     "https://www.security-next.com/193228": "2026-11-27T15:03:15.974023+00:00",
-    "https://scan.netsecurity.ne.jp/article/2026/11/24/56875.html": "2026-11-26T22:21:02Z",
-    "https://scan.netsecurity.ne.jp/article/2026/11/24/56871.html": "2026-11-26T22:21:02Z",
+    "https://scan.netsecurity.ne.jp/article/2026/11/24/56875.html": "2026-12-02T04:26:41.627923+00:00",
+    "https://scan.netsecurity.ne.jp/article/2026/11/24/56871.html": "2026-12-02T04:26:41.627923+00:00",
     "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/": "2026-12-02T03:35:16.901397+00:00",
     "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/": "2026-12-02T03:35:16.901397+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/11/25/56888.html": "2026-11-27T09:07:31Z",
@@ -1077,20 +1141,28 @@
     "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/": "2026-12-02T03:35:16.901397+00:00",
     "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": "2026-12-02T03:35:16.901397+00:00",
     "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/": "2026-12-02T03:35:16.901397+00:00",
-    "https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html": "2026-12-02T03:35:16.901397+00:00",
-    "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html": "2026-12-02T03:35:16.901397+00:00",
-    "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html": "2026-12-02T03:35:16.901397+00:00",
-    "https://www.security-next.com/193576": "2026-12-02T03:35:16.901397+00:00",
-    "https://www.security-next.com/193565": "2026-12-02T03:35:16.901397+00:00",
-    "https://www.security-next.com/193490": "2026-12-02T03:35:16.901397+00:00",
-    "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/": "2026-12-02T03:35:16.901397+00:00"
+    "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html": "2026-12-02T04:26:41.627923+00:00",
+    "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html": "2026-12-02T04:26:41.627923+00:00",
+    "https://www.security-next.com/193576": "2026-12-02T04:26:41.627923+00:00",
+    "https://www.security-next.com/193565": "2026-12-02T04:26:41.627923+00:00",
+    "https://www.security-next.com/193490": "2026-12-02T04:26:41.627923+00:00",
+    "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/": "2026-12-02T03:35:16.901397+00:00",
+    "https://scan.netsecurity.ne.jp/article/2026/12/01/56940.html": "2026-12-02T04:26:41.627923+00:00",
+    "https://scan.netsecurity.ne.jp/article/2026/12/01/56941.html": "2026-12-02T04:26:41.627923+00:00",
+    "https://scan.netsecurity.ne.jp/article/2026/12/01/56938.html": "2026-12-02T04:26:41.627923+00:00",
+    "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site": "2026-12-02T04:26:41.627923+00:00",
+    "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM": "2026-12-02T04:26:41.627923+00:00",
+    "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/": "2026-12-02T04:26:41.627923+00:00",
+    "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/": "2026-12-02T04:26:41.627923+00:00",
+    "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/": "2026-12-02T04:26:41.627923+00:00",
+    "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/": "2026-12-02T04:26:41.627923+00:00"
   },
   "last_success": {
     "fresh": {
-      "completed_at": "2026-11-27T23:28:13+00:00",
-      "summary": "国内外の一覧を確認し、必須再調査8件のうち6件の本文を再取得(Neogen HIBP、Container Store、Rackspace、1Password、EU Academy、S-QUE 404)、2件は検索のみ。EU Academy続報を既存の欧州委員会レコードへ追記。他は未検証のためdeferred。official・social_leadsは網羅できていない。",
-      "run_id": "46082415870",
-      "main_sha": "c98e01b72bed0615dd6ce8522e6863a4608e43da"
+      "completed_at": "2026-12-02T04:26:41.627923+00:00",
+      "summary": "ScanNetSecurity・Security NEXT・The Record・SecurityWeekの新着を確認。JERA不正アクセスを公式2通と2媒体の本文で確認して新規掲載し、KARTE事案に丸井グループ公式(約883万件・約850万件)を反映して更新。みずほ銀行(公式PDFは403)ほか多数の新着候補と、選択された持越し8件は未解決のためdeferredで持越し。BleepingComputerはHTTP403で取得不可、Security NEXTのcategory/newsは404でトップページに切替。",
+      "run_id": "46809553376",
+      "main_sha": "7dbb961b4eca2e516fef22407597a8a00cbb22e9"
     },
     "historical": {
       "completed_at": "2026-12-02T03:35:16.901397+00:00",
@@ -1100,11 +1172,11 @@
     }
   },
   "last_attempt": {
-    "mode": "historical",
-    "run_id": "46803376403",
-    "completed_at": "2026-12-02T03:35:38.898260+00:00",
+    "mode": "fresh",
+    "run_id": "46809553376",
+    "completed_at": "2026-12-02T04:27:05.274853+00:00",
     "result": "success",
     "error": null,
-    "main_sha": "c98e01b72bed0615dd6ce8522e6863a4608e43da"
+    "main_sha": "7dbb961b4eca2e516fef22407597a8a00cbb22e9"
   }
 }
