@@ -19282,5 +19282,28 @@
     "first_seen_at": "2026-12-02",
     "last_verified_at": "2026-12-02",
     "verification_note": "JERA公式の11/29・11/30のお知らせ本文で、11/28 23時ごろの確認、428件の漏えい、メールアドレス・取引先情報の可能性、金融情報等は未確認であることを確認。The RecordとSecurityWeekの本文で公式内容と照合。"
+  },
+  {
+    "id": "carnegie-endowment-2026",
+    "published_at": "2026-12-03",
+    "occurred_at": "2026-10-28",
+    "company": "Carnegie Endowment for International Peace",
+    "service": "オンライン寄付プラットフォーム「Soapbox Engage」(外部ベンダー)",
+    "region": "US",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "その他",
+    "title": "カーネギー国際平和財団、外部ベンダーSoapbox Engageへの侵入で寄付者らの連絡先・寄付履歴が漏えいの可能性",
+    "summary": "カーネギー国際平和財団は11月20日ごろ、寄付者らにメールで、オンライン寄付に使う外部ベンダーが10月28日に侵害され、30日に侵入者を排除したと通知しました。同財団のデータベースとの連携を通じ、氏名、メールアドレス、電話番号、寄付者については寄付履歴に一時的にアクセスできる状態だったとしています。クレジットカード番号全体は含まれないとしています。同財団は対象を「データベースの一部」とし、欧州のデータ保護法を理由に全登録者へ通知しました。ベンダー名はSoapbox Engageと同財団広報が認めました。",
+    "note": "影響人数は非公表です。同財団の一次発表ページは未確認で、The RecordとNextgov/FCWの本文による確認です。Soapbox Engageはコメントしておらず、他の顧客への影響は不明です。",
+    "affected": [],
+    "sources": [
+      "carnegie-endowment-2026-1",
+      "carnegie-endowment-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-03",
+    "last_verified_at": "2026-12-03",
+    "verification_note": "The Record(11/24)とNextgov/FCWの本文を確認し、10/28侵入・10/30排除、氏名・連絡先・寄付履歴の露出、カード番号全体は非対象、人数非公表、ベンダー名の確認が両媒体で一致。独立した2媒体による確認。"
   }
 ]
