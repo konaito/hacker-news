@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "completed_at": "2026-12-04T21:17:42.804521+00:00",
+  "completed_at": "2026-12-04T22:32:43.215762+00:00",
   "candidates": [
     {
       "title": "Deloitteに対するTheGentlemenの未確認主張",
@@ -139,30 +139,6 @@
       "reason": "今回は再取得せず前回判断を維持(攻撃者主張、Nvidiaは自社侵害の兆候なしと回答)。"
     },
     {
-      "title": "Bell Canada says agentic hacker stole enterprise customer data",
-      "url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "WebSearchでは該当報道を確認できず(旧件のみ)。BleepingComputer本文・第2媒体とも未確認のため持越し。"
-    },
-    {
-      "title": "FBI reportedly hacked again, targeting nationwide police database",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "The Record本文(11/23)を確認: FBIはコメントせず、CNN/AP匿名情報源のみ(NCIC)。FBIの確認がないため未掲載で持越し。"
-    },
-    {
-      "title": "NVIDIA investigating Gentlemen ransomware breach claims",
-      "url": "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "SecurityWeek本文(11/19)を確認: Gentlemenのリーク掲載のみ。NVIDIAは第三者パートナー絡みの可能性を調査中で自社システムへの影響の兆候なしと回答。侵害未確認のため持越し。"
-    },
-    {
       "title": "Anthropic社内システムへのCathedral侵入を巡る争い",
       "url": "https://www.washingtonpost.com/technology/2026/10/26/researchers-cybersecurity-start-up-cathedral-got-inside-anthropic/",
       "priority": "high",
@@ -267,14 +243,6 @@
       "reason": "再検索のみ。JPX開示本体は見つからず(JGC Digital、NEXT STAGE、JPCERT/CC注意喚起のみ)。持越し。"
     },
     {
-      "title": "pCloud confirms password manager hack",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しのみ確認、本文未読。次回調査。"
-    },
-    {
       "title": "US Air Force cloud platform reportedly hacked",
       "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
       "priority": "high",
@@ -369,22 +337,6 @@
       "decision": "deferred",
       "incident_id": null,
       "reason": "今回は時間配分のため本文を再取得せず、未検証のまま持越し。"
-    },
-    {
-      "title": "JERA(日本最大の電力会社)侵害",
-      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しで発見したのみで本文は未読。既存レコードとの照合・出典本文確認は次回以降。未公開。"
-    },
-    {
-      "title": "Canada export permit AI-driven attack",
-      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しで発見したのみで本文は未読。既存レコードとの照合・出典本文確認は次回以降。未公開。"
     },
     {
       "title": "UK DWP suspected AI-powered cyberattack",
@@ -521,22 +473,6 @@
       "decision": "deferred",
       "incident_id": null,
       "reason": "一覧の見出しのみ。本文未確認。"
-    },
-    {
-      "title": "Claire'sへのDark Projectの主張",
-      "url": "https://undercodenews.com/dark-project-ransomware-group-lists-claires-inc-as-a-victim-in-new-threat-intelligence-alert-video/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "WebSearchで再調査。Claire's自身の声明なし、監視ベンダーの情報のみ。本文未確認。持越し。"
-    },
-    {
-      "title": "Aon plcへのTermiteの被害主張",
-      "url": "https://wasteland.me/intel/aon-termite-ransomware",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "WebSearchで再調査。Aonの声明なし、第三者サイトの未検証主張のみ。本文未確認。持越し。"
     },
     {
       "title": "N0nによる海運・港湾企業の主張",
@@ -859,14 +795,6 @@
       "reason": "Security NEXTの見出しのみ。本文・公式発表は未確認のため次回優先で再調査。"
     },
     {
-      "title": "ミズノ 施設運営管理システムに不正アクセス",
-      "url": "https://www.security-next.com/193768",
-      "priority": "normal",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "Security NEXTの見出しのみ。本文未確認。"
-    },
-    {
       "title": "三菱自動車 工場見学予約システムで予約者情報流出の可能性",
       "url": "https://www.security-next.com/193636",
       "priority": "normal",
@@ -1003,40 +931,8 @@
       "reason": "一覧で発見のみ。本文・既存ID照合は未実施で、新着モードまたは次回の履歴調査に持越し。"
     },
     {
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧で発見のみ。本文・既存ID照合は未実施で、新着モードまたは次回の履歴調査に持越し。"
-    },
-    {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧で発見のみ。本文・既存ID照合は未実施で、新着モードまたは次回の履歴調査に持越し。"
-    },
-    {
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "priority": "normal",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧で発見のみ。本文・既存ID照合は未実施で、新着モードまたは次回の履歴調査に持越し。"
-    },
-    {
       "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
       "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "priority": "normal",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧で発見のみ。本文・既存ID照合は未実施で、新着モードまたは次回の履歴調査に持越し。"
-    },
-    {
-      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-      "url": "https://therecord.media/france-cyberattack-bred-breach",
       "priority": "normal",
       "decision": "deferred",
       "incident_id": null,
@@ -1075,14 +971,6 @@
       "reason": "一覧で発見のみ。本文・既存ID照合は未実施で、新着モードまたは次回の履歴調査に持越し。"
     },
     {
-      "title": "京王電鉄にランサムウェア攻撃(個人情報漏えいの可能性)",
-      "url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56930.html",
-      "priority": "normal",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧で発見のみ。本文・既存ID照合は未実施で、新着モードまたは次回の履歴調査に持越し。"
-    },
-    {
       "title": "「109シネマズ」で個人情報流出か",
       "url": "https://www.security-next.com/193709",
       "priority": "normal",
@@ -1097,6 +985,86 @@
       "decision": "deferred",
       "incident_id": null,
       "reason": "一覧で発見のみ。本文・既存ID照合は未実施で、新着モードまたは次回の履歴調査に持越し。"
+    },
+    {
+      "title": "Claire'sへのDark Projectの主張",
+      "url": "https://undercodenews.com/dark-project-ransomware-group-lists-claires-inc-as-a-victim-in-new-threat-intelligence-alert-video/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "発見元ページはHTTP 403で本文未取得。WebSearchでSOCRadarが10/12の掲載を報じるが検索要約のみで、Claire's自身の声明なし。被害は未検証のため持越し。"
+    },
+    {
+      "title": "Aon plcへのTermiteの被害主張",
+      "url": "https://wasteland.me/intel/aon-termite-ransomware",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "本文を確認: Kalir Pulseのみが10/7のリーク掲載を報じる未検証の主張で、データ量・サンプルなし、Aonの声明・規制当局提出なし。レコード化せず持越し。"
+    },
+    {
+      "title": "FBI reportedly hacked again, targeting nationwide police database",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "BleepingComputer本文を再確認: 情報源はCNN報道の匿名の関係者のみで、FBIは公に確認せず発生時期・窃取有無も不明。SecurityWeek見出しも同じAP情報源。確認できず持越し。"
+    },
+    {
+      "title": "NVIDIA investigating Gentlemen ransomware breach claims",
+      "url": "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "BleepingComputer本文を確認: Gentlemenのリーク掲載のみで証拠未提示、NVIDIAは自社システムへの影響の兆候なしと説明。侵害未確認のため持越し。"
+    },
+    {
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "BleepingComputer本文のみ確認(同社声明を引用)。公式声明ページは取得できず(404)、WebSearchでも第2媒体を確認できなかった。独立2媒体または一次情報が必要なため次回に最優先で再調査。"
+    },
+    {
+      "title": "Cyberattack on French bank BRED exposes customer data",
+      "url": "https://therecord.media/france-cyberattack-bred-breach",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "The Record本文のみ確認。銀行の確認は報じられているがBRED公式や第2媒体は未確認(検索でも該当なし)。次回に再調査。"
+    },
+    {
+      "title": "京王電鉄にランサムウェア攻撃",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56930.html",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "ScanNetSecurity一覧の見出しのみ確認。本文・公式発表は未読で時間不足のため次回に再調査。"
+    },
+    {
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "BleepingComputer・The Recordの見出しのみ確認(サイト停止10日)。本文は未読で時間不足のため次回に再調査。"
+    },
+    {
+      "title": "Acquia data breach / Mizuno / 109シネマズ / MBS / 漢検等の国内外の新着",
+      "url": "https://www.security-next.com/193768",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "Security NEXT・SecurityWeek一覧の見出しのみ確認。本文は未読のため掲載せず次回以降に再調査。"
+    },
+    {
+      "title": "Texas environmental agency / Polish public health institute cyber incidents",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "The Record一覧の見出しのみ確認。本文は未読のため次回に再調査。"
     },
     {
       "title": "内部サーバー侵害と過去の取引文書流出に関する続報を検証中",
@@ -1187,7 +1155,7 @@
     "ftapi-2026": "2026-12-04T08:11:10Z",
     "tottori-care-provider-email-2026": "2026-12-03T08:17:05.419822+00:00",
     "solar-russian-medical-network-2026": "2026-12-03T08:17:05.419822+00:00",
-    "https://wasteland.me/intel/aon-termite-ransomware": "2026-12-03T08:17:05.419822+00:00",
+    "https://wasteland.me/intel/aon-termite-ransomware": "2026-12-04T22:32:20Z",
     "hcuch-imaging-2026": "2026-12-04T08:11:10Z",
     "kenya-brs-2026": "2026-12-03T08:17:05.419822+00:00",
     "https://www.security-next.com/190739": "2026-12-03T08:17:05.419822+00:00",
@@ -1207,7 +1175,7 @@
     "https://haveibeenpwned.com/breach/neogen": "2026-12-04T05:58:26Z",
     "https://haveibeenpwned.com/breach/cyrusone": "2026-12-04T05:58:26Z",
     "https://www.yazoul.net/intel/claim/2026-10-11-helwan-university-ransomware-claim-by-umbra-oct-2026/": "2026-12-03T08:17:05.419822+00:00",
-    "https://undercodenews.com/dark-project-ransomware-group-lists-claires-inc-as-a-victim-in-new-threat-intelligence-alert-video/": "2026-12-03T08:17:05.419822+00:00",
+    "https://undercodenews.com/dark-project-ransomware-group-lists-claires-inc-as-a-victim-in-new-threat-intelligence-alert-video/": "2026-12-04T22:32:20Z",
     "coldcard-x-phishing-2026": "2026-12-04T08:11:10Z",
     "https://pasqualepillitteri.it/en/news/14173/ransomware-inc-policlinico-triestino-italy": "2026-12-04T05:58:26Z",
     "senture-fmcsa-2026": "2026-12-03T08:17:05.419822+00:00",
@@ -1247,12 +1215,11 @@
     "https://scan.netsecurity.ne.jp/article/2026/11/19/56841.html": "2026-12-04T08:11:10Z",
     "https://www.security-next.com/193020": "2026-12-03T08:17:05.419822+00:00",
     "https://www.security-next.com/category/news/#kose": "2026-12-03T08:17:05.419822+00:00",
-    "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/": "2026-12-03T08:17:05.419822+00:00",
+    "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/": "2026-12-04T22:32:20Z",
     "https://www.security-next.com/192585": "2026-12-03T08:17:05.419822+00:00",
     "https://therecord.media/west-virginia-legislature-cyberattack": "2026-12-04T21:17:05.306286+00:00",
-    "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/": "2026-12-03T08:17:05.419822+00:00",
     "https://www.securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim/": "2026-12-03T08:17:05.419822+00:00",
-    "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/": "2026-12-03T08:17:05.419822+00:00",
+    "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/": "2026-12-04T22:32:20Z",
     "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/": "2026-12-03T08:17:05.419822+00:00",
     "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/": "2026-12-03T08:17:05.419822+00:00",
     "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/": "2026-12-03T08:17:05.419822+00:00",
@@ -1281,10 +1248,7 @@
     "https://therecord.media/uk-department-work-pensions-cyber-incident": "2026-12-04T08:11:10Z",
     "https://therecord.media/france-afp-hit-by-cyberattack": "2026-12-04T21:17:05.306286+00:00",
     "https://www.security-next.com/193310": "2026-12-03T08:17:05.419822+00:00",
-    "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/": "2026-12-03T08:17:05.419822+00:00",
     "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/": "2026-12-03T08:17:05.419822+00:00",
-    "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/": "2026-12-03T08:17:05.419822+00:00",
-    "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": "2026-12-03T08:17:05.419822+00:00",
     "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/": "2026-12-03T08:17:05.419822+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html": "2026-12-04T14:50:20+00:00",
     "https://www.security-next.com/193576": "2026-12-04T05:58:26Z",
@@ -1308,32 +1272,32 @@
     "https://scan.netsecurity.ne.jp/article/2026/12/03/56957.html": "2026-12-04T14:50:20+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/01/56939.html": "2026-12-04T21:17:05.306286+00:00",
     "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/": "2026-12-04T05:58:26Z",
-    "https://therecord.media/france-cyberattack-bred-breach": "2026-12-04T21:17:05.306286+00:00",
+    "https://therecord.media/france-cyberattack-bred-breach": "2026-12-04T22:32:20Z",
     "https://www.security-next.com/193696": "2026-12-04T05:58:26Z",
     "https://www.security-next.com/193709": "2026-12-04T21:17:05.306286+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/04/56975.html": "2026-12-04T21:17:05.306286+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/04/56974.html": "2026-12-04T21:17:05.306286+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/04/56973.html": "2026-12-04T14:50:20+00:00",
-    "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/": "2026-12-04T21:17:05.306286+00:00",
     "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/": "2026-12-04T21:17:05.306286+00:00",
-    "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/": "2026-12-04T21:17:05.306286+00:00",
+    "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/": "2026-12-04T22:32:20Z",
     "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": "2026-12-04T08:11:10Z",
     "https://www.security-next.com/": "2026-12-04T08:11:10Z",
     "https://www.security-next.com/193707": "2026-12-04T14:50:20+00:00",
-    "https://www.security-next.com/193768": "2026-12-04T14:50:20+00:00",
+    "https://www.security-next.com/193768": "2026-12-04T22:32:20Z",
     "https://www.security-next.com/193636": "2026-12-04T14:50:20+00:00",
     "https://therecord.media/polish-national-public-health-institute-cyber-disruption": "2026-12-04T21:17:05.306286+00:00",
     "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/": "2026-12-04T21:17:05.306286+00:00",
-    "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": "2026-12-04T21:17:05.306286+00:00",
+    "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": "2026-12-04T22:32:20Z",
     "https://therecord.media/japan-jera-cyberattack-energy": "2026-12-04T21:17:05.306286+00:00",
-    "https://scan.netsecurity.ne.jp/article/2026/11/30/56930.html": "2026-12-04T21:17:05.306286+00:00"
+    "https://scan.netsecurity.ne.jp/article/2026/11/30/56930.html": "2026-12-04T22:32:20Z",
+    "https://therecord.media/texas-cyberattack-environmental-outage": "2026-12-04T22:32:20Z"
   },
   "last_success": {
     "fresh": {
-      "completed_at": "2026-12-04T14:50:20+00:00",
-      "summary": "必須再調査8件を実施。モスのネット注文(公式本文+ScanNetSecurity)とContainer Store(The Record+Retail Dive)を新規掲載し、みずほ銀行分(ScanNetSecurity+innovaTopia、公式PDFは403)を既存のkarte-plaid-2026へ追記。RAGTAG・Dynabookは公式本文を取得できず(タイムアウト/PDF読取不可)ScanNetSecurity1媒体のみで持越し。Kimberly-Clark・BayerはWebSearchで企業声明を確認できず持越し。2026-12-04の新着一覧(ScanNetSecurity、Security NEXT、The Record)の他の新着は見出し確認のみで本文未検証のためdeferredとして記録。BleepingComputerは403で利用不可。",
-      "run_id": "47357269183",
-      "main_sha": "2ca1ce17db43837b9e2e4a1472bbda1b8c5abce9"
+      "completed_at": "2026-12-04T22:32:20Z",
+      "summary": "必須再調査8件を処理し、Bell Canada、カナダ外務省NEXCOL、DoorDashの3件を独立2媒体の本文確認で新規掲載。JERA・pCloudは既存レコードと照合。FBI、NVIDIA、Aon、Claire'sは侵害未確認のため持越し。Woolworths、BRED、京王電鉄などは本文または第2媒体が未確認でdeferred。時間不足で多くの一覧候補は本文未読。",
+      "run_id": "47438510695",
+      "main_sha": "2aaeaae2b13cf2015ec4c4df28c182c9a7a32c27"
     },
     "historical": {
       "completed_at": "2026-12-04T21:17:05.306286+00:00",
@@ -1343,11 +1307,11 @@
     }
   },
   "last_attempt": {
-    "mode": "historical",
-    "run_id": "47426094081",
-    "completed_at": "2026-12-04T21:17:42.804521+00:00",
+    "mode": "fresh",
+    "run_id": "47438510695",
+    "completed_at": "2026-12-04T22:32:43.215762+00:00",
     "result": "success",
     "error": null,
-    "main_sha": "9883372dfd623293a30af0abd966437c71f6d6c4"
+    "main_sha": "2aaeaae2b13cf2015ec4c4df28c182c9a7a32c27"
   }
 }
