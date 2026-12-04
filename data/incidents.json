@@ -19656,5 +19656,74 @@
     "first_seen_at": "2026-12-04",
     "last_verified_at": "2026-12-04",
     "verification_note": "The RecordとThe Cyber Expressの本文を確認。サービス停止、データ流出の証拠なし、支払い継続、首相のAI関与発言が一致。政府一次発表は未確認。"
+  },
+  {
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "publication_status": "published",
+    "affected": [],
+    "id": "bell-canada-agentic-2026",
+    "published_at": "2026-11-20",
+    "occurred_at": "2026-11-17",
+    "company": "Bell Canada",
+    "service": "社内システム(Maximoの本番前環境と報じられる)",
+    "region": "海外",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "通信",
+    "title": "カナダのBell、「agentic(自律型)な攻撃者」の侵入で法人顧客の連絡先情報などが流出",
+    "summary": "Bellは11月17日に侵入を確認し、攻撃者を排除したと説明しました。BleepingComputerによれば、通信回線の発注・提供に使うMaximoの本番前環境が侵害され、法人顧客の氏名・役職・メール・電話・住所、チケット件名、一部のIPアドレスが取得されました。BetaKitによれば、顧客向け通知では氏名・住所・電話・メール、口座番号や最終支払額などのアカウント情報が対象で、カード番号と銀行口座番号は含まれないとされています。",
+    "note": "Bellは攻撃者を特定できておらず、被害人数・データ量も非公表です。「agentic」はBellの表現で、AIの具体的な関与は検証されておらず、AI攻撃の件数・分類には含めていません。報道間で対象データの記述が異なる点(法人連絡先中心/アカウント情報)は、通知の対象や範囲の違いの可能性があり断定しません。Bell公式発表の本文は直接確認していません。",
+    "sources": [
+      "bell-canada-agentic-2026-1",
+      "bell-canada-agentic-2026-2"
+    ],
+    "verification_note": "BleepingComputer(11/20)とBetaKit(11/23)の本文を確認。11月17日の侵入、攻撃者の排除、RCMPやサイバーセキュリティセンターとの連携、人数非公表で一致。公式一次発表は未確認。"
+  },
+  {
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "publication_status": "published",
+    "affected": [],
+    "id": "canada-nexcol-2026",
+    "published_at": "2026-11-30",
+    "occurred_at": null,
+    "company": "カナダ外務省(Global Affairs Canada)",
+    "service": "輸出許可管理システム「NEXCOL」",
+    "region": "海外",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "官公庁・公共",
+    "title": "カナダ外務省の輸出許可システムNEXCOLが侵害される、政府は「AI対応ツールを使った攻撃者」によるとみられると説明",
+    "summary": "カナダ外務省(GAC)は11月25日に輸出管理システムNEXCOLへのサイバー侵害を把握し、システムを一時停止して対策とテストを行い、11月28日に復旧しました。アナンド外相は11月30日の声明で、政府ネットワーク内の不正な活動が「AI対応ツールを使った悪意ある攻撃者によるものとみられる」と述べ、影響を受けた利用者への連絡を指示しました。",
+    "note": "データが閲覧・窃取・改ざんされたか、影響人数、攻撃者、侵入経路は公表されていません。「AI」は政府の暫定的な説明(「とみられる」)で、技術的な検証は確認できておらず、AI攻撃の件数・分類には含めていません。CTV見出しの「12.5万ファイル」は本文を確認できず採用していません。発生日は不明のためnull、11月25日は把握日です。",
+    "sources": [
+      "canada-nexcol-2026-1",
+      "canada-nexcol-2026-2"
+    ],
+    "verification_note": "BleepingComputerとThe Registerの本文を確認。11/25把握、11/28復旧、外相声明、データ被害は未公表という点で一致。声明の要点はdefconlevelの転載でも確認したが、政府一次ページは未確認。"
+  },
+  {
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "publication_status": "published",
+    "affected": [],
+    "id": "doordash-ai-2026",
+    "published_at": "2026-12-03",
+    "occurred_at": "2026-10-22",
+    "company": "DoorDash",
+    "service": "ユーザー・配達員データを扱うシステム",
+    "region": "海外",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "EC・サービス",
+    "title": "DoorDash、攻撃者が自動化AIツールで脆弱性を悪用しユーザー情報を窃取と通知、氏名・連絡先・配達先住所など",
+    "summary": "DoorDashは、攻撃者が自動化されたAIツールで脆弱性を悪用して侵入したと通知とFAQで説明しました。BleepingComputerによれば、攻撃者は10月22日〜11月25日に探索を行い、同社は11月に発見してアクセスを遮断、修正しました。流出した情報は主に氏名、メール、電話番号、配達先住所などで、一部の配達員は配達件数や初回配達日、紹介ボーナス額も含まれます。パスワード、銀行口座全体、カード情報は含まれないとしています。",
+    "note": "影響人数は非公表で、攻撃者も不明です。10月22日は攻撃者の探索開始時期の報道で、最初の侵入日ではありません。AI利用は同社の説明で、使われ方の技術詳細は未公表のため、独立検証済みのAI攻撃としては集計していません。",
+    "sources": [
+      "doordash-ai-2026-1",
+      "doordash-ai-2026-2"
+    ],
+    "verification_note": "BleepingComputer(12/3)とThe Record(12/4)の本文を確認。11月の攻撃、データ種別、非該当情報、人数非公表、攻撃者不明で一致。DoorDash公式FAQ本文は直接確認していない。"
   }
 ]
