@@ -19306,5 +19306,119 @@
     "first_seen_at": "2026-12-03",
     "last_verified_at": "2026-12-03",
     "verification_note": "The Record(11/24)とNextgov/FCWの本文を確認し、10/28侵入・10/30排除、氏名・連絡先・寄付履歴の露出、カード番号全体は非対象、人数非公表、ベンダー名の確認が両媒体で一致。独立した2媒体による確認。"
+  },
+  {
+    "id": "foxconn-whitearmor-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": null,
+    "company": "Foxconn(鴻海精密工業)",
+    "service": "社内サーバー(詳細非公表)",
+    "region": "GLOBAL",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "製造",
+    "title": "Foxconn、サーバーへのサイバー攻撃を認める、WhiteArmorが1,500万ドルを要求しデータ窃取を主張",
+    "summary": "Foxconnは12月2日の規制当局向け提出書類で一部システムへのサイバー攻撃を認め、侵害されたサーバーを保護し関連する脆弱性を修正したと説明しました。業務は通常どおりで、財務・事業への重大な影響はないとしています。ランサムウェア集団WhiteArmorはリークサイトに同社を掲載し、約1,500万ドルを要求、従業員・取引先・工場などのデータを盗んだと主張しています。Foxconnは悪意ある暗号化は検知されていないと述べています。",
+    "note": "データ量(12GB、のち55GB)や件数はWhiteArmorの主張で、真正性は未確認のため件数は掲載していません。Foxconnは情報窃取の有無を明らかにしていません。今年別に北米工場へのNitrogen攻撃が報じられており、本件とは別の事案です。",
+    "affected": [],
+    "sources": [
+      "foxconn-whitearmor-2026-1",
+      "foxconn-whitearmor-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "verification_note": "The RecordとSecurityWeekの本文を確認。Foxconnの攻撃認定、サーバー保護・脆弱性修正、暗号化の痕跡なし、WhiteArmorの身代金要求が両媒体で一致。攻撃者の主張件数は未確認として除外。独立した2媒体による確認。"
+  },
+  {
+    "id": "accenture-inc-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": null,
+    "company": "Accenture",
+    "service": "特定顧客向けサービス提供環境",
+    "region": "GLOBAL",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "IT・クラウド",
+    "title": "Accenture、INCランサムウェア集団の主張を受けサイバーインシデントを認める、1顧客向け環境に限定と説明",
+    "summary": "AccentureはINCランサムウェア集団が12月1日ごろリークサイトに同社を掲載し、35GB超のデータを盗んだと主張したことを受け、調査中であると述べました。同社は本件を「1顧客向けのサービス提供環境に限られる」とし、他の顧客のシステムとは無関係で、広範な影響の証拠はないとしています。INCは機密とされる文書のスクリーンショットを公開しています。",
+    "note": "35GBなどの数値はINCの主張で未確認です。個人情報の流出や暗号化の有無、対象顧客は不明で、SecurityWeekは同社がデータ窃取を確認したとは報じていません。",
+    "affected": [],
+    "sources": [
+      "accenture-inc-2026-1",
+      "accenture-inc-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "verification_note": "The RecordとSecurityWeekの本文を確認。Accentureがインシデントを認め単一顧客環境に限定すると説明した点は両媒体で一致。窃取データの内容・量は攻撃者主張として未確認扱い。独立した2媒体による確認。"
+  },
+  {
+    "id": "nhk-culture-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": "2026-11-28",
+    "company": "NHK文化センター",
+    "service": "公式Webサイト・受講者データ",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "教育",
+    "title": "NHK文化センター、Webサイトへの不正アクセスで受講者の個人情報約121万人分が流出",
+    "summary": "NHK文化センターは11月29日、自社サイトが第三者の不正アクセスを受け、保管していた受講者の個人情報が外部にダウンロードされたと公表しました。11月28日夜に保守業者から連絡を受けてサイトを停止し、29日に流出を確認したとされます。対象は過去5年間に窓口・電話で申し込んだ人とサイト登録者で、会員番号、氏名、住所、電話番号、生年月日、性別、メールアドレスなどが含まれます。銀行口座・クレジットカード情報は含まれないとしています。",
+    "note": "約121万人は同社が保有していた全件に相当する報道上の数字で、報道は「とみられる」としています。同社の一次発表ページは未確認で、NHK、GameBusiness.jp、Security NEXTの本文による確認です。サイトは安全確認まで停止中です。",
+    "affected": [
+      {
+        "count": 1210000,
+        "unit": "people",
+        "description": "流出したとみられる受講者・サイト登録者(保管していた全件、約121万人)",
+        "source_id": "nhk-culture-2026-2"
+      }
+    ],
+    "sources": [
+      "nhk-culture-2026-1",
+      "nhk-culture-2026-2",
+      "nhk-culture-2026-3"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "verification_note": "NHKニュース、GameBusiness.jp、Security NEXTの本文を確認。不正アクセス、約121万人、氏名・連絡先等の項目、サイト停止が一致。カード・口座情報は非対象とする記述はGameBusiness.jpの本文で確認。独立した3媒体による確認。"
+  },
+  {
+    "id": "newspicks-metabase-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": "2026-08-10",
+    "company": "ユーザベース(NewsPicks)",
+    "service": "NewsPicks(BIツールMetabaseと接続DB)",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "メディア",
+    "title": "NewsPicks、BIツールMetabaseの脆弱性悪用で個人情報流出、メールアドレス32万件超とカード情報の一部",
+    "summary": "ユーザベースは10月8日にNewsPicksへの不正アクセスを公表し、11月18日に調査結果を報告しました。BIツールMetabaseの認証前SQLインジェクション脆弱性を悪用され、8月10日から9月28日まで接続データベースにアクセスされたとされます。流出した項目は、メールアドレス322,531件、氏名58,754件、生年月日27,194件、カード情報の一部(名義・有効期限・番号の一部)361,598件などです。ログインパスワード、カード番号全桁、セキュリティコードは含まれないとしています。本番サービスへの侵入は確認されていません。",
+    "note": "件数は項目ごとの記録件数で、人数ではありません。ユーザベース公式の調査報告ページは本文を取得できず(タイトルのみ確認)、数値はビジネス+ITの本文に基づきます。ScanNetSecurityの本文は数値を載せていません。",
+    "affected": [
+      {
+        "count": 322531,
+        "unit": "records",
+        "description": "流出したメールアドレス(ビジネス+IT報道、会社の調査結果)",
+        "source_id": "newspicks-metabase-2026-3"
+      },
+      {
+        "count": 361598,
+        "unit": "records",
+        "description": "流出したカード情報の一部(名義・有効期限・番号の一部)",
+        "source_id": "newspicks-metabase-2026-3"
+      }
+    ],
+    "sources": [
+      "newspicks-metabase-2026-1",
+      "newspicks-metabase-2026-2",
+      "newspicks-metabase-2026-3"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "verification_note": "ScanNetSecurity(11/17・11/27)とビジネス+ITの本文を確認。Metabaseの脆弱性悪用、接続DBに限定、本番サービスへの侵入未確認が一致。件数はビジネス+ITのみで確認。公式ページは本文不可のため2媒体報道に基づく。"
   }
 ]
