@@ -19420,5 +19420,51 @@
     "first_seen_at": "2026-12-04",
     "last_verified_at": "2026-12-04",
     "verification_note": "ScanNetSecurity(11/17・11/27)とビジネス+ITの本文を確認。Metabaseの脆弱性悪用、接続DBに限定、本番サービスへの侵入未確認が一致。件数はビジネス+ITのみで確認。公式ページは本文不可のため2媒体報道に基づく。"
+  },
+  {
+    "id": "port-of-rotterdam-2026",
+    "published_at": "2026-12-03",
+    "occurred_at": null,
+    "company": "ロッテルダム港湾局(オランダ)",
+    "service": "港湾局の社内システム・従業員情報",
+    "region": "海外",
+    "status": "confirmed_leak",
+    "display_label": "情報流出確認",
+    "category": "交通・物流",
+    "title": "ロッテルダム港湾局、サイバー攻撃で従業員の氏名・連絡先が盗まれたと公表",
+    "summary": "ロッテルダム港湾局は、最近のサイバー攻撃で従業員の氏名、役職、業務用電話番号、メールアドレスが盗まれたとみていると公表しました。外部専門家と調査中で、港の海運業務への影響はないとしています。",
+    "note": "影響人数、発生・検知時期、攻撃者は公表されていません。港湾局は顧客・取引先などの第三者データへのアクセスを示す兆候はないとしています。いずれの犯行声明も報じられていません。港湾局の声明本体は直接確認せず、2媒体の報道本文で確認しました。",
+    "affected": [],
+    "sources": [
+      "port-of-rotterdam-2026-1",
+      "port-of-rotterdam-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "verification_note": "BleepingComputerとThe Recordの本文を確認し、港湾局の声明内容(従業員の氏名・役職・電話・メール、運営への影響なし、第三者データの兆候なし)が一致。港湾局の公式発表本体は未確認。"
+  },
+  {
+    "id": "pcloud-pass-2026",
+    "published_at": "2026-11-27",
+    "occurred_at": "2026-11-27",
+    "company": "pCloud",
+    "service": "パスワード管理「pCloud Pass」",
+    "region": "海外",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "IT・クラウド",
+    "title": "pCloud、パスワード管理サービスへの攻撃を認め、メールアドレス露出と暗号化データへの到達を説明",
+    "summary": "pCloudは11月27日にpCloud Passへの攻撃を検知して阻止したと説明し、一部利用者のメールアドレスが露出し、不正なログイン試行があったとしました。BleepingComputerによれば、後の通知では暗号化されたPassのデータ複製にも到達されたとされ、マスターパスワードなしでは読めないと説明しています。",
+    "note": "影響人数は「少数」とされるのみで未公表です。暗号化データへの到達についてはBleepingComputerが通知として報じる一方、TechRadarは「保管庫の中身は侵害されていない」とする説明を報じており、報道間で表現が異なるため断定しません。侵入経路は未公表で、利用者側の不審端末の報告は未検証です。pCloudの通知本文は直接確認していません。",
+    "affected": [],
+    "sources": [
+      "pcloud-pass-2026-1",
+      "pcloud-pass-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "verification_note": "BleepingComputer(12月2日)とTechRadar(11月30日)の本文を確認。攻撃日、メール露出、ログイン試行、少数の利用者という点で一致。保管庫の扱いは両者で差があるため両論を併記。pCloud公式通知は未確認。"
   }
 ]
