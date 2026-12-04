@@ -19527,5 +19527,134 @@
     "first_seen_at": "2026-12-04",
     "last_verified_at": "2026-12-04",
     "verification_note": "The Record(11/20)とRetail Dive(11/20)の本文を確認。週末の攻撃、オンライン注文停止、店舗の決済制限、復旧、他ブランド非影響、金融情報非保管という点で一致。企業の一次発表本文は未確認。n0n主張は未検証。"
+  },
+  {
+    "id": "eco-action-point-2026",
+    "published_at": "2026-11-24",
+    "occurred_at": null,
+    "company": "ティーエムエルデ",
+    "service": "エコ・アクション・ポイント",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏洩の可能性",
+    "category": "ポイント・決済",
+    "title": "エコ・アクション・ポイント、不正アクセスで最大9.8万人分の会員情報に漏洩の可能性、サービス停止中",
+    "summary": "ティーエムエルデは、11月10〜15日に第三者から多数の攻撃を受け、16日に不正アクセスを確認してサービスを停止したと11月24日に公表しました。データベースの情報にアクセスされた可能性があり、過去の登録者を含む最大9.8万人分の氏名・メールアドレス・生年月日・住所などが対象になりえます。",
+    "note": "漏洩・不正利用は未確認で、可能性段階です。パスワードは暗号化、カード・口座情報は保有しないと説明。人数は「最大」で、確定した流出人数ではありません。原因の詳細と再開時期は未公表。",
+    "affected": [
+      {
+        "count": 98000,
+        "unit": "people",
+        "description": "漏洩の可能性がある会員(退会者を含む、最大)",
+        "source_id": "eco-action-point-2026-1"
+      }
+    ],
+    "sources": [
+      "eco-action-point-2026-1",
+      "eco-action-point-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "verification_note": "企業の公式発表本文とScanNetSecurity本文を確認。11/10-15の攻撃、11/16の確認と停止、最大9.8万人、対象項目が一致。"
+  },
+  {
+    "id": "jaxa-earth-observation-2026",
+    "published_at": "2026-11-24",
+    "occurred_at": null,
+    "company": "宇宙航空研究開発機構(JAXA)",
+    "service": "地球観測データ公開系情報システム",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "漏洩確認",
+    "category": "官公庁・公共",
+    "title": "JAXAの地球観測データ公開系システムに不正アクセス、利用者約2,000名のアカウント名と暗号化パスワードが漏えい",
+    "summary": "JAXAは11月24日、降水・気象データを提供する公開系システムが11月18日に不正アクセスを受け、利用者約2,000名分のアカウント名と暗号化パスワードが漏えいしたと公表しました。Webアプリのコマンドインジェクション脆弱性が悪用されバックドアが設置され、サービスは停止中です。",
+    "note": "観測データは公開情報で、データへのアクセスの痕跡は確認されていないと報じられています。復旧時期は未定。JAXA公式本文は取得できず、報道2媒体の本文で確認しています。",
+    "affected": [
+      {
+        "count": 2000,
+        "unit": "accounts",
+        "description": "漏えいした利用者アカウント(アカウント名と暗号化パスワード、約)",
+        "source_id": "jaxa-earth-observation-2026-1"
+      }
+    ],
+    "sources": [
+      "jaxa-earth-observation-2026-1",
+      "jaxa-earth-observation-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "verification_note": "ScanNetSecurityとASCII.jpの本文を確認し、11/18の確認・11/24の公表、約2,000名分、原因、停止が一致。JAXA一次発表は未確認のため報道2媒体で公開。"
+  },
+  {
+    "id": "pwc-japan-vendor-2026",
+    "published_at": "2026-11-16",
+    "occurred_at": null,
+    "company": "PwC Japanグループ",
+    "service": "研修・人材育成プログラム運営委託先のホスト環境",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "漏洩確認",
+    "category": "IT・サービス",
+    "title": "PwC Japanグループ、研修運営の委託先環境への不正アクセスで従業員・退職者らの個人情報が流出",
+    "summary": "PwC Japanグループは11月16日、社内研修・人材育成プログラムの運営を委託する外部ベンダーのホスト環境が不正アクセスを受け、従業員・退職者・業務委託先関係者の従業員番号、氏名(英字)、業務用メール・電話番号などが外部に流出したと公表しました。",
+    "note": "対象人数・発生時期・委託先名は未公表。クライアント情報は含まれないと説明されています。PwC公式ページは403で本文を取得できず、報道2媒体の本文で確認しています。",
+    "affected": [],
+    "sources": [
+      "pwc-japan-vendor-2026-1",
+      "pwc-japan-vendor-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "verification_note": "ScanNetSecurityとビジネス+ITの本文を確認し、11/16の公表、流出項目、クライアント情報非含有が一致。公式ページは403のため未確認。"
+  },
+  {
+    "id": "chu-guadeloupe-2026",
+    "published_at": "2026-11-23",
+    "occurred_at": null,
+    "company": "グアドループ大学病院(CHU de Guadeloupe)",
+    "service": "病院情報システム・電話網",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "サービス障害",
+    "category": "医療",
+    "title": "仏グアドループ大学病院、サイバー攻撃でデータベースが暗号化され手術・検査の一部を延期、紙運用に移行",
+    "summary": "仏海外県グアドループの大学病院は11月21日夜からサイバー攻撃を受け、情報システムと電話網に障害が生じ、データベースが暗号化されました。院長は11月23日、ランサムウェアの可能性を認めつつ身代金要求は受けていないと説明し、一部の診療・手術・画像検査が延期され、緊急医療は継続されています。",
+    "note": "ランサムウェアは「疑い」段階で、攻撃者は未特定です。侵入経路は院長が、過去に侵害されたIT委託先の認証情報の可能性に言及していますが未検証です。患者データの窃取有無は未公表。本文確認は報道2媒体で、病院の一次発表は未確認です。",
+    "affected": [],
+    "sources": [
+      "chu-guadeloupe-2026-1",
+      "chu-guadeloupe-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "verification_note": "The RecordとMediaterranéeの本文を確認。11/21夜の発生、データベース暗号化、診療延期、身代金要求なしの点で一致。漏えいは未確認。"
+  },
+  {
+    "id": "uk-dwp-cyberattack-2026",
+    "published_at": "2026-11-30",
+    "occurred_at": null,
+    "company": "英労働年金省(DWP)",
+    "service": "オンライン給付・年金サービス",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "サービス障害",
+    "category": "官公庁・公共",
+    "title": "英労働年金省(DWP)、サイバー攻撃を受けオンラインサービスを停止、首相は「AIが関与した攻撃」と説明",
+    "summary": "英DWPは11月下旬の攻撃を受け、予防措置としてオンライン給付・年金サービスを停止しました。バーナム首相は11月30日に議会委員会で、AIが関与した攻撃だと確認していると述べましたが、AIの具体的な使われ方や攻撃者は説明されていません。",
+    "note": "政府はこれまで顧客データ流出の証拠は見ておらず、給付・年金の支払いは継続していると説明。発生日は報道で木曜夜または金曜と異なるためnullとしています。「AI関与」は政府発言であり、独立した技術的検証は確認できておらず、AI攻撃の件数・分類には含めていません。",
+    "affected": [],
+    "sources": [
+      "uk-dwp-cyberattack-2026-1",
+      "uk-dwp-cyberattack-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-04",
+    "last_verified_at": "2026-12-04",
+    "verification_note": "The RecordとThe Cyber Expressの本文を確認。サービス停止、データ流出の証拠なし、支払い継続、首相のAI関与発言が一致。政府一次発表は未確認。"
   }
 ]
