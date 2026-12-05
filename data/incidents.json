@@ -20029,5 +20029,112 @@
     "first_seen_at": "2026-12-05",
     "last_verified_at": "2026-12-05",
     "publication_status": "published"
+  },
+  {
+    "id": "college-board-ai-2026",
+    "published_at": "2026-11-27",
+    "occurred_at": null,
+    "company": "College Board",
+    "service": "アカウント作成・CSS Profile(財政支援申請)関連システム",
+    "region": "海外",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "教育",
+    "title": "SATを運営するCollege Board、アカウント作成とCSS Profileのシステムに不正アクセス、一部利用者の基本アカウント情報にアクセスされ「高度なAIツール」の関与を示唆",
+    "summary": "College Boardは11月27日、利用者アカウントと一部製品で不正な活動を確認したと発表しました。アカウント作成と財政支援申請CSS Profileのシステムが対象で、一部利用者の基本的なアカウント情報にアクセスされ、パスワード再設定が開始された例もあります。同団体はパスワードのリセット、ログイン時の確認コード導入、新規アカウント作成とCSS Profileの停止などを行い、成績・コンテンツのリポジトリへの不正アクセスの証拠はないとしています。",
+    "note": "影響人数、攻撃者、使われたAIツールの詳細は公表されていません。AI関与は同団体の予備的評価で、独立検証済みのAI攻撃としては集計していません。発生日は不明のためnullです。",
+    "affected": [],
+    "sources": [
+      "college-board-ai-2026-1",
+      "college-board-ai-2026-2"
+    ],
+    "verification_note": "College Board公式ページ(12/4更新分まで)とSecurityWeek(11/30)の本文を確認。対象システム、基本アカウント情報、成績リポジトリへの不正アクセス証拠なし、AI関与の予備評価、人数非公表で一致。",
+    "first_seen_at": "2026-12-05",
+    "last_verified_at": "2026-12-05",
+    "publication_status": "published"
+  },
+  {
+    "id": "acquia-credentials-2026",
+    "published_at": "2026-11-22",
+    "occurred_at": "2026-11-19",
+    "company": "Acquia",
+    "service": "Acquia Cloud等のDrupalクラウドプラットフォーム",
+    "region": "海外",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "IT・クラウド",
+    "title": "Drupal基盤のAcquiaに不正アクセス、顧客環境の設定情報や認証情報が複製された可能性、サービスを一時停止し認証情報の再発行を要請",
+    "summary": "Acquiaは、一部のプラットフォームとシステムで異常な活動を検知し、顧客環境の設定情報(環境変数や保存された認証情報を含む)が複製された可能性があるとして、認証情報の削除・再発行やSSL証明書の交換などを顧客に求めています。11月22日にCloud API管理を一時停止して認証情報を更新し、順次復旧しました。同社は現時点で特定の顧客データへの影響の証拠はないとしています。",
+    "note": "発生日は11月19日開始の見込み(SecurityWeek報道)で、ログ確認期間は11月16日から案内されています。影響顧客数は非公表です。公表日は正確な初報日を確認できておらず、サービスを停止した11月22日を目安にしています。",
+    "affected": [],
+    "sources": [
+      "acquia-credentials-2026-1",
+      "acquia-credentials-2026-2",
+      "acquia-credentials-2026-3"
+    ],
+    "verification_note": "Acquiaステータスページ(11/24〜27更新分、後半は一部未読)、顧客向け対応ページ、SecurityWeek(12/4)の本文を確認。認証情報の収集、サービス停止、顧客データ影響の証拠なし、件数非公表で一致。",
+    "first_seen_at": "2026-12-05",
+    "last_verified_at": "2026-12-05",
+    "publication_status": "published"
+  },
+  {
+    "id": "viewcard-viewsnet-2026",
+    "published_at": "2026-12-02",
+    "occurred_at": "2026-11-30",
+    "company": "ビューカード",
+    "service": "会員向けサイト「VIEW's NET」・ビューカードアプリ",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "金融・保険",
+    "title": "ビューカード、会員サイト「VIEW's NET」への不正アクセスで顧客4,838件の氏名・住所・生年月日などが漏えい、アプリも停止",
+    "summary": "ビューカードは12月2日、会員サイト「VIEW's NET」が11月30日に外部から不正アクセスを受け、12月1日に漏えいが判明したと公表しました。漏えいしたのは氏名、性別、生年月日、電話番号、住所で、クレジットカード番号は含まれないとされています。サイトとビューカードアプリの利用を停止し、原因を調査中です。カード決済やVIEW ALTTEは通常どおり利用できます。",
+    "note": "件数4,838は報道で伝えられた件数で、全会員数ではありません。公式発表PDFはHTTP 403で本文を読めず、報道2媒体の本文で確認しました。10月のIDCフロンティア関連の件とは別事案です。",
+    "affected": [
+      {
+        "count": 4838,
+        "unit": "records",
+        "description": "漏えいした個人情報(件)",
+        "source_id": "viewcard-viewsnet-2026-2"
+      }
+    ],
+    "sources": [
+      "viewcard-viewsnet-2026-1",
+      "viewcard-viewsnet-2026-2"
+    ],
+    "verification_note": "Security NEXT(12/4)とビジネス+IT(12/3)の本文を確認。11/30不正アクセス、12/1判明、5項目、4,838件、アプリ停止、原因調査中で一致。公式PDFは403で未確認。",
+    "first_seen_at": "2026-12-05",
+    "last_verified_at": "2026-12-05",
+    "publication_status": "published"
+  },
+  {
+    "id": "mizuno-biz-manager-2026",
+    "published_at": "2026-11-27",
+    "occurred_at": "2026-11-25",
+    "company": "ミズノ・ミズノスポーツサービス",
+    "service": "施設運営管理システム「BIZ MANAGER」",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "スポーツ",
+    "title": "ミズノの施設運営管理システム「BIZ MANAGER」に不正アクセス、80施設・約5万5千件の個人情報が漏えいの可能性",
+    "summary": "ミズノは11月25日に施設運営管理システムの管理画面への不正アクセスを確認し、11月27日の第1報では2施設・21,217人を対象としました。12月2日の第2報で対象は80施設・約5万5千件に拡大しています。氏名、生年月日、住所、電話番号、メールアドレス、施設利用履歴などが漏えいまたは漏えいした可能性があり、決済情報は保有していないとされます。アクセス経路の遮断、不正アカウント削除、個人情報保護委員会への報告が行われました。",
+    "note": "約5万5千件は件数で、人数ではありません。第1報の21,217人は人数で、単位が異なるため合算していません。ミズノ公式発表は直接確認せず、報道と兵庫県の発表資料の本文で確認しました。",
+    "affected": [
+      {
+        "count": 55000,
+        "unit": "records",
+        "description": "漏えいまたは漏えいの可能性がある個人情報(約、件)",
+        "source_id": "mizuno-biz-manager-2026-1"
+      }
+    ],
+    "sources": [
+      "mizuno-biz-manager-2026-1",
+      "mizuno-biz-manager-2026-2"
+    ],
+    "verification_note": "Security NEXT(12/4)と兵庫県発表(12/3)の本文を確認。11/25確認、11/27第1報、12/2第2報で80施設・約5万5千件、対応内容で一致。兵庫県資料は同県施設の24名分も記載。",
+    "first_seen_at": "2026-12-05",
+    "last_verified_at": "2026-12-05",
+    "publication_status": "published"
   }
 ]
