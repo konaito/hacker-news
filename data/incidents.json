@@ -19940,5 +19940,94 @@
     "first_seen_at": "2026-12-05",
     "last_verified_at": "2026-12-05",
     "publication_status": "published"
+  },
+  {
+    "id": "daimaru-address-book-2026",
+    "published_at": "2026-11-27",
+    "occurred_at": null,
+    "company": "大丸松坂屋百貨店",
+    "service": "大丸松坂屋オンラインストア(アドレス帳ダウンロード機能)",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "EC・小売",
+    "title": "大丸松坂屋百貨店、オンラインストアのアドレス帳機能が不正アクセスされ88万2,519件の個人情報が漏えい",
+    "summary": "大丸松坂屋百貨店は11月27日、オンラインストアのアドレス帳ダウンロード機能に第三者が不正アクセスし、アドレス帳に登録された依頼主・届け先の法人名、氏名、住所、電話番号、メモなど88万2,519件が漏えいしたと公表しました。退会済み利用者の情報も含まれます。会員情報、ログインパスワード、カード・決済情報は対象外とされています。",
+    "note": "件数はアドレス帳の登録件数で、人数ではありません。侵入時期・検知経緯・脆弱性の詳細は公表されていません。同社の公式発表は直接確認せず、報道2媒体の本文で確認しました。ストアとスマショピは11月29日に再開しています。",
+    "affected": [
+      {
+        "count": 882519,
+        "unit": "records",
+        "description": "漏えいしたアドレス帳の登録件数",
+        "source_id": "daimaru-address-book-2026-2"
+      }
+    ],
+    "sources": [
+      "daimaru-address-book-2026-1",
+      "daimaru-address-book-2026-2"
+    ],
+    "verification_note": "Security NEXT(11/30)とテクノエッジ(11/30)の本文を確認。アドレス帳機能への不正アクセス、88万2,519件、項目で一致。公式発表は未読。",
+    "first_seen_at": "2026-12-05",
+    "last_verified_at": "2026-12-05",
+    "publication_status": "published"
+  },
+  {
+    "id": "weleda-japan-2026",
+    "published_at": "2026-11-24",
+    "occurred_at": null,
+    "company": "ヴェレダ・ジャパン",
+    "service": "ヴェレダ公式オンラインショップ",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "EC・小売",
+    "title": "ヴェレダ・ジャパン、公式オンラインショップへの不正アクセスで個人情報19万8,792件・カード情報4万5,689件が漏えいの可能性",
+    "summary": "ヴェレダ・ジャパンは、公式オンラインショップの脆弱性を突かれてシステムが改ざんされ、2021年10月1日〜2026年6月30日の個人情報198,792件と、クレジットカード決済をした顧客のカード情報45,689件(名義・番号・有効期限・セキュリティコード)が漏えいした可能性があると11月24日に公表しました。6月30日に警察から連絡を受け、7月3日にカード決済を停止しています。",
+    "note": "件数は人数ではなく件数で、個人情報とカード情報の件数は合算していません。いずれも漏えいの可能性で、公式発表は直接確認せず報道2媒体の本文で確認しました。",
+    "affected": [
+      {
+        "count": 198792,
+        "unit": "records",
+        "description": "漏えいの可能性がある個人情報(件)",
+        "source_id": "weleda-japan-2026-1"
+      },
+      {
+        "count": 45689,
+        "unit": "records",
+        "description": "漏えいの可能性があるクレジットカード情報(件)",
+        "source_id": "weleda-japan-2026-2"
+      }
+    ],
+    "sources": [
+      "weleda-japan-2026-1",
+      "weleda-japan-2026-2"
+    ],
+    "verification_note": "Security NEXT(11/27)とネットショップ担当者フォーラム(11/25)の本文を確認。2021/10/1〜2026/6/30、198,792件、45,689件、脆弱性悪用による改ざんで一致。",
+    "first_seen_at": "2026-12-05",
+    "last_verified_at": "2026-12-05",
+    "publication_status": "published"
+  },
+  {
+    "id": "pickgo-cbcloud-2026",
+    "published_at": "2026-11-01",
+    "occurred_at": "2026-11-01",
+    "company": "CBcloud",
+    "service": "配送マッチングサービス「ピックゴー」(法人向け)",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "交通・物流",
+    "title": "CBcloudの配送プラットフォーム「ピックゴー」に不正アクセス、導入法人の顧客・配送ドライバーの情報が漏えいの可能性",
+    "summary": "CBcloudは11月1日、ピックゴー法人向けサービスへの不正アクセスを確認し、アクセス元の遮断、不正利用アカウントの停止、悪用された不具合の修正を行いました。11月3日の第2報で、顧客企業名・連絡先、集荷・配送先、ドライバーの氏名・連絡先・車両番号・配送中の位置情報などが漏えいした可能性があるとしています。銀行口座・カード情報・パスワードは対象外とされています。",
+    "note": "CBcloud全体の件数は公表されていません。導入企業の7NOW・出前館は各社が別途件数を公表していますが、単位が異なるためここでは合算していません。公式発表は直接確認せず報道2媒体の本文で確認しました。",
+    "affected": [],
+    "sources": [
+      "pickgo-cbcloud-2026-1",
+      "pickgo-cbcloud-2026-2"
+    ],
+    "verification_note": "Security NEXT(11/30)とINTERNET Watch(11/5)の本文を確認。11/1確認、11/3第2報、漏えい可能性の項目、件数未公表で一致。",
+    "first_seen_at": "2026-12-05",
+    "last_verified_at": "2026-12-05",
+    "publication_status": "published"
   }
 ]
