@@ -19725,5 +19725,59 @@
       "doordash-ai-2026-2"
     ],
     "verification_note": "BleepingComputer(12/3)とThe Record(12/4)の本文を確認。11月の攻撃、データ種別、非該当情報、人数非公表、攻撃者不明で一致。DoorDash公式FAQ本文は直接確認していない。"
+  },
+  {
+    "first_seen_at": "2026-12-05",
+    "last_verified_at": "2026-12-05",
+    "publication_status": "published",
+    "affected": [
+      {
+        "count": 2736,
+        "unit": "people",
+        "description": "お問い合わせ・予約フォームから連絡した顧客",
+        "source_id": "kyoritsu-biyo-web-2026-1"
+      }
+    ],
+    "id": "kyoritsu-biyo-web-2026",
+    "published_at": "2026-11-24",
+    "occurred_at": "2026-11-16",
+    "company": "共立美容外科",
+    "service": "公式ホームページ(問い合わせ・予約フォーム)",
+    "region": "国内",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "医療",
+    "title": "共立美容外科、公式サイトサーバへの不正アクセスで問い合わせ・予約フォーム経由の2,736名の個人情報が持ち出される",
+    "summary": "共立美容外科は、公式ホームページのサーバが11月16日以降に不正アクセスを受け、11月20日の監視で異常を検知して同日外部から遮断したと公表しました。外部専門機関の調査でフォーム経由の個人情報の持ち出しを確認しており、対象は2024年8月16日〜11月20日に連絡した2,736名です。氏名、生年月日、電話番号、メールアドレス、希望施術、相談内容などが含まれる可能性があります。",
+    "note": "住所、決済情報、カルテは対象外と説明されています。悪用の報告は受けていないとしています。11月16日は侵入開始の下限で、初回侵入日とは限りません。個人情報保護委員会と厚生労働省に報告済みです。",
+    "sources": [
+      "kyoritsu-biyo-web-2026-1",
+      "kyoritsu-biyo-web-2026-2",
+      "kyoritsu-biyo-web-2026-3"
+    ],
+    "verification_note": "共立美容外科の第1報本文(11/24)、Security NEXT、ScanNetSecurity(12/4)の本文を確認。侵入時期、遮断、2,736名、持ち出し確認で一致。"
+  },
+  {
+    "first_seen_at": "2026-12-05",
+    "last_verified_at": "2026-12-05",
+    "publication_status": "published",
+    "affected": [],
+    "id": "aba-website-outage-2026",
+    "published_at": "2026-12-03",
+    "occurred_at": "2026-11-24",
+    "company": "米国法曹協会(ABA)",
+    "service": "公式ウェブサイト・会員更新",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "サービス障害",
+    "category": "サービス",
+    "title": "米国法曹協会(ABA)、「AIを使った悪意ある活動」を理由にウェブサイトを11月24日から停止、会員更新も不可",
+    "summary": "米国法曹協会(ABA)は、11月24日に予防措置として公式サイトを停止し、12月4日時点でも復旧していません。FAQでは大量の「AIを使った悪意ある活動」に言及しており、復旧には修復とテストが必要で時期は未定です。オンラインの会員更新は利用できず、行事登録はCventで継続しています。",
+    "note": "BleepingComputerは情報源の話として侵害と身代金要求の可能性を伝えていますが未検証で、ABAは侵害・恐喝の有無に回答していません。AI関与はABAの説明のみで、使われ方は不明のためAI攻撃の件数には含めていません。データ流出は未確認です。",
+    "sources": [
+      "aba-website-outage-2026-1",
+      "aba-website-outage-2026-2"
+    ],
+    "verification_note": "BleepingComputer(12/3)とThe Record(12/4)の本文を確認。11/24停止、AI関与の説明、復旧時期未定、データ流出の有無は未回答で一致。ABA一次発表は直接確認していない。"
   }
 ]
