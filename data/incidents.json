@@ -19779,5 +19779,35 @@
       "aba-website-outage-2026-2"
     ],
     "verification_note": "BleepingComputer(12/3)とThe Record(12/4)の本文を確認。11/24停止、AI関与の説明、復旧時期未定、データ流出の有無は未回答で一致。ABA一次発表は直接確認していない。"
+  },
+  {
+    "first_seen_at": "2026-12-05",
+    "last_verified_at": "2026-12-05",
+    "publication_status": "published",
+    "affected": [
+      {
+        "count": 91364,
+        "unit": "records",
+        "description": "漏えいした可能性があるWebキャンペーン応募者の情報(最大)",
+        "source_id": "109cinemas-tokyu-recreation-2026-1"
+      }
+    ],
+    "id": "109cinemas-tokyu-recreation-2026",
+    "published_at": "2026-12-02",
+    "occurred_at": "2026-12-01",
+    "company": "東急レクリエーション(109シネマズ)",
+    "service": "映画情報ページ・チケットWeb販売",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "エンタメ",
+    "title": "109シネマズ、不正アクセスでWebキャンペーン応募者の個人情報最大9万1,364件が漏えいの可能性、チケットWeb販売を停止",
+    "summary": "東急レクリエーションは、12月1日未明に109シネマズの映画情報ページへ第三者がアクセスしたことを確認し、2014年8月〜2024年2月22日のWebキャンペーン応募者の氏名、住所、電話番号、メールアドレス、職業、年齢、シネマポイント会員番号が最大9万1,364件漏えいした可能性があると12月2日に公表しました。クレジットカード情報は含まれないとされます。12月1日夕方からオンラインチケット販売などを停止し、劇場窓口と券売機で販売しています。",
+    "note": "漏えいは確定しておらず、件数は「件」で人数ではありません。件数や対象は調査で変わる可能性があります。チケット販売ページへの侵害は調査中で、原因・侵入経路は非公表です。会社の公式発表本文は直接確認しておらず、報道2媒体の本文で確認しました。",
+    "sources": [
+      "109cinemas-tokyu-recreation-2026-1",
+      "109cinemas-tokyu-recreation-2026-2"
+    ],
+    "verification_note": "ITmedia NEWS(12/3)とSecurity NEXT(12/3)の本文を確認。12/1未明の不正アクセス、最大91,364件の漏えいの可能性、カード情報は対象外、チケットWeb販売の停止で一致。公式発表は直接確認していない。"
   }
 ]
