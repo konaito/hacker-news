@@ -10239,5 +10239,96 @@
     "type": "reporting",
     "url": "https://itdaily.com/news/cloud/rackspace-spot-hack-kubernetes-secrets/",
     "title": "Customers' Kubernetes secrets on Rackspace Spot exposed to hackers"
+  },
+  {
+    "id": "hexpm-rce-2026-1",
+    "publisher": "Hex",
+    "type": "primary",
+    "url": "https://hex.pm/blog/security-incident-on-hexpm",
+    "title": "Security incident on hex.pm"
+  },
+  {
+    "id": "hexpm-rce-2026-2",
+    "publisher": "The Hacker News",
+    "type": "reporting",
+    "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+    "title": "Hackers exploited CVSS 10.0 Hex.pm RCE"
+  },
+  {
+    "id": "hexpm-rce-2026-3",
+    "publisher": "Security Affairs",
+    "type": "reporting",
+    "url": "https://securityaffairs.com/?p=204298",
+    "title": "Hex.pm Attack Exposes a Flaw Dating Back to 2016"
+  },
+  {
+    "id": "austria-foreign-ministry-2026-1",
+    "publisher": "The Record",
+    "type": "reporting",
+    "url": "https://therecord.media/austrian-foreign-ministry-says-website-hacked",
+    "title": "Austrian Foreign Ministry says website hacked"
+  },
+  {
+    "id": "austria-foreign-ministry-2026-2",
+    "publisher": "Security Affairs",
+    "type": "reporting",
+    "url": "https://securityaffairs.com/203680/hacking/cyberattack-on-austrian-foreign-ministry-exposes-diplomatic.html",
+    "title": "Cyberattack on Austrian Foreign Ministry Exposes Diplomatic Staff Data"
+  },
+  {
+    "id": "cook-county-circuit-court-2026-1",
+    "publisher": "Chicago Sun-Times",
+    "type": "reporting",
+    "url": "https://chicago.suntimes.com/politics/2026/11/30/cook-county-court-cybersecurity-hack",
+    "title": "Cook County courts still snarled after cybersecurity incident on Thanksgiving"
+  },
+  {
+    "id": "cook-county-circuit-court-2026-2",
+    "publisher": "ABA Journal",
+    "type": "reporting",
+    "url": "https://www.abajournal.com/news/article/cybersecurity-incident-causes-cook-county-circuit-court-paper-only-switch",
+    "title": "Cybersecurity incident causes circuit court paper-only switch"
+  },
+  {
+    "id": "cook-county-circuit-court-2026-3",
+    "publisher": "The Record",
+    "type": "reporting",
+    "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+    "title": "Cyberattacks at Cook County circuit court, Alabama pension site"
+  },
+  {
+    "id": "research-panel-survey-2026-1",
+    "publisher": "リサーチパネル",
+    "type": "primary",
+    "url": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743",
+    "title": "不正アクセスによる個人情報漏えいの可能性に関するお知らせ(公式FAQ)"
+  },
+  {
+    "id": "research-panel-survey-2026-2",
+    "publisher": "ScanNetSecurity",
+    "type": "reporting",
+    "url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56938.html",
+    "title": "リサーチパネル不正アクセス"
+  },
+  {
+    "id": "monash-ivf-2026-1",
+    "publisher": "BleepingComputer",
+    "type": "reporting",
+    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "title": "Monash IVF data breach exposes fertility, patient data"
+  },
+  {
+    "id": "monash-ivf-2026-2",
+    "publisher": "iTnews",
+    "type": "reporting",
+    "url": "https://www.itnews.com.au/news/monash-ivf-says-social-engineering-helped-hackers-copy-patient-data-630868",
+    "title": "Monash IVF says social engineering helped hackers copy patient data"
+  },
+  {
+    "id": "monash-ivf-2026-3",
+    "publisher": "Cyber Daily",
+    "type": "reporting",
+    "url": "https://www.cyberdaily.au/security/14530-hacked-monash-ivf-halts-trading-after-unauthorised-data-access",
+    "title": "Hacked: Monash IVF halts trading after unauthorised data access"
   }
 ]

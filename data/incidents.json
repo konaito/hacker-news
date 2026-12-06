@@ -20304,5 +20304,142 @@
       "rackspace-spot-2026-2",
       "rackspace-spot-2026-3"
     ]
+  },
+  {
+    "id": "hexpm-rce-2026",
+    "published_at": "2026-11-24",
+    "occurred_at": "2026-11-23",
+    "company": "Hex.pm(Hex)",
+    "service": "Elixir/Erlang/Gleam向けパッケージレジストリ hex.pm",
+    "region": "GLOBAL",
+    "status": "confirmed_access",
+    "display_label": "侵入確認",
+    "category": "IT・クラウド",
+    "title": "Hex.pmのWebサーバー6台でCVE-2026-129514(CVSS 10.0)が悪用されコマンド実行、DB内のメールアドレス・パスワードハッシュ・2FA秘密情報の閲覧は否定できず",
+    "summary": "Hexは11月23日、第三者が認証前に任意コマンドを実行できる脆弱性を悪用し、hex.pmのWebサーバー6台でコマンドを実行したと公表しました。ロードバランサのログでは18:16〜18:29(UTC)に69件の悪用リクエストがあり、同社は約20分以内に修正版を展開しました。パッケージの改ざんや恒久的な侵入の痕跡は見つかっていませんが、DBの読み取りは記録されないため、データ閲覧は否定できないとしています。全ユーザーをログアウトさせ、パスワード変更と2FA再設定を求めています。",
+    "note": "DB情報の取得は確認されておらず「否定できない」段階です。レジストリ署名鍵は11月24日時点で未交換で、新しい署名方式の導入までrepo.hex.pmからの取得が推奨されています。影響ユーザー数は公表されていません。攻撃者は不明です。",
+    "affected": [],
+    "sources": [
+      "hexpm-rce-2026-1",
+      "hexpm-rce-2026-2",
+      "hexpm-rce-2026-3"
+    ],
+    "verification_note": "Hex公式ブログ(11/24)、The Hacker News、Security Affairsの本文を確認。11/23、サーバー6台、69リクエスト、20分以内の修正、DB閲覧を否定できない点で一致。SecurityWeekは403で本文未確認。",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "publication_status": "published"
+  },
+  {
+    "id": "austria-foreign-ministry-2026",
+    "published_at": "2026-11-21",
+    "occurred_at": "2026-11-12",
+    "company": "オーストリア外務省",
+    "service": "外部委託先が運営する省のウェブサイト",
+    "region": "GLOBAL",
+    "status": "confirmed_access",
+    "display_label": "不正閲覧確認",
+    "category": "官公庁・公共",
+    "title": "オーストリア外務省、外部事業者運営のウェブサイトが不正アクセスを受け、在外公館を含む職員の氏名・職務連絡先が閲覧されたと発表",
+    "summary": "オーストリア外務省は、外部サービス事業者が運営する同省のウェブサイトに11月12〜13日に第三者が不正アクセスし、ウィーン本省と在外公館の職員の氏名と業務上の連絡先が閲覧されたと発表しました。11月13日に検知され、一般市民の個人情報は影響を受けていないとしています。連邦サイバーセキュリティ庁とデータ保護当局に報告し、追加の技術的点検を命じました。",
+    "note": "閲覧された件数、データの複製の有無、侵入手口、攻撃者は公表されていません。同時期のMicrosoft障害との関連は確認されていません。発表は11月21日(ORF報道に基づくThe Record報道)で、省の一次発表は本文未確認です。",
+    "affected": [],
+    "sources": [
+      "austria-foreign-ministry-2026-1",
+      "austria-foreign-ministry-2026-2"
+    ],
+    "verification_note": "The RecordとSecurity Affairsの本文を確認。11/12〜13の不正アクセス、外部事業者運営、職員の氏名・連絡先の閲覧、市民情報は非該当で一致。省の一次発表は未確認。",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "publication_status": "published"
+  },
+  {
+    "id": "cook-county-circuit-court-2026",
+    "published_at": "2026-11-29",
+    "occurred_at": "2026-11-26",
+    "company": "クック郡巡回裁判所書記官室(米イリノイ州)",
+    "service": "CCCポータル・Enterprise Justice(Odyssey)",
+    "region": "US",
+    "status": "disruption",
+    "display_label": "システム停止",
+    "category": "官公庁・公共",
+    "title": "米クック郡巡回裁判所、感謝祭の日のサイバーインシデントでオンライン記録・申立システムが停止、紙の申立に切り替え",
+    "summary": "米イリノイ州クック郡巡回裁判所の書記官室は、11月26日(感謝祭)のサイバーセキュリティインシデントにより、CCCポータルと記録管理基盤Enterprise Justice(Odyssey)が停止したと説明しました。裁判は予定どおり開かれていますが、申立は紙で窓口に提出する必要があり、再開時期は示されていません。FBIシカゴ支局は事案を把握し関係者と連絡を取っているとしています。",
+    "note": "書記官室は個人情報が侵害された証拠はないとしています。攻撃の種類は公式に説明されておらず、ランサムウェアと断定する記述は今回確認した本文では裏付けられていないため、そう分類していません。UIC医学部の事案(uic-2026)とは別件として扱っています。",
+    "affected": [],
+    "sources": [
+      "cook-county-circuit-court-2026-1",
+      "cook-county-circuit-court-2026-2",
+      "cook-county-circuit-court-2026-3"
+    ],
+    "verification_note": "Chicago Sun-Times(11/30)、ABA Journal(12/1)、The Recordの本文を確認。感謝祭の日の発生、CCCポータル/Odysseyの停止、紙申立、個人情報侵害の証拠なしで一致。書記官室の一次発表は未確認。",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "publication_status": "published"
+  },
+  {
+    "id": "research-panel-survey-2026",
+    "published_at": "2026-11-26",
+    "occurred_at": null,
+    "company": "株式会社リサーチパネル",
+    "service": "アンケートサイト「リサーチパネル」",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "EC・サービス",
+    "title": "「リサーチパネル」で検索機能の脆弱性を突く不正アクセス、会員6,955件の氏名・メールアドレス・パスワード等が漏えいした可能性、退会者分も対象",
+    "summary": "リサーチパネルは、11月20日23時10分ごろ不正アクセスによる情報漏えいの可能性を確認し、同日サービスを停止、21日5時15分に再開しました。当初の対象6,955件はメールアドレス、パスワード、氏名、性別、郵便番号、会員ID等で、追加で1年以上前の退会者47,367件と、メールアドレスのみの62,550件も対象とされています。11月24日から対象者にメールで連絡し、パスワード変更を求めています。",
+    "note": "件数は公式ページの「件」表記で、人数には換算していません。3つの件数は対象の区分が異なり合算していません。ScanNetSecurityは検索機能の脆弱性が悪用され、別の侵入経路が後から見つかったと報じていますが、公式ページ本文にはその詳細の記載が十分にありません。公式ページは文字化けしており、文脈から判読しています。",
+    "affected": [
+      {
+        "count": 6955,
+        "unit": "records",
+        "description": "当初の漏えい可能性の対象(会員情報)の件数",
+        "source_id": "research-panel-survey-2026-1"
+      },
+      {
+        "count": 47367,
+        "unit": "records",
+        "description": "追加の対象:1年以上前の退会者情報の件数",
+        "source_id": "research-panel-survey-2026-1"
+      },
+      {
+        "count": 62550,
+        "unit": "records",
+        "description": "追加の対象:メールアドレスのみの件数",
+        "source_id": "research-panel-survey-2026-1"
+      }
+    ],
+    "sources": [
+      "research-panel-survey-2026-1",
+      "research-panel-survey-2026-2"
+    ],
+    "verification_note": "リサーチパネル公式FAQ(一次情報、文字化けあり)とScanNetSecurity(12/1)の本文を確認。11/20の確認、6,955件、サービス停止と再開、項目で一致。47,367件・62,550件は公式ページのみで確認。",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "publication_status": "published"
+  },
+  {
+    "id": "monash-ivf-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": "2026-12-01",
+    "company": "Monash IVF Group",
+    "service": "豪州の不妊治療クリニック(23拠点)",
+    "region": "GLOBAL",
+    "status": "confirmed_leak",
+    "display_label": "データ持ち出し確認",
+    "category": "医療",
+    "title": "豪Monash IVF、12月1〜2日の不正アクセスで一部患者の健康・治療情報、Medicare番号、口座情報等がコピーされたとASXに開示、取引停止",
+    "summary": "豪州の不妊治療大手Monash IVFは、12月1〜2日に特定のデータセットへの重大な不正アクセスを確認したとして、12月3日に取引停止を申請し、4日のASX開示で一部の人の健康・治療情報がアクセス・コピーされたと説明しました。情報には氏名、連絡先、生年月日、Medicare番号などの政府識別番号、一部は銀行口座・金融情報が含まれる可能性があります。ソーシャルエンジニアリングと、別経路のウェブサイトの脆弱性を通じたアクセスがあったとされます。",
+    "note": "影響を受けた人数は未公表で、調査は初期段階です。データが公開された証拠はないとされます。クリニック、検査室、日帰り病院は通常稼働し、保管中の胚・卵子・精子への影響はないとしています。ASXの一次開示は本文を直接確認できておらず、報道を通じた確認です。ランサムウェア集団の犯行声明は確認されていません。",
+    "affected": [],
+    "sources": [
+      "monash-ivf-2026-1",
+      "monash-ivf-2026-2",
+      "monash-ivf-2026-3"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "verification_note": "BleepingComputer(12/6)、iTnews(12/4)、Cyber Daily(取引停止)の本文を確認。12/1〜2の確認、ASX開示、データ種別、取引停止、患者数未公表で一致。ASX一次開示は未確認。"
   }
 ]
