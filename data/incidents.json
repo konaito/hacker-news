@@ -20136,5 +20136,35 @@
     "first_seen_at": "2026-12-05",
     "last_verified_at": "2026-12-05",
     "publication_status": "published"
+  },
+  {
+    "id": "proliance-surgeons-2026",
+    "published_at": "2026-12-02",
+    "occurred_at": null,
+    "company": "Proliance Surgeons",
+    "service": "社内ネットワーク・患者情報ファイル",
+    "region": "海外",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "医療",
+    "title": "米医療グループProliance Surgeonsで約169万人に影響、ネットワークへの不正アクセスと患者情報",
+    "summary": "米シアトルの外科・専門医療提供者Proliance Surgeonsは、9月2日にネットワークへの不正な活動を把握したと通知しています。州当局への届出では約168万9,801人が対象とされ、氏名、生年月日、医療記録番号、診断・臨床情報、保険情報などが含まれたと報じられています。ランサムウェアグループPayouts Kingが自らの流出サイトに同社を掲載したとされます。",
+    "note": "SecurityWeek(12月2日)とHIPAA Journalの2媒体の本文を確認しました。不正アクセスの開始日はSecurityWeekが7月30日、HIPAA Journalが7月26日と異なるため発生日は空欄にしています。社会保障番号の有無は両媒体で記述が食い違うため記載しません。Payouts Kingの6TB窃取という主張は攻撃者の主張で未検証です。2023年の別事件(約43万7千人)とは別件で、合算しません。同日報じられたOmni Insuranceは別事案で、報道が1媒体のため本件には含めません。",
+    "affected": [
+      {
+        "count": 1689801,
+        "unit": "people",
+        "description": "州当局への届出に基づき報じられた通知対象者数(Oregon司法省の掲載値としてHIPAA Journalが報道)。",
+        "source_id": "proliance-surgeons-2026-2"
+      }
+    ],
+    "sources": [
+      "proliance-surgeons-2026-1",
+      "proliance-surgeons-2026-2"
+    ],
+    "verification_note": "SecurityWeekとHIPAA Journalの本文を確認。通知対象約169万人、9月2日の不正活動把握、Payouts Kingの掲載で一致。州届出PDF(mass.gov)はHTTP 403、California AG PDFはサイズ超過で本文を確認できず、一次本文は未確認。独立した2媒体の条件で公開。",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "publication_status": "published"
   }
 ]
