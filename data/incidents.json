@@ -20441,5 +20441,106 @@
     "first_seen_at": "2026-12-06",
     "last_verified_at": "2026-12-06",
     "verification_note": "BleepingComputer(12/6)、iTnews(12/4)、Cyber Daily(取引停止)の本文を確認。12/1〜2の確認、ASX開示、データ種別、取引停止、患者数未公表で一致。ASX一次開示は未確認。"
+  },
+  {
+    "id": "zozo-dev-env-2026",
+    "published_at": "2026-11-27",
+    "occurred_at": "2026-10-21",
+    "company": "ZOZO",
+    "service": "ZOZOTOWN・WEAR by ZOZO",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "EC・小売",
+    "title": "ZOZO、開発環境の脆弱性から本番DBへ不正アクセス、最大約594万人分の注文情報等に加え取引先・従業員情報も漏えいの可能性",
+    "summary": "ZOZOは11月27日、10月21日に検知したZOZOTOWNとWEAR by ZOZOへの不正アクセスを公表しました。開発環境の脆弱性を突かれ、管理ページから本番クラウドの認証情報が取得され、オンプレミス本番DBの一部にも到達されたと説明しています。開発環境DBには過去の本番データの複製があり、最大約594万人分の注文情報等が漏えいした可能性があります。12月4日には取引先・従業員の情報も対象と追加公表されました。",
+    "note": "確認された本番DBからの取得は1人分とされ、他は「最大」の可能性ベースです。顧客の氏名・連絡先はマスク済みで、クレジットカード・銀行口座・パスワードは含まれないとされます。12月4日の追加分(ITmedia報道)は取引先3,324社の社名・住所・電話番号等、うち1,506社の振込口座情報、取引先担当者最大約2.8万人・従業員最大約3.8万人の氏名等で、この追加分はITmedia単独の確認です。11月20日公表のKARTE経由の別件とは区別しています。ZOZOの一次発表は本文を直接確認できていません。",
+    "affected": [
+      {
+        "count": 5940000,
+        "unit": "people",
+        "description": "開発環境で漏えいの可能性がある注文情報等の対象者(最大・約)",
+        "source_id": "zozo-dev-env-2026-2"
+      },
+      {
+        "count": 456000,
+        "unit": "people",
+        "description": "ギフトメッセージカード画像の対象者(最大・約)",
+        "source_id": "zozo-dev-env-2026-2"
+      },
+      {
+        "count": 2020,
+        "unit": "people",
+        "description": "WEAR by ZOZO検証環境の会員データ対象者(最大)",
+        "source_id": "zozo-dev-env-2026-2"
+      },
+      {
+        "count": 28000,
+        "unit": "people",
+        "description": "取引先個人の氏名(最大・約、12/4追加分)",
+        "source_id": "zozo-dev-env-2026-3"
+      },
+      {
+        "count": 38000,
+        "unit": "people",
+        "description": "従業員の氏名・社員番号(最大・約、12/4追加分)",
+        "source_id": "zozo-dev-env-2026-3"
+      }
+    ],
+    "sources": [
+      "zozo-dev-env-2026-1",
+      "zozo-dev-env-2026-2",
+      "zozo-dev-env-2026-3"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "verification_note": "ビジネス+IT、TECHNO EDGE、ITmedia NEWSの本文を確認。10/21検知、11/27公表、開発環境経由の侵入、最大約594万人分、本番DB1人分の取得確認で一致。取引先・従業員の追加分はITmedia単独。ZOZO一次発表は未確認。"
+  },
+  {
+    "id": "rotterdam-port-employee-2026",
+    "published_at": "2026-12-03",
+    "occurred_at": null,
+    "company": "Port of Rotterdam Authority",
+    "service": "ロッテルダム港湾公社の従業員情報",
+    "region": "GLOBAL",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "交通・物流",
+    "title": "欧州最大のロッテルダム港湾公社、サイバー攻撃で従業員の氏名・役職・業務連絡先に不正アクセスと発表",
+    "summary": "ロッテルダム港湾公社は月曜日の声明で、最近のサイバー攻撃により従業員の個人情報に第三者がアクセスしたと発表しました。対象は氏名、役職、業務用電話番号、メールアドレスで、検知後ただちにシステムを保護し、影響を受けた人に連絡、外部専門家と調査しています。",
+    "note": "船舶の運航への影響はなく、顧客・取引先データへのアクセスの兆候もないとしています。検知日、影響人数、攻撃者は未公表で、犯行声明も確認されていません。公社の一次声明は本文を直接確認できておらず、The RecordとBleepingComputerの報道を通じた確認です。",
+    "affected": [],
+    "sources": [
+      "rotterdam-port-employee-2026-1",
+      "rotterdam-port-employee-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "verification_note": "The Record(12/3)とBleepingComputer(12/3)の本文を確認。従業員情報の種類、運航・顧客データへの影響なし、人数・検知日未公表で一致。公社の一次声明は未確認。"
+  },
+  {
+    "id": "bred-banque-populaire-2026",
+    "published_at": "2026-12-02",
+    "occurred_at": "2026-12-01",
+    "company": "BRED Banque Populaire",
+    "service": "仏銀行(BPCEグループ)のネットバンキング・顧客データ",
+    "region": "GLOBAL",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "金融",
+    "title": "仏BRED Banque Populaire、12月1日のサイバー攻撃で顧客データ流出を確認、顧客の3%未満が対象、ネット銀行・アプリを一時停止",
+    "summary": "仏BPCEグループのBREDは12月2日、前日の12月1日にサイバー攻撃を受けデータが流出したと確認しました。AFPへの説明で影響は約170万人の顧客の3%未満とされ、予防措置としてウェブサイトとアプリ、一部の取引を一時停止しました。The Recordによれば、流出したのは一部顧客の個人識別情報とIBANで、当局に通知し刑事告訴しています。",
+    "note": "正確な人数は未公表です。データ種別はThe Recordのみが個人識別情報とIBANと報じ、MoneyVoxは銀行が内容を説明していないとしています。不正な取引や金銭的被害は現時点で確認されていません。侵入経路と攻撃者は未公表です。銀行の一次発表は本文を直接確認できていません。",
+    "affected": [],
+    "sources": [
+      "bred-banque-populaire-2026-1",
+      "bred-banque-populaire-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "verification_note": "The Record(12/3)とMoneyVox(12/2)の本文を確認。12/1の攻撃、12/2の確認、顧客3%未満、サービス一時停止、不正取引未確認で一致。データ種別は報道間で差があり、銀行の一次発表は未確認。"
   }
 ]
