@@ -20166,5 +20166,143 @@
     "first_seen_at": "2026-12-06",
     "last_verified_at": "2026-12-06",
     "publication_status": "published"
+  },
+  {
+    "id": "woolworths-everyday-rewards-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": null,
+    "company": "Woolworths Group",
+    "service": "顧客データベース・Everyday Rewards",
+    "region": "海外",
+    "status": "confirmed_leak",
+    "display_label": "情報窃取確認",
+    "category": "小売",
+    "title": "豪小売最大手Woolworths、顧客データベースへの不正アクセスで約1,400万件の会員・顧客記録が対象、氏名・連絡先・生年月日など",
+    "summary": "豪Woolworths Groupは12月4日、サイバー犯罪者が顧客データベースに不正アクセスしたと公表しました。対象データベースには豪州の会員・顧客記録が約1,400万件あり、氏名、メールアドレス、電話番号、住所、生年月日、Everyday Rewardsカード番号が含まれます。クレジットカード・銀行情報、パスワード、取引履歴は対象外とされ、システムは隔離されオフラインです。Everyday Rewardsのアプリとサイトは一時的に制限されています。",
+    "note": "約1,400万件はデータベースが保持する記録数で、実際に影響を受けた人数は同社が調査中です。同社は12月4日のCEOメッセージで「窃取」、12月6日の更新で「流出(exposed)」と表現しており、発見時期や身代金要求の有無は未公表です。ニュージーランドと法人顧客は対象外です。Colesの事案との関連は不明で別件として扱います。",
+    "affected": [
+      {
+        "count": 14000000,
+        "unit": "records",
+        "description": "対象データベースが保持する豪州の会員・顧客記録の概数(実際の影響人数は調査中)",
+        "source_id": "woolworths-everyday-rewards-2026-1"
+      }
+    ],
+    "verification_note": "Woolworths Group公式発表(12/6更新版)とBleepingComputer(12/4)の本文を確認。約1,400万件の記録、データ項目、対象外情報、ACSC・OAICへの通知で一致。",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "publication_status": "published",
+    "sources": [
+      "woolworths-everyday-rewards-2026-1",
+      "woolworths-everyday-rewards-2026-2"
+    ]
+  },
+  {
+    "id": "mixpanel-oss-vuln-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": "2026-11-26",
+    "company": "Mixpanel",
+    "service": "Webアプリケーション(メディアアップロード)",
+    "region": "海外",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "IT・クラウド",
+    "title": "分析基盤Mixpanel、OSSの脆弱性を悪用され一部顧客に影響、全ユーザーをサインアウトし認証情報を更新",
+    "summary": "Mixpanelは12月4日、Webアプリで使うサードパーティのOSSの脆弱性を第三者に悪用されたと公表しました。11月26日に攻撃者がメディアアップロードのエンドポイントを悪用し始め、11月30日に不審な活動を検知、12月1日に原因を特定して対処しました。一部の顧客に影響があり、該当顧客へ直接通知しています。全ユーザーのサインアウト、内部認証情報の更新、OAuth連携の失効などを実施しました。",
+    "note": "影響顧客数、アクセスされたデータの種類、窃取の有無、悪用された脆弱性の名称は未公表です。2025年11月の別の侵害とは別事案として扱います。",
+    "affected": [],
+    "verification_note": "Mixpanel公式セキュリティ更新(trust.mixpanel.com/updates)とBleepingComputer(12/5)の本文を確認。11/26悪用開始、11/30検知、12/1原因特定、12/4顧客通知、データ種別と件数は未公表で一致。",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "publication_status": "published",
+    "sources": [
+      "mixpanel-oss-vuln-2026-1",
+      "mixpanel-oss-vuln-2026-2"
+    ]
+  },
+  {
+    "id": "anrakutei-server-2026",
+    "published_at": "2026-12-02",
+    "occurred_at": "2026-11-27",
+    "company": "安楽亭",
+    "service": "顧客・従業員情報を保管するサーバー",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "情報流出確認",
+    "category": "飲食",
+    "title": "焼肉チェーンの安楽亭、サーバーへの不正アクセスで約56万件の顧客・従業員情報が外部に持ち出される",
+    "summary": "安楽亭は12月2日、第三者がサーバーに不正アクセスし、保管していた個人情報約56万件が外部に持ち出されたと公表しました。11月28日に不審な通信記録を確認し、調査で11月27日の侵入が判明しました。対象は予約・テイクアウト客、アプリ会員、問い合わせ客、子会社アークミールのメルマガ会員、現・元従業員で、項目は氏名、連絡先、メールアドレスなど区分により異なります。銀行口座・クレジットカード情報は含まれないとされます。",
+    "note": "約56万件は件数(records)で、人数ではありません。侵入経路は未公表です。個人情報保護委員会に報告し、警察にも届け出済みで、二次被害は確認されていないと説明されています。",
+    "affected": [
+      {
+        "count": 560000,
+        "unit": "records",
+        "description": "外部に持ち出された個人情報の件数(顧客・従業員を含む概数)",
+        "source_id": "anrakutei-server-2026-1"
+      }
+    ],
+    "verification_note": "Security NEXT(12/3)とビジネス+IT(12/2)の本文を確認。11/27侵入、11/28検知、約56万件、対象6区分、カード・口座情報なしで一致。安楽亭公式発表は本文未確認。",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "publication_status": "published",
+    "sources": [
+      "anrakutei-server-2026-1",
+      "anrakutei-server-2026-2"
+    ]
+  },
+  {
+    "id": "cinemas109-tokyu-rec-2026",
+    "published_at": "2026-12-02",
+    "occurred_at": "2026-12-01",
+    "company": "東急レクリエーション(109シネマズ)",
+    "service": "109シネマズ公式サイト・チケット販売",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいのおそれ",
+    "category": "エンタメ",
+    "title": "109シネマズ、公式サイトへの不正アクセスで最大9万1,364件の個人情報が漏えいのおそれ、チケット販売を停止し12月7日は全国で休館",
+    "summary": "109シネマズを運営する東急レクリエーションは、12月1日早朝に第三者が公式サイトの映画情報ページなどに不正アクセスしたと公表しました。2014年8月から2024年2月までの一部WEBキャンペーン応募者の最大9万1,364件(氏名、住所、電話番号、メールアドレス、職業、年齢、シネマポイント会員番号)が漏えいしたおそれがあります。クレジットカード情報は含まれないとされています。オンライン販売に加え、12月4日以降は劇場窓口・券売機でも新規販売を停止し、12月7日はほとんどの劇場が休館します。",
+    "note": "9万1,364件は漏えいのおそれがある最大件数で、範囲は調査で変わる可能性があります。侵入手口は未公表です。Impress Watchの関連見出しにある約170万件の可能性という情報は本文で確認できておらず、本記録には含めません。",
+    "affected": [
+      {
+        "count": 91364,
+        "unit": "records",
+        "description": "漏えいのおそれがある個人情報の最大件数(キャンペーン応募者)",
+        "source_id": "cinemas109-tokyu-rec-2026-3"
+      }
+    ],
+    "verification_note": "Security NEXT(12/3)、Impress Watch(12/2)、Techno-Edge(12/4)の本文を確認。12/1の不正アクセス、最大9万1,364件、7項目、カード情報なし、販売停止で一致。公式発表は本文未確認。",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "publication_status": "published",
+    "sources": [
+      "cinemas109-tokyu-rec-2026-1",
+      "cinemas109-tokyu-rec-2026-2",
+      "cinemas109-tokyu-rec-2026-3"
+    ]
+  },
+  {
+    "id": "rackspace-spot-2026",
+    "published_at": "2026-11-21",
+    "occurred_at": "2026-11-17",
+    "company": "Rackspace Technology",
+    "service": "Rackspace Spot(クラウド基盤)",
+    "region": "US",
+    "status": "confirmed_access",
+    "display_label": "侵害確認・サービス終了",
+    "category": "IT・クラウド",
+    "title": "Rackspace Spotで漏えい認証情報により侵入、顧客クラスターのKubernetes Secretsを閲覧された可能性、サービスは12月8日に終了",
+    "summary": "Rackspaceは、11月17日に漏えいした認証情報を使った第三者がSpotの一部組織でユーザーになりすまし、Podを作成してKubernetes Secretsを閲覧できる状態にあったと顧客に通知しました。同社は11月18日に顧客の報告で把握し、トークンの失効や鍵の更新を行いました。その後Spotの提供終了を決め、12月8日にサービスを停止します。顧客にはトークン再発行とSecretsのローテーションを求めています。",
+    "note": "影響顧客数とデータ窃取の有無は未公表です。「閲覧できた」は影響組織のクラスターでSecretsを読める権限があったという説明で、実際に特定データが持ち出されたとは確認されていません。Platform9側の説明では、監視システムが漏えいした認証情報で侵害されたとされます。Rackspaceの一次通知は本文を直接確認できていません。",
+    "affected": [],
+    "verification_note": "BleepingComputer、The Register(11/26)、itdailyの本文を確認。11/17の侵入、11/18の発見、Secrets閲覧可能、12/8のサービス終了で一致。Rackspace公式ステータスページは本文未確認。",
+    "first_seen_at": "2026-12-06",
+    "last_verified_at": "2026-12-06",
+    "publication_status": "published",
+    "sources": [
+      "rackspace-spot-2026-1",
+      "rackspace-spot-2026-2",
+      "rackspace-spot-2026-3"
+    ]
   }
 ]
