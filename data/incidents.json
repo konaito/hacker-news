@@ -20618,5 +20618,81 @@
     "first_seen_at": "2026-12-07",
     "last_verified_at": "2026-12-07",
     "verification_note": "ヤマトHD公式発表(11/25)とScanNetSecurity(12/7)の本文を確認。11/13の不正アクセス、11/17の通知と受付停止、外国語依頼チャットの氏名・住所・電話番号で一致。"
+  },
+  {
+    "id": "osaic-wealth-2026",
+    "published_at": "2026-12-02",
+    "occurred_at": "2026-11-01",
+    "company": "Osaic Wealth",
+    "service": "顧客・金融専門家向けシステム",
+    "region": "US",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "金融",
+    "title": "米Osaic Wealthで不正アクセス、約334万人の個人情報が影響を受ける",
+    "summary": "米金融大手Osaic Wealthは、2026年11月1日〜9日に同社システムへ不正アクセスがあったと確認し、顧客へ通知しました。州当局への届出では影響を受けた個人は3,336,120人とされています。",
+    "note": "対象情報は氏名、社会保障番号、口座番号、電話番号、メールアドレスなどです。侵入経路は同社から公表されておらず、ランサムウェアグループの犯行声明も確認されていません。件数は州当局の届出に基づく人数です。",
+    "affected": [
+      {
+        "count": 3336120,
+        "unit": "people",
+        "description": "影響を受けた個人(州当局への届出ベース)",
+        "source_id": "osaic-wealth-2026-1"
+      }
+    ],
+    "sources": [
+      "osaic-wealth-2026-1",
+      "osaic-wealth-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-07",
+    "last_verified_at": "2026-12-07",
+    "verification_note": "BleepingComputer(12/2)とWealthManagement.com(12/2)本文で、11/1〜9の不正アクセス、3,336,120人(州当局への届出)、情報項目、同社の確認を照合。侵入経路は未公表。"
+  },
+  {
+    "id": "afp-forum-2026",
+    "published_at": "2026-11-27",
+    "occurred_at": "2026-11-26",
+    "company": "Agence France-Presse (AFP)",
+    "service": "AFP Forum(配信プラットフォーム)",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "サイバー攻撃で障害",
+    "category": "メディア",
+    "title": "AFP、サイバー攻撃で報道配信プラットフォーム「AFP Forum」を停止",
+    "summary": "AFPは2026年11月26日未明にサイバー攻撃を受け、加盟メディアが記事・写真・動画を取得する「AFP Forum」を予防措置として停止しました。復旧時期は示されていません。",
+    "note": "情報の窃取、ランサムウェアの使用、他システムへの影響、攻撃者、侵入経路はいずれも未確認です。AFPは外部専門家と調査し、購読者へ代替手段を提供しているとされます。発生時刻は報道により25〜26日夜〜26日未明で、26日未明として記録しています。",
+    "affected": [],
+    "sources": [
+      "afp-forum-2026-1",
+      "afp-forum-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-07",
+    "last_verified_at": "2026-12-07",
+    "verification_note": "The Record(11/27)とLe Monde Informatique(11/27)本文で、AFP Forumの停止、AFP経営陣の確認、データ流出・攻撃者は未確認であることを照合。"
+  },
+  {
+    "id": "init-ticket-apps-2026",
+    "published_at": "2026-12-02",
+    "occurred_at": "2026-11-25",
+    "company": "INIT Cloud Solutions GmbH",
+    "service": "Deutschlandticket等のチケットアプリ基盤",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "システム障害",
+    "category": "運輸・交通",
+    "title": "独INITのIT障害でDeutschlandticketなど複数の公共交通チケットアプリが利用不能に",
+    "summary": "独INIT Cloud Solutionsは、11月25日にIT基盤の異常を検知し、12月1日にITセキュリティインシデントを確認しました。Deutschlandticketアプリなどでログインやチケット購入・表示ができない状態が続いています。",
+    "note": "サイバー攻撃かどうか、個人情報の流出の有無は未確認で、INITは影響人数も公表していません。復旧時期も示されていません。ICカード型のチケットは影響を受けないと一部事業者が説明しています。",
+    "affected": [],
+    "sources": [
+      "init-ticket-apps-2026-1",
+      "init-ticket-apps-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-07",
+    "last_verified_at": "2026-12-07",
+    "verification_note": "The Record(12/2)とMobiflip(12/3)本文で、INIT Cloud Solutionsの11/25検知、12/1の公式確認、各種チケットアプリ障害、原因・個人情報流出は未確認であることを照合。"
   }
 ]
