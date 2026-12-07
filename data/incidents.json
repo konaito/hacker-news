@@ -1,5 +1,88 @@
 [
   {
+    "first_seen_at": "2026-12-07",
+    "last_verified_at": "2026-12-07",
+    "publication_status": "published",
+    "id": "autobacs-autostyle-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": "2026-11-28",
+    "company": "オートバックスセブン",
+    "service": "通販サイト「オートスタイル」",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "EC・小売",
+    "title": "オートバックスセブンの通販サイトに不正アクセス、会員最大3万8,510件の個人情報漏えいのおそれと不審メール配信",
+    "summary": "オートバックスセブンは、通販サイトが不正アクセスを受け、会員の個人情報が漏えいしたおそれがあると発表しました。Security NEXTによれば、11月28日〜30日に不正アクセスとサイトのメール機能の悪用があり、約3万2,700人へ不審なメールが送られました。",
+    "note": "対象は会員情報(氏名、住所、電話番号、メールアドレス)最大38,510件と、Security NEXT報道による配送先情報の累計約117,170件で、単位が異なるため合算していません。NHKは件数を最大3万8510件と伝えています。サイトの脆弱性の悪用が原因としており、サイトは停止中で再開時期は未公表です。実際に外部へ持ち出されたかは確認されていません。",
+    "affected": [
+      {
+        "count": 38510,
+        "unit": "records",
+        "description": "漏えいのおそれがある会員情報の件数(最大)",
+        "source_id": "autobacs-autostyle-2026-1"
+      }
+    ],
+    "sources": [
+      "autobacs-autostyle-2026-1",
+      "autobacs-autostyle-2026-2"
+    ],
+    "verification_note": "Security NEXT(12/7)本文とNHK(12/4)で、不正アクセス、会員情報最大38,510件、不審メール配信を照合。11/28〜30の発生日、メール配信人数、配送先件数はSecurity NEXTのみ。会社の公式発表本文は未確認。"
+  },
+  {
+    "first_seen_at": "2026-12-07",
+    "last_verified_at": "2026-12-07",
+    "publication_status": "published",
+    "id": "nrg-energy-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": null,
+    "company": "NRG Energy",
+    "service": "社内データ(顧客・見込み顧客情報を含む)",
+    "region": "US",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "エネルギー",
+    "title": "米電力大手NRG Energy、第三者に顧客情報を含む社内データを取得されたとSECに報告",
+    "summary": "NRG Energyは12月4日付のForm 8-Kで、第三者が顧客情報を含む同社データを取得したと報告しました。取得された情報は主に顧客・見込み顧客の氏名、住所、生年月日とみられるとしています。",
+    "note": "影響人数、発生日、侵入経路は未公表です。同社は発電設備や顧客へのサービス提供に影響はなく、重大な影響は見込まないとしています。SecurityWeekによると、LockBitが11月30日に子会社Direct Energyを自らのリークサイトに掲載したと報じられていますが、サンプルなどの証拠はなく、本件との関係は未確認のため、攻撃者の主張として扱っていません。",
+    "affected": [],
+    "sources": [
+      "nrg-energy-2026-1",
+      "nrg-energy-2026-2"
+    ],
+    "verification_note": "SEC提出のForm 8-K本文(Item 8.01)とSecurityWeek(12/7)本文で、第三者によるデータ取得、情報項目、重大性なしとの判断、人数非公表を照合。LockBit主張は未検証。"
+  },
+  {
+    "first_seen_at": "2026-12-07",
+    "last_verified_at": "2026-12-07",
+    "publication_status": "published",
+    "id": "mhlw-tomoiku-2026",
+    "published_at": "2026-12-03",
+    "occurred_at": null,
+    "company": "厚生労働省(委託先:博報堂、再委託先:コクーンエイト)",
+    "service": "共働き・共育て推進事業「共育(トモイク)プロジェクト」サイト",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "行政・公共",
+    "title": "厚労省委託の共育プロジェクトサイトに不正アクセス、6,508人分の個人情報が漏えいした可能性",
+    "summary": "厚生労働省は12月3日、委託事業「共育(トモイク)プロジェクト」のサイトが第三者から不正アクセスを受け、個人情報が漏えいしたおそれがあると公表しました。委託先の博報堂と再委託先コクーンエイトから報告があったとしています。",
+    "note": "対象は投稿型コンテンツ利用者・イベント申込者のメールアドレスと電話番号、一部企業担当者の氏名・連絡先で、公表上の件数は6,508名分です。不正アクセスの発生日は未公表で、実際に持ち出されたかは確認されておらず、悪用や二次被害も確認されていません。データの改ざん・削除の形跡もないとしています。攻撃元IPの遮断と不正プログラムの除去を実施済みです。",
+    "affected": [
+      {
+        "count": 6508,
+        "unit": "people",
+        "description": "漏えいのおそれがある個人情報の対象者数(厚労省公表の「6,508名分」)",
+        "source_id": "mhlw-tomoiku-2026-1"
+      }
+    ],
+    "sources": [
+      "mhlw-tomoiku-2026-1",
+      "mhlw-tomoiku-2026-2"
+    ],
+    "verification_note": "厚労省報道発表(12/3)本文とSecurity NEXT(12/7)本文で、不正アクセス、対象情報、6,508名分、対応、二次被害未確認を照合。発生日は未公表。"
+  },
+  {
     "id": "zonexpert-amazon-seller-account-2026",
     "published_at": "2026-10-01",
     "occurred_at": "2025-08-08",
