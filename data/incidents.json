@@ -1,5 +1,95 @@
 [
   {
+    "first_seen_at": "2026-12-08",
+    "last_verified_at": "2026-12-08",
+    "publication_status": "published",
+    "id": "afc-ec-2026",
+    "published_at": "2026-11-26",
+    "occurred_at": "2026-11-22",
+    "company": "エーエフシー",
+    "service": "公式ECサイト",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "EC・小売",
+    "title": "エーエフシーの公式ECサイトに管理者アカウントで不正ログイン、顧客最大30万2,580名の情報が漏えいの可能性",
+    "summary": "エーエフシーは11月26日、第三者が管理者アカウントでECサイトにログインし、顧客情報の閲覧とデータのダウンロードを行ったと公表しました。",
+    "note": "11月22日に不正ログインがあり、23日にEC基盤運営会社の監視で発覚、同日アカウントを無効化しました。対象は最大302,580名(顧客)で、氏名、連絡先、生年月日、購入履歴、問い合わせ内容などが含まれえます。クレジットカード番号・セキュリティコード・ECサイトのログインパスワードは含まれないとしています。個人情報保護委員会へ報告予定です。",
+    "affected": [
+      {
+        "count": 302580,
+        "unit": "people",
+        "description": "漏えいの可能性がある顧客数",
+        "source_id": "afc-ec-2026-1"
+      }
+    ],
+    "sources": [
+      "afc-ec-2026-1",
+      "afc-ec-2026-2"
+    ],
+    "verification_note": "会社公式お知らせ本文とScanNetSecurity(12/8)本文で、11/22不正ログイン、302,580名、項目、カード情報除外を照合。"
+  },
+  {
+    "first_seen_at": "2026-12-08",
+    "last_verified_at": "2026-12-08",
+    "publication_status": "published",
+    "id": "lolipop-pepabo-2026",
+    "published_at": "2026-11-27",
+    "occurred_at": "2026-11-24",
+    "company": "GMOペパボ",
+    "service": "ロリポップ!レンタルサーバー等4サービス",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "IT・クラウド",
+    "title": "GMOペパボのロリポップ!に不正アクセス、顧客情報516,564件が漏えいし一部パスワードは平文",
+    "summary": "GMOペパボは11月27日、ロリポップ!の4サービスの顧客情報がデータ分析基盤経由で外部に持ち出されたと公表しました。11月24日に監査ログで不審なダウンロードを検知し、経路を遮断したとしています。",
+    "note": "漏えい項目は氏名、郵便番号、都道府県、メールアドレス、一部の生年月日で、件数は顧客516,564件です。一部顧客の初期FTP等パスワード(8,322件)、ユーザー専用ページ初期パスワード(4,170件)、Basic認証ID・パスワード(105,608件)も平文で漏えいしました。クレジットカード・銀行口座情報は含まれず、不正利用は未確認、総務省へ報告済みです。調査は継続中です。",
+    "affected": [
+      {
+        "count": 516564,
+        "unit": "records",
+        "description": "漏えいした顧客情報の件数(公式は「顧客」単位)",
+        "source_id": "lolipop-pepabo-2026-1"
+      }
+    ],
+    "sources": [
+      "lolipop-pepabo-2026-1",
+      "lolipop-pepabo-2026-2"
+    ],
+    "verification_note": "GMOペパボ公式お知らせ本文とScanNetSecurity(12/8)本文で、検知日、対象サービス、516,564件、項目、カード情報なしを照合。パスワード件数はScanNetSecurityと公式で表記が異なるため公式の数値を採用。"
+  },
+  {
+    "first_seen_at": "2026-12-08",
+    "last_verified_at": "2026-12-08",
+    "publication_status": "published",
+    "id": "fukoku-life-mypage-2026",
+    "published_at": "2026-12-02",
+    "occurred_at": "2026-12-01",
+    "company": "富国生命保険相互会社",
+    "service": "フコク生命お客さまマイページ",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "金融・保険",
+    "title": "富国生命のお客さまマイページに不正アクセス、最大約52万人の個人情報が漏えいした可能性",
+    "summary": "富国生命は12月2日、「お客さまマイページ」への第三者による不正アクセスと情報漏えいについて公表しました。12月1日に通常と異なる大量のアクセスを検知し、調査で不正アクセスが判明したとしています。",
+    "note": "対象となる可能性があるのは約52万人です。契約者名、被保険者名、生年月日、性別、住所、電話番号、記号証券番号、口座振替契約では口座情報が含まれうるとされます。マイページは停止中で、影響範囲は調査中、対象者へ順次連絡するとしています。侵入手口は未公表です。",
+    "affected": [
+      {
+        "count": 520000,
+        "unit": "people",
+        "description": "影響を受ける可能性がある顧客数(約)",
+        "source_id": "fukoku-life-mypage-2026-1"
+      }
+    ],
+    "sources": [
+      "fukoku-life-mypage-2026-1",
+      "fukoku-life-mypage-2026-2"
+    ],
+    "verification_note": "ScanNetSecurity(12/8)本文とNHK(12/2)本文で、不正アクセス、最大約52万人、氏名・住所等を照合。情報項目・12/1検知・サービス停止はScanNetSecurityのみ。会社公式PDFは取得したが本文を抽出できず未確認。"
+  },
+  {
     "first_seen_at": "2026-12-07",
     "last_verified_at": "2026-12-07",
     "publication_status": "published",
