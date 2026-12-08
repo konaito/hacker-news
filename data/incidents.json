@@ -20867,5 +20867,87 @@
     "first_seen_at": "2026-12-07",
     "last_verified_at": "2026-12-07",
     "verification_note": "The Record(12/2)とMobiflip(12/3)本文で、INIT Cloud Solutionsの11/25検知、12/1の公式確認、各種チケットアプリ障害、原因・個人情報流出は未確認であることを照合。"
+  },
+  {
+    "id": "auspost-cyber-2026",
+    "published_at": "2026-12-08",
+    "occurred_at": null,
+    "company": "Australia Post",
+    "service": "顧客・従業員データ",
+    "region": "海外",
+    "status": "confirmed_leak",
+    "display_label": "情報取得確認",
+    "category": "運輸・物流",
+    "title": "豪州郵便公社Australia Post、不正アクセスで顧客約500万人と従業員約33.5万人の情報にアクセスされたと公表",
+    "summary": "Australia Postは12月8日、第三者が顧客と従業員の一部データにアクセスしたサイバーセキュリティインシデントを公表しました。顧客約500万人の氏名・住所・メールアドレス、従業員・元従業員約33.5万人の連絡先や生年月日などが対象です。",
+    "note": "銀行・クレジットカード情報や身分証明書類は対象外と説明。インシデントは封じ込め済みで事業・サービスへの影響はないとしています。侵入経路と正確な発生日は未公表で、調査と通知が続いています。",
+    "affected": [
+      {
+        "count": 5000000,
+        "unit": "people",
+        "description": "影響を受けた顧客(約)",
+        "source_id": "auspost-cyber-2026-1"
+      },
+      {
+        "count": 335000,
+        "unit": "people",
+        "description": "影響を受けた現・元従業員(約)",
+        "source_id": "auspost-cyber-2026-1"
+      }
+    ],
+    "sources": [
+      "auspost-cyber-2026-1",
+      "auspost-cyber-2026-2"
+    ],
+    "verification_note": "Australia Post公式声明(12/8)とBleepingComputer(12/8)本文で、約500万人の顧客・約33.5万人の従業員、情報項目、封じ込め済み、金融情報等は対象外を照合。侵入経路は未公表。",
+    "first_seen_at": "2026-12-08",
+    "last_verified_at": "2026-12-08",
+    "publication_status": "published"
+  },
+  {
+    "id": "lg-energy-solution-2026",
+    "published_at": "2026-12-08",
+    "occurred_at": "2026-12-06",
+    "company": "LG Energy Solution",
+    "service": "社内システム・世界の生産拠点",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "サイバー攻撃で停止",
+    "category": "製造・メーカー",
+    "title": "韓国LGエナジーソリューション、サイバー攻撃を受け世界の生産拠点を一時停止",
+    "summary": "LGエナジーソリューションは12月6日未明にサイバー攻撃を確認し、ネットワークを遮断して国内外の生産を予防的に停止しました。7日夜までに15拠点中10拠点が復旧・生産再開したと報じられています。",
+    "note": "ランサムウェアの疑いと報じられていますが、同社は種類を確認していません。データの暗号化・窃取の有無、侵入経路、影響の範囲は未確認で、犯行声明も確認されていません。11月27日の取引先アカウント管理システム由来の従業員メール流出との関連は調査中とされています。",
+    "affected": [],
+    "sources": [
+      "lg-energy-solution-2026-1",
+      "lg-energy-solution-2026-2"
+    ],
+    "verification_note": "BleepingComputer(12/7)とMoneyToday(12/6)本文で、12/6の攻撃確認、ネットワーク遮断、生産停止、KISAへの届出、調査中を照合。ランサムウェアは疑いのみ。",
+    "first_seen_at": "2026-12-08",
+    "last_verified_at": "2026-12-08",
+    "publication_status": "published"
+  },
+  {
+    "id": "turnitin-2026",
+    "published_at": "2026-12-08",
+    "occurred_at": "2026-10-01",
+    "company": "Turnitin",
+    "service": "Similarity、SimCheck、iThenticate、Feedback Studio",
+    "region": "US",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "教育",
+    "title": "米Turnitin、10月1日〜11月23日の不正アクセスで一部利用者の氏名・メールアドレスが影響を受けた可能性",
+    "summary": "教育向け盗用検知のTurnitinは、10月1日から11月23日まで第三者が一部システムに不正アクセスしたと公表しました。一部利用者の氏名とメールアドレスが影響を受けた可能性があるとしています。",
+    "note": "学生の提出物にアクセスされた形跡はないとCEO書簡で説明。影響人数は未公表で、12月14日に各機関へ正式通知、1月8日までに通知方法を決定する予定です。ロッテルダム応用科学大学の説明としてAPIキー等の可能性も報じられましたが、Turnitin側の確認はありません。",
+    "affected": [],
+    "sources": [
+      "turnitin-2026-1",
+      "turnitin-2026-2"
+    ],
+    "verification_note": "BleepingComputer(11/30)とPlagiarism Today(12/3)本文で、10/1〜11/23のアクセス、対象製品、氏名・メール、提出物へのアクセス兆候なし、通知予定を照合。CEO書簡の本文は403で未取得。",
+    "first_seen_at": "2026-12-08",
+    "last_verified_at": "2026-12-08",
+    "publication_status": "published"
   }
 ]
