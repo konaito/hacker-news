@@ -21062,5 +21062,35 @@
       "visual-arts-cloud-credentials-2026-3"
     ],
     "verification_note": "公式発表（PR TIMES, 6月4日）と、GameBusiness.jp・ScanNetSecurityの本文を突合。第3報の内容はScanNetSecurity本文のみで確認し、公式の第3報PDFは未取得。"
+  },
+  {
+    "id": "daiso-special-order-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": null,
+    "company": "大創産業(ダイソー)",
+    "service": "店舗の商品取り寄せ(別注)受付システム",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "情報流出確認",
+    "category": "小売",
+    "title": "ダイソーの大創産業、店舗取り寄せ受付システムへの不正アクセスで26万6,080件の顧客情報が流出",
+    "summary": "大創産業は、店舗での商品取り寄せ(別注)を受け付けるシステムが第三者に管理者権限を取得され不正アクセスされ、顧客の個人情報が流出したと公表しました。11月30日にシステムの一時的なアクセス障害を契機に判明し、12月1日にシステムを停止、12月3日に個人情報保護委員会へ報告しました。対象は2021年2月18日から2026年11月30日までの利用客で、氏名、電話番号、注文内容(一部はメールアドレス)です。",
+    "note": "26万6,080は顧客に関する件数(records)として記録し、人数には換算していません。侵入日は未公表のため発生日はnullです。店頭販売・通販サイトは影響なしとされています。公式発表は本文未確認で、Security NEXTとNHKの本文で確認しました。NHK本文は途中までの取得でした。",
+    "affected": [
+      {
+        "count": 266080,
+        "unit": "records",
+        "description": "取り寄せ(別注)利用客の個人情報(件、2021/2/18〜2026/11/30)",
+        "source_id": "daiso-special-order-2026-1"
+      }
+    ],
+    "sources": [
+      "daiso-special-order-2026-1",
+      "daiso-special-order-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-09",
+    "last_verified_at": "2026-12-09",
+    "verification_note": "Security NEXT(12/9)とNHK(12/4)の本文を確認。大創産業、取り寄せ管理システムへの不正アクセス、約26万件、氏名・電話番号の流出で一致。件数266,080と日付詳細はSecurity NEXTのみ。"
   }
 ]
