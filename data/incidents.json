@@ -20949,5 +20949,51 @@
     "first_seen_at": "2026-12-08",
     "last_verified_at": "2026-12-08",
     "publication_status": "published"
+  },
+  {
+    "first_seen_at": "2026-12-09",
+    "last_verified_at": "2026-12-09",
+    "publication_status": "published",
+    "published_at": "2026-12-08",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "業務停止",
+    "affected": [],
+    "id": "agco-ptx-2026",
+    "occurred_at": "2026-11-15",
+    "company": "AGCO",
+    "service": "PTx(精密農業事業)の業務・製造システム",
+    "category": "製造",
+    "title": "米農機大手AGCO、PTx事業の業務・製造システムへの不正アクセスで一部施設が停止、第4四半期業績に重大な影響の見通し",
+    "summary": "AGCOはSEC提出書類(Form 8-K)で、11月15日に精密農業事業PTxの業務・製造システムへの第三者による不正アクセスを検知したと開示しました。PTxの一部施設が一時的に利用できず、一部注文の対応に影響が出ています。",
+    "note": "被害はPTx内に封じ込められ、AGCO全社環境への広範な侵害の証拠はないと説明。流出したデータの有無・内容は未公表で、市場にある製品の品質・安全への影響の証拠はないとしています。法執行機関と保険会社に通知済みで、攻撃者の犯行声明は確認されていません。",
+    "sources": [
+      "agco-ptx-2026-1",
+      "agco-ptx-2026-2"
+    ],
+    "verification_note": "AGCOのForm 8-K(12/6付)本文で、11/15の検知、PTxの対象システム、施設停止、封じ込め、法執行機関への通知、第4四半期への重大な影響の見込みを確認。The Record(12/8)本文で同内容と犯行声明なしを照合。"
+  },
+  {
+    "first_seen_at": "2026-12-09",
+    "last_verified_at": "2026-12-09",
+    "publication_status": "published",
+    "published_at": "2026-12-08",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "業務停止",
+    "affected": [],
+    "id": "transnet-port-terminals-2026",
+    "occurred_at": "2026-12-05",
+    "company": "Transnet Port Terminals",
+    "service": "ダーバン港コンテナターミナル(Navis運用システム)",
+    "category": "交通・物流",
+    "title": "南アフリカ国営港湾運営Transnet Port Terminals、サイバー攻撃でダーバンの5コンテナターミナルが停止し不可抗力を宣言",
+    "summary": "南アフリカのTransnet Port Terminalsは、12月5日(金)に悪意あるソフトウェアを検知し、ターミナル運用システムNavisを停止しました。ダーバンの5つのコンテナターミナルの業務が止まり、不可抗力(フォースマジュール)を宣言しました。",
+    "note": "同社は脅威を封じ込め、データ侵害の初期的な証拠はないと説明。12月8日から2ターミナルずつ順次復旧を進めています。侵入経路・マルウェアの種類・攻撃者は未公表です。",
+    "sources": [
+      "transnet-port-terminals-2026-1",
+      "transnet-port-terminals-2026-2"
+    ],
+    "verification_note": "The Record(12/8)とSecurityWeek掲載のAP記事(12/8)本文で、金曜の検知、Navis停止、5ターミナル停止、不可抗力宣言、封じ込め、データ侵害の初期証拠なし、順次復旧を照合。同社の一次発表本文は未取得。発生日は検知日の12/5(金)。"
   }
 ]
