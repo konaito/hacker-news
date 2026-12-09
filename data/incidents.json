@@ -20995,5 +20995,72 @@
       "transnet-port-terminals-2026-2"
     ],
     "verification_note": "The Record(12/8)とSecurityWeek掲載のAP記事(12/8)本文で、金曜の検知、Navis停止、5ターミナル停止、不可抗力宣言、封じ込め、データ侵害の初期証拠なし、順次復旧を照合。同社の一次発表本文は未取得。発生日は検知日の12/5(金)。"
+  },
+  {
+    "first_seen_at": "2026-12-09",
+    "last_verified_at": "2026-12-09",
+    "publication_status": "published",
+    "id": "visual-arts-cloud-credentials-2026",
+    "published_at": "2026-10-30",
+    "occurred_at": null,
+    "company": "ビジュアルアーツ",
+    "service": "社内ポータル用クラウドストレージ",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "IT・クラウド",
+    "title": "ビジュアルアーツ、クラウドストレージ認証情報の窃取で社内・個人情報が漏えいの可能性、10月30日の最終報で窃取経路は特定されず",
+    "summary": "ビジュアルアーツは6月4日、発売前ゲームのマスターデータが4月19日に海外サイトへ無断掲載されたことを契機に、社内ポータルで使うクラウドストレージの認証情報が窃取され、社内情報や個人情報が持ち出された可能性が高いと公表しました。10月30日の第3報（最終報）では、フォレンジック調査でも認証情報の窃取経路は特定できなかったと報じられています。",
+    "note": "件数は6月4日の公表時点の概数で、区分ごとの「件」です。調査中で変動し得るため合算せず、人数にも換算していません。同社は当該マスターデータ以外の公開・拡散と二次被害は確認していないとしています。第3報の本文は公式PDFではなくScanNetSecurityで確認しており、第3報の件数は同記事に記載がありません。",
+    "affected": [
+      {
+        "count": 6017,
+        "unit": "records",
+        "description": "個人顧客（氏名・メール）（約・件、6月4日公表時点）",
+        "source_id": "visual-arts-cloud-credentials-2026-1"
+      },
+      {
+        "count": 2626,
+        "unit": "records",
+        "description": "個人顧客（氏名・住所・電話・メール）（約・件、6月4日公表時点）",
+        "source_id": "visual-arts-cloud-credentials-2026-1"
+      },
+      {
+        "count": 1859,
+        "unit": "records",
+        "description": "個人の取引先（約・件、6月4日公表時点）",
+        "source_id": "visual-arts-cloud-credentials-2026-1"
+      },
+      {
+        "count": 484,
+        "unit": "records",
+        "description": "個人の取引先（マイナンバー含む）（約・件、6月4日公表時点）",
+        "source_id": "visual-arts-cloud-credentials-2026-1"
+      },
+      {
+        "count": 1452,
+        "unit": "records",
+        "description": "法人の取引先（約・件、6月4日公表時点）",
+        "source_id": "visual-arts-cloud-credentials-2026-1"
+      },
+      {
+        "count": 1007,
+        "unit": "records",
+        "description": "求職者（約・件、6月4日公表時点）",
+        "source_id": "visual-arts-cloud-credentials-2026-1"
+      },
+      {
+        "count": 114,
+        "unit": "records",
+        "description": "従業員・元従業員（マイナンバー・一部本人確認書類画像含む）（約・件、6月4日公表時点）",
+        "source_id": "visual-arts-cloud-credentials-2026-1"
+      }
+    ],
+    "sources": [
+      "visual-arts-cloud-credentials-2026-1",
+      "visual-arts-cloud-credentials-2026-2",
+      "visual-arts-cloud-credentials-2026-3"
+    ],
+    "verification_note": "公式発表（PR TIMES, 6月4日）と、GameBusiness.jp・ScanNetSecurityの本文を突合。第3報の内容はScanNetSecurity本文のみで確認し、公式の第3報PDFは未取得。"
   }
 ]
