@@ -21115,5 +21115,93 @@
     "first_seen_at": "2026-12-10",
     "last_verified_at": "2026-12-10",
     "verification_note": "日本アムウェイの公式発表本文とScanNetSecurity(12/4)本文を確認。ごく一部の会員アカウントへの不正アクセス、サイト停止、調査中の点で一致。流出の有無・件数はどちらも未記載。"
+  },
+  {
+    "id": "hashicorp-hcp-terraform-2026",
+    "published_at": "2026-12-09",
+    "occurred_at": null,
+    "company": "HashiCorp(IBM)",
+    "service": "HCP Terraform / CI systems",
+    "region": "GLOBAL",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "IT・クラウド",
+    "title": "HashiCorp、CIシステムの侵害に続きHCP Terraform環境への不正アクセスを確認しサービスを停止",
+    "summary": "HashiCorpは12月5日にCIシステムでの不審な活動を検知し、署名・配布用認証情報への不正アクセスの可能性を調査しています。12月9日にはHCP Terraform環境への不正アクセスを確認し、封じ込めのためサービスを停止しました。同社は公開済みリリースの侵害の証拠は確認していないとしています。",
+    "note": "発生日は未公表のためnull。顧客データへのアクセス有無・影響件数は未公表で、件数は記録していません。セルフホスト版製品は影響なしとされ、CI侵害とHCP Terraform侵害の関連は未確認です。調査は継続中です。",
+    "affected": [],
+    "sources": [
+      "hashicorp-hcp-terraform-2026-1",
+      "hashicorp-hcp-terraform-2026-2"
+    ],
+    "verification_note": "HashiCorp公式セキュリティ告知(HCSEC-2026-64)とBleepingComputer本文を確認。12/5検知、12/9のHCP Terraform不正アクセス確認とサービス停止、署名鍵侵害の証拠なし、で一致。顧客データ影響は両方とも未確認。",
+    "first_seen_at": "2026-12-10",
+    "last_verified_at": "2026-12-10",
+    "publication_status": "published"
+  },
+  {
+    "id": "ibc-bancshares-2026",
+    "published_at": "2026-12-02",
+    "occurred_at": "2026-11-25",
+    "company": "International Bancshares Corporation(International Bank of Commerce)",
+    "service": "外部クラウドアカウント上の銀行・顧客情報",
+    "region": "US",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "金融",
+    "title": "米International Bancshares、ソーシャルエンジニアリングで外部クラウド上の顧客情報が盗まれ恐喝を受けたとSECに届出",
+    "summary": "テキサス州の銀行持株会社International Bancshares(IBC)は12月2日のForm 8-Kで、従業員になりすました者のソーシャルエンジニアリングにより外部クラウドアカウントに不正アクセスされ、データが持ち出されたと公表しました。11月26日に攻撃者からの恐喝連絡で発覚し、氏名・口座番号・住所・社会保障番号・政府発行ID番号が含まれるとしています。",
+    "note": "11月25〜26日に持ち出されたとされます。影響を受けた顧客数は未公表のため件数は記録していません。顧客資金への影響やコアシステムへの影響はなく、攻撃者は現在アクセスできないと同社は説明しています。調査は継続中で、犯行声明は確認されていません。",
+    "affected": [],
+    "sources": [
+      "ibc-bancshares-2026-1",
+      "ibc-bancshares-2026-2"
+    ],
+    "verification_note": "SEC提出の8-K本文とThe Record本文を確認。11/26発覚、12/2届出、データ項目、顧客資金に影響なしの点で一致。件数はいずれも未記載。",
+    "first_seen_at": "2026-12-10",
+    "last_verified_at": "2026-12-10",
+    "publication_status": "published"
+  },
+  {
+    "id": "monogatari-forms-2026",
+    "published_at": "2026-11-26",
+    "occurred_at": null,
+    "company": "物語コーポレーション",
+    "service": "ブランドサイト問い合わせフォーム等(委託先管理システム)",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "飲食",
+    "title": "物語コーポレーション、委託先管理システムへの不正アクセスで問い合わせフォーム等の個人情報が漏えい",
+    "summary": "物語コーポレーションは11月26日、委託先が管理するシステムへの不正アクセスを11月11日に確認し、同日に個人情報の漏えいを確認したと公表しました。対象はブランドサイト問い合わせフォーム76,507件、SNS撮影問い合わせフォーム302件、社内コンテスト応募フォーム2,990件です。",
+    "note": "件数はいずれも件(レコード)で、人数へは換算していません。氏名・連絡先・問い合わせ内容、一部で領収書画像等を含みます。公開や悪用は確認されていないとされます。10月に公表された焼肉きんぐ公式アプリの会員情報流出とは別の事案です。発生日は未公表です。",
+    "affected": [
+      {
+        "count": 76507,
+        "unit": "records",
+        "description": "ブランドサイト問い合わせフォームの漏えい件数",
+        "source_id": "monogatari-forms-2026-1"
+      },
+      {
+        "count": 302,
+        "unit": "records",
+        "description": "SNS撮影問い合わせフォームの漏えい件数",
+        "source_id": "monogatari-forms-2026-1"
+      },
+      {
+        "count": 2990,
+        "unit": "records",
+        "description": "社内コンテスト応募フォームの漏えい件数",
+        "source_id": "monogatari-forms-2026-1"
+      }
+    ],
+    "sources": [
+      "monogatari-forms-2026-1",
+      "monogatari-forms-2026-2"
+    ],
+    "verification_note": "物語コーポレーション公式発表とScanNetSecurity本文を確認。11/11確認、3フォームの件数・項目が一致。別事案(焼肉きんぐアプリ)と区別。",
+    "first_seen_at": "2026-12-10",
+    "last_verified_at": "2026-12-10",
+    "publication_status": "published"
   }
 ]

@@ -10666,5 +10666,47 @@
     "type": "reporting",
     "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56974.html",
     "title": "日本アムウェイの会員向けサイトamwayliveに不正アクセス"
+  },
+  {
+    "id": "hashicorp-hcp-terraform-2026-1",
+    "publisher": "HashiCorp",
+    "type": "primary",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+    "title": "HCSEC-2026-64: Security update regarding HashiCorp CI systems"
+  },
+  {
+    "id": "hashicorp-hcp-terraform-2026-2",
+    "publisher": "BleepingComputer",
+    "type": "reporting",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services"
+  },
+  {
+    "id": "ibc-bancshares-2026-1",
+    "publisher": "International Bancshares Corporation (SEC)",
+    "type": "primary",
+    "url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm",
+    "title": "International Bancshares Corporation Form 8-K (2026-12-02)"
+  },
+  {
+    "id": "ibc-bancshares-2026-2",
+    "publisher": "The Record",
+    "type": "reporting",
+    "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+    "title": "International Bank of Commerce says hackers stole customer data before extortion threat"
+  },
+  {
+    "id": "monogatari-forms-2026-1",
+    "publisher": "物語コーポレーション",
+    "type": "primary",
+    "url": "https://www.monogatari.co.jp/news/261126_news/",
+    "title": "当社委託先管理システムへの不正アクセスについて"
+  },
+  {
+    "id": "monogatari-forms-2026-2",
+    "publisher": "ScanNetSecurity",
+    "type": "reporting",
+    "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57005.html",
+    "title": "物語コーポレーションのシステムに不正アクセス、複数のフォームで集計された顧客と従業員の個人情報が漏えい"
   }
 ]
