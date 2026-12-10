@@ -21203,5 +21203,52 @@
     "first_seen_at": "2026-12-10",
     "last_verified_at": "2026-12-10",
     "publication_status": "published"
+  },
+  {
+    "id": "munich-re-offline-2026",
+    "published_at": "2026-12-07",
+    "occurred_at": null,
+    "company": "Munich Re(ERGO・MEAGを含むグループ)",
+    "service": "インターネット接続系システム",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "サービス障害",
+    "category": "保険・金融",
+    "title": "独Munich Re、サイバー攻撃を受け世界中のインターネット接続系システムを停止、12月7日に段階的な再開を開始",
+    "summary": "独再保険大手Munich Reは12月7日、前週にグループ複数社へのサイバー攻撃を検知して対処したと公表しました。予防措置としてMunich Re、ERGO、MEAGのインターネット接続系システムを世界中で停止し、同日から重要度順に段階的な再開を始めています。",
+    "note": "攻撃の種類やランサムウェアかどうかは非公表です。データが閲覧・窃取されたかは調査中で、公式声明には言及がありません。完全復旧には相当の時間がかかる可能性があるとしています。当局と連絡を取っており、The Recordによるとバイエルン州の捜査当局が捜査中です。発生日は「前週」とのみ示され特定できないためnullとしています。",
+    "affected": [],
+    "sources": [
+      "munich-re-offline-2026-1",
+      "munich-re-offline-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-10",
+    "last_verified_at": "2026-12-10",
+    "verification_note": "Munich Re公式声明(12/7)とThe Record(12/8)の本文を確認。前週の攻撃検知、インターネット接続系システムの世界的な停止、段階的再開、データ被害は調査中という点で一致。"
+  },
+  {
+    "id": "woolworths-online-shutdown-2026",
+    "published_at": "2026-12-08",
+    "occurred_at": null,
+    "company": "Woolworths Group",
+    "service": "オンライン販売・Everyday Rewards・Big W・Milkrun",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "サービス障害",
+    "category": "小売",
+    "title": "豪Woolworths、追加システムで不正な活動の可能性を確認しオンライン販売とEveryday Rewardsを停止、Big W・Milkrunも影響",
+    "summary": "豪Woolworths Groupは12月8日、追加のシステムで攻撃者による不正な活動の可能性を確認したとして、豪州・ニュージーランドのオンライン販売とEveryday Rewardsの一部機能を予防的に停止しました。Big WとMilkrunのオンライン販売、ギフトカードの利用も止まり、実店舗は営業を続けています。",
+    "note": "12月4日に公表された顧客データベースへの不正アクセス(woolworths-everyday-rewards-2026)に続く事案ですが、両者の関係は同社から示されていません。12月8日の事案ではデータへのアクセス・窃取は確認されておらず、同社は「不正活動の可能性」と説明しています。復旧時期は未定で、未配達注文は取り消して返金されています。豪州信号局(ASD)や国家サイバーセキュリティ室などと連携して調査しています。",
+    "affected": [],
+    "sources": [
+      "woolworths-online-shutdown-2026-1",
+      "woolworths-online-shutdown-2026-2",
+      "woolworths-online-shutdown-2026-3"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-10",
+    "last_verified_at": "2026-12-10",
+    "verification_note": "Woolworths Group公式発表(更新版)、iTnews(12/8)、The Record(12/10)の本文を確認。追加システムでの不正活動の可能性、オンライン販売等の停止範囲、実店舗の営業継続、返金、関係機関との連携で一致。データ窃取は未確認。"
   }
 ]
