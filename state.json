@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "completed_at": "2026-12-10T03:41:51.113823+00:00",
+  "completed_at": "2026-12-10T06:52:49.419825+00:00",
   "candidates": [
     {
       "title": "福井県 就職支援サイトで個人情報が閲覧可能に",
@@ -403,76 +403,12 @@
       "reason": "WebSearchでOregon司法省への届出(11/25通知、1,491,437人)がSecurityWeekと整合する旨の要約を確認したが、届出本文・SecurityWeek本文は今回開いておらず、情報項目も不明。未掲載で持越し。"
     },
     {
-      "title": "FBI reportedly hacked again, targeting nationwide police database",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "再調査したが今回は新規本文を読めず。匿名情報源のみでFBIの公式確認なし。持越し。"
-    },
-    {
-      "title": "NVIDIA investigating Gentlemen ransomware breach claims",
-      "url": "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "攻撃者の主張のみで侵害は未確認。今回新たな本文確認なし。持越し。"
-    },
-    {
-      "title": "Radware discloses breach exposing customer cloud access keys",
-      "url": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "BleepingComputerとDaily Security Review(本文確認)は確認したが、後者は同じ匿名RCA報道に依存し独立性が弱く、SC Media/iThomeは403。Radware公式声明も未取得のため未公開で持越し。"
-    },
-    {
-      "title": "US Air Force cloud platform reportedly hacked",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "Reuters起点の匿名情報源報道が多数だが空軍は詳細を確認せず、本文は検索要約のみ。公式確認なしのため持越し。"
-    },
-    {
       "title": "Royal Thai Air Force・KFCへのGentlemenの主張",
       "url": "https://www.derp.ca/ransomware/thegentlemen/",
       "priority": "normal",
       "decision": "deferred",
       "incident_id": null,
       "reason": "今回は再調査せず(未選択扱いではないが時間配分で未実施)。攻撃者主張のみで持越し。"
-    },
-    {
-      "title": "Principal Financial Group cyberattack forces systems offline",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "BleepingComputer本文のみ確認。他は二次ブログのみで独立報道2媒体に未達のため未公開で次回持越し。"
-    },
-    {
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "BleepingComputer本文のみ確認。Aikido報告ベースで本人声明なし。Registerも報道するが本文未読。"
-    },
-    {
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "時間不足で本文未読。The Recordも報道。次回優先。"
-    },
-    {
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "Principal記事内の言及のみ確認し本文未読。次回持越し。"
     },
     {
       "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
@@ -1027,22 +963,6 @@
       "reason": "再取得せず持越し。Perplexityは侵害を認めておらず、独立した第2媒体・一次ブログ未確認。"
     },
     {
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "BleepingComputer一覧の見出しのみ確認(12/9)。既存データに該当なし。本文未読で次回優先。"
-    },
-    {
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しのみ(12/8)。既存データに該当なし。攻撃者の主張は未検証。本文未読で次回優先。"
-    },
-    {
       "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
       "url": "https://therecord.media/munich-re-cyber-insurance-offline",
       "priority": "high",
@@ -1051,44 +971,132 @@
       "reason": "The Record一覧の見出しのみ(12/8)。既存データに該当なし。本文未読で次回優先。"
     },
     {
-      "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
-      "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
-      "priority": "normal",
+      "title": "FBI reportedly hacked again, targeting nationwide police database",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
+      "priority": "high",
       "decision": "deferred",
       "incident_id": null,
-      "reason": "The Record一覧の見出しのみ(12/9)。既存データに該当なし。本文未読。"
+      "reason": "今回は再確認していない。匿名情報源のみでFBIの公式確認なし。持越し。"
     },
     {
-      "title": "日刊スポーツ新聞制作システムに障害 ランサムウェア被害の疑い",
-      "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57010.html",
-      "priority": "normal",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "priority": "high",
       "decision": "deferred",
       "incident_id": null,
-      "reason": "ScanNetSecurity一覧の見出しのみ(12/10)。既存データに該当なし。本文未読。"
+      "reason": "BleepingComputer本文を確認(11/30にダウンロードサーバー停止、全ライセンスキー失効、顧客情報侵害の証拠なし)。Fortra公式ステータスページは403で本文未確認、独立2媒体目も未読のため未公開で持越し。"
     },
     {
-      "title": "資産形成情報メディア「MINKABU」への不正アクセス",
-      "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57008.html",
-      "priority": "normal",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "priority": "high",
       "decision": "deferred",
       "incident_id": null,
-      "reason": "一覧の見出しのみ(12/10)。既存データに該当なし。本文未読。"
+      "reason": "BleepingComputer本文を確認。委託先の写真提出サービスの調査を同社が認めたが件数は未確認。Redwireの件数は攻撃者主張のみ。独立2媒体・一次発表未確認のため持越し。"
+    },
+    {
+      "title": "NVIDIA investigating Gentlemen ransomware breach claims",
+      "url": "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "今回は再確認していない。攻撃者の主張のみで侵害は未確認。持越し。"
+    },
+    {
+      "title": "Principal Financial Group cyberattack forces systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "BleepingComputer本文とSC Media短報を確認したが、SC MediaはBleepingComputerの転載で独立性がなく、Principal公式ページ本文も未取得。公開基準未達で持越し。"
+    },
+    {
+      "title": "Radware discloses breach exposing customer cloud access keys",
+      "url": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "今回は再確認していない。持越し。"
+    },
+    {
+      "title": "US Air Force cloud platform reportedly hacked",
+      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "今回は再確認していない。公式確認なし。持越し。"
     },
     {
       "title": "アールビーズ「RUNNET」に不正アクセス、最大1万4,097名の会員情報が漏えい",
       "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57006.html",
-      "priority": "normal",
+      "priority": "high",
       "decision": "deferred",
       "incident_id": null,
-      "reason": "一覧の見出しのみ(12/10)。既存データに該当なし。本文未読。"
+      "reason": "ScanNetSecurity本文のみ確認。公式PDFは本文を読み取れず未検証のため持越し。"
     },
     {
-      "title": "物語コーポレーションのシステムに不正アクセス",
-      "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57005.html",
-      "priority": "normal",
+      "title": "日刊スポーツ新聞制作システムに障害 ランサムウェア被害の疑い",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57010.html",
+      "priority": "high",
       "decision": "deferred",
       "incident_id": null,
-      "reason": "一覧の見出しのみ(12/10)。既存のyakiniku-king系レコードとの同一性は未確認のため本文未読で次回照合。"
+      "reason": "一覧見出しのみ。本文未読。次回優先。"
+    },
+    {
+      "title": "MINKABUへの不正アクセス",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57008.html",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧見出しのみ。本文未読。"
+    },
+    {
+      "title": "JALやANAなど国内航空5社で空港システムに不具合",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57011.html",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧見出しのみ。サイバー攻撃か障害か不明。本文未読。"
+    },
+    {
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧見出しのみ。攻撃者の主張で未検証。本文未読。"
+    },
+    {
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧見出しのみ。本文未読。次回優先。"
+    },
+    {
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧見出しのみ。本文未読。"
+    },
+    {
+      "title": "Japanese opposition party discloses data breach",
+      "url": "https://therecord.media/japan-cyberattack-political-party",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "The Record注目記事の見出しのみ。本文未読。国内報道・公式発表を次回確認。"
+    },
+    {
+      "title": "ミズノ 顧客情報最大約5万5000件の漏えいの可能性(NHK)",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "Web検索の要約でのみ把握。本文未読。公式発表を次回確認。"
     },
     {
       "title": "内部サーバー侵害と過去の取引文書流出に関する続報を検証中",
@@ -1238,10 +1246,10 @@
     "https://scan.netsecurity.ne.jp/article/2026/11/19/56841.html": "2026-12-09T12:01:00Z",
     "https://www.security-next.com/193020": "2026-12-08T19:05:54.368733+00:00",
     "https://www.security-next.com/category/news/#kose": "2026-12-08T19:05:54.368733+00:00",
-    "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/": "2026-12-08T19:05:54.368733+00:00",
+    "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/": "2026-12-10T06:52:22.675216+00:00",
     "https://therecord.media/west-virginia-legislature-cyberattack": "2026-12-10T03:41:28Z",
     "https://www.securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim/": "2026-12-08T19:05:54.368733+00:00",
-    "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/": "2026-12-08T19:05:54.368733+00:00",
+    "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/": "2026-12-10T06:52:22.675216+00:00",
     "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/": "2026-12-08T19:05:54.368733+00:00",
     "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/": "2026-12-08T19:05:54.368733+00:00",
     "https://therecord.media/fbi-cyberattack-data-breach": "2026-12-10T03:41:28Z",
@@ -1251,7 +1259,7 @@
     "https://www.security-next.com/193086": "2026-12-08T19:05:54.368733+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/11/24/56875.html": "2026-12-09T02:36:15.004100+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/11/24/56871.html": "2026-12-09T02:36:15.004100+00:00",
-    "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/": "2026-12-08T19:05:54.368733+00:00",
+    "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/": "2026-12-10T06:52:22.675216+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/11/25/56888.html": "2026-12-10T03:41:28Z",
     "https://scan.netsecurity.ne.jp/article/2026/11/25/56890.html": "2026-12-10T03:41:28Z",
     "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/": "2026-12-08T19:05:54.368733+00:00",
@@ -1260,7 +1268,7 @@
     "https://www.security-next.com/193313": "2026-12-08T19:05:54.368733+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/11/27/56917.html": "2026-12-10T03:41:28Z",
     "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/": "2026-12-08T19:05:54.368733+00:00",
-    "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/": "2026-12-08T19:05:54.368733+00:00",
+    "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/": "2026-12-10T06:52:22.675216+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html": "2026-12-09T02:36:15.004100+00:00",
     "https://www.security-next.com/193576": "2026-12-09T02:36:15.004100+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/01/56941.html": "2026-12-10T03:41:28Z",
@@ -1279,15 +1287,14 @@
     "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/#omni": "2026-12-08T19:05:54.368733+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/04/56975.html": "2026-12-10T03:41:28Z",
     "https://therecord.media/american-bar-extended-website-outage-ai-attacks": "2026-12-09T16:34:30+00:00",
-    "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/": "2026-12-08T19:05:54.368733+00:00",
-    "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/": "2026-12-08T19:05:54.368733+00:00",
+    "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/": "2026-12-10T06:52:22.675216+00:00",
+    "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/": "2026-12-10T06:52:22.675216+00:00",
     "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/": "2026-12-08T19:05:54.368733+00:00",
     "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/": "2026-12-08T19:05:54.368733+00:00",
     "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/": "2026-12-08T19:05:54.368733+00:00",
     "https://www.security-next.com/193159": "2026-12-08T19:05:54.368733+00:00",
     "https://therecord.media/greece-tax-portal-myaade-disruption": "2026-12-09T02:36:15.004100+00:00",
-    "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/": "2026-12-08T19:05:54.368733+00:00",
-    "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/": "2026-12-08T19:05:54.368733+00:00",
+    "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/": "2026-12-10T06:52:22.675216+00:00",
     "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/": "2026-12-10T03:41:28Z",
     "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/": "2026-12-08T19:05:54.368733+00:00",
     "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/": "2026-12-08T19:05:54.368733+00:00",
@@ -1310,21 +1317,23 @@
     "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data": "2026-12-09T02:36:15.004100+00:00",
     "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident": "2026-12-09T02:36:15.004100+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/08/56991.html": "2026-12-09T12:01:00Z",
-    "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/": "2026-12-10T03:41:28Z",
+    "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/": "2026-12-10T06:52:22.675216+00:00",
     "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/": "2026-12-09T16:34:30+00:00",
-    "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/": "2026-12-10T03:41:28Z",
-    "https://therecord.media/texas-bank-cyberattack-ransomware": "2026-12-10T03:41:28Z",
-    "https://scan.netsecurity.ne.jp/article/2026/12/10/57010.html": "2026-12-10T03:41:28Z",
-    "https://scan.netsecurity.ne.jp/article/2026/12/10/57008.html": "2026-12-10T03:41:28Z",
-    "https://scan.netsecurity.ne.jp/article/2026/12/10/57006.html": "2026-12-10T03:41:28Z",
-    "https://scan.netsecurity.ne.jp/article/2026/12/10/57005.html": "2026-12-10T03:41:28Z"
+    "https://scan.netsecurity.ne.jp/article/2026/12/10/57010.html": "2026-12-10T06:52:22.675216+00:00",
+    "https://scan.netsecurity.ne.jp/article/2026/12/10/57008.html": "2026-12-10T06:52:22.675216+00:00",
+    "https://scan.netsecurity.ne.jp/article/2026/12/10/57006.html": "2026-12-10T06:52:22.675216+00:00",
+    "https://scan.netsecurity.ne.jp/article/2026/12/10/57011.html": "2026-12-10T06:52:22.675216+00:00",
+    "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/": "2026-12-10T06:52:22.675216+00:00",
+    "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/": "2026-12-10T06:52:22.675216+00:00",
+    "https://therecord.media/japan-cyberattack-political-party": "2026-12-10T06:52:22.675216+00:00",
+    "https://news.web.nhk/newsweb/na/nd-20261203de85590": "2026-12-10T06:52:22.675216+00:00"
   },
   "last_success": {
     "fresh": {
-      "completed_at": "2026-12-09T16:34:30+00:00",
-      "summary": "Security NEXT・ScanNetSecurity・The Record・SecurityWeekの一覧を確認し、ダイソー(大創産業)の取り寄せシステム不正アクセスをSecurity NEXTとNHKの本文で確認して新規掲載。持越し8件のうちIIJ・LGESは既存ID掲載済みと照合、残りはdeferred。Munich Re、HashiCorp、Fortra等の新着リードは本文未検証のためdeferred。",
-      "run_id": "48350165941",
-      "main_sha": "76a8dc6987fc4beb3d8d7440d3c3ac3e07847f47"
+      "completed_at": "2026-12-10T06:52:22.675216+00:00",
+      "summary": "新規3件を公開(HashiCorp HCP Terraform、米IBC、物語コーポレーションのフォーム漏えい)。持越し8件のうちHashiCorpを公式告知で解決、Fortra・Liberty Mutual・Principalは再確認したが公開基準未達で持越し、残り4件(FBI・NVIDIA・Radware・US Air Force)は今回再確認できず持越し。",
+      "run_id": "48490418742",
+      "main_sha": "ab6aef3b2bfb4d97eca2114014db2fe8762e677f"
     },
     "historical": {
       "completed_at": "2026-12-10T03:41:28Z",
@@ -1334,11 +1343,11 @@
     }
   },
   "last_attempt": {
-    "mode": "historical",
-    "run_id": "48465943261",
-    "completed_at": "2026-12-10T03:41:51.113823+00:00",
+    "mode": "fresh",
+    "run_id": "48490418742",
+    "completed_at": "2026-12-10T06:52:49.419825+00:00",
     "result": "success",
     "error": null,
-    "main_sha": "d824a812ad62ea555ff2903368879a8f7e6c5ec8"
+    "main_sha": "ab6aef3b2bfb4d97eca2114014db2fe8762e677f"
   }
 }
