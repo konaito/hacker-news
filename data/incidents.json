@@ -21092,5 +21092,28 @@
     "first_seen_at": "2026-12-09",
     "last_verified_at": "2026-12-09",
     "verification_note": "Security NEXT(12/9)とNHK(12/4)の本文を確認。大創産業、取り寄せ管理システムへの不正アクセス、約26万件、氏名・電話番号の流出で一致。件数266,080と日付詳細はSecurity NEXTのみ。"
+  },
+  {
+    "id": "amway-amwaylive-2026",
+    "published_at": "2026-11-27",
+    "occurred_at": null,
+    "company": "日本アムウェイ合同会社",
+    "service": "会員向けサイト amwaylive",
+    "region": "JP",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "EC・小売",
+    "title": "日本アムウェイ、会員向けサイトamwayliveで一部会員アカウントへの不正アクセスを確認、サイトを停止",
+    "summary": "日本アムウェイは、会員向けサイトamwayliveでごく一部の会員アカウントへの不正アクセスを確認したと公表しました。確認後にサイトを停止し、関連システムの調査とセキュリティ対策の追加を進めています。会員が注文・承認していない注文への対応も行っているとしています。",
+    "note": "影響アカウント数・流出した情報の有無は未公表で、件数は記録していません。発生日も未公表のためnullです。公式発表ページには日付表示がなく、公表日は公式ページのURL(20261127)とScanNetSecurityの記述に基づきます。",
+    "affected": [],
+    "sources": [
+      "amway-amwaylive-2026-1",
+      "amway-amwaylive-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-10",
+    "last_verified_at": "2026-12-10",
+    "verification_note": "日本アムウェイの公式発表本文とScanNetSecurity(12/4)本文を確認。ごく一部の会員アカウントへの不正アクセス、サイト停止、調査中の点で一致。流出の有無・件数はどちらも未記載。"
   }
 ]
