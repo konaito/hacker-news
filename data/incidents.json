@@ -21331,5 +21331,58 @@
     "first_seen_at": "2026-12-11",
     "last_verified_at": "2026-12-11",
     "verification_note": "コーセー公式お知らせ(11/19付)の本文を確認。プレイドからの11/13連絡、11/17の項目確定、139,990件、氏名カナのみ、KARTE停止と対応を裏付け。"
+  },
+  {
+    "id": "nikkan-sports-ransomware-2026",
+    "published_at": "2026-12-09",
+    "occurred_at": "2026-12-08",
+    "company": "日刊スポーツホールディングス / 日刊スポーツ新聞東京本社",
+    "service": "新聞制作システム(受託の他紙紙面・テレビ欄制作を含む)",
+    "region": "JP",
+    "status": "disruption",
+    "display_label": "サイバー攻撃で障害",
+    "category": "メディア",
+    "title": "日刊スポーツ新聞東京本社の新聞制作システムに障害、ランサムウェア被害の疑い、他紙のテレビ番組表にも影響",
+    "summary": "日刊スポーツホールディングスは12月8日、日刊スポーツ新聞東京本社の新聞制作システムに障害が発生し、第三者の不正アクセスによるランサムウェア被害を疑っていると発表しました。同日朝にテレビ・ラジオ番組表の制作系統が起動せず、新聞の組版システムでも障害が確認され、影響を受けたシステムは外部接続を遮断されました。",
+    "note": "同社は他の新聞社の紙面・テレビ欄の制作も受託しており、他紙にも影響が出ています。影響を受けた新聞社名・数、個人情報漏えいの有無、身代金要求の有無、復旧時期は公表されていません。ランサムウェアはあくまで「疑い」の段階です。",
+    "affected": [],
+    "sources": [
+      "nikkan-sports-ransomware-2026-1",
+      "nikkan-sports-ransomware-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-11",
+    "last_verified_at": "2026-12-11",
+    "verification_note": "ScanNetSecurity(12/10)とNHK(12/9)の本文を確認。12/8の発表、ランサムウェア被害の疑い、新聞制作システム障害、他紙のテレビ番組表等への影響で一致。NHK本文は途中までの確認。会社の公式お知らせ本文は未確認。"
+  },
+  {
+    "id": "avant-vendor-credentials-2026",
+    "published_at": "2026-12-08",
+    "occurred_at": null,
+    "company": "Avant",
+    "service": "オンライン融資・クレジットカード(顧客・申込者情報)",
+    "region": "海外",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "金融",
+    "title": "米オンライン貸金Avant、委託先の認証情報を使った不正アクセスで約1,099万人に通知、SSN・口座番号など",
+    "summary": "米Avantは、委託先ベンダーの認証情報を使った第三者による保存データへの不正アクセスを受け、規制当局に届出を行い対象者への通知を開始しました。SecurityWeekによるとオレゴン州司法省への届出では対象は10,986,148人で、氏名、生年月日、社会保障番号、連絡先、政府発行ID、銀行口座・ルーティング番号などが含まれ、一部にはAvantブランドのカード情報も含まれます。",
+    "note": "攻撃の最古は4月8日とされ、10月27日に不審な兆候を検知したと報じられています。件数は州への届出に基づく通知対象者数で、データが外部へ持ち出されたかはAvantから確認されていません。恐喝集団N0nが12月2日にリーク掲載し身代金を拒否されたと主張していますが、Avantは関与を確認しておらず、主張は未検証です。WCAXは約11,000人のバーモント州住民が対象と報じています。",
+    "affected": [
+      {
+        "count": 10986148,
+        "unit": "people",
+        "description": "オレゴン州司法省への届出に記載された通知対象者数(SecurityWeek報道)",
+        "source_id": "avant-vendor-credentials-2026-1"
+      }
+    ],
+    "sources": [
+      "avant-vendor-credentials-2026-1",
+      "avant-vendor-credentials-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-11",
+    "last_verified_at": "2026-12-11",
+    "verification_note": "SecurityWeek(12/11)とWCAX(12/8)の本文を確認。委託先認証情報による不正アクセス、データ項目、州への届出で一致。1,099万人の件数はSecurityWeekのみが記載(州届出の原文は未読)。N0nの主張は未検証として記載。Avant自身の通知本文は取得不可(画像PDF)のため未確認。"
   }
 ]
