@@ -21384,5 +21384,36 @@
     "first_seen_at": "2026-12-11",
     "last_verified_at": "2026-12-11",
     "verification_note": "SecurityWeek(12/11)とWCAX(12/8)の本文を確認。委託先認証情報による不正アクセス、データ項目、州への届出で一致。1,099万人の件数はSecurityWeekのみが記載(州届出の原文は未読)。N0nの主張は未検証として記載。Avant自身の通知本文は取得不可(画像PDF)のため未確認。"
+  },
+  {
+    "id": "mitsui-shopping-park-app-2026",
+    "published_at": "2026-11-26",
+    "occurred_at": null,
+    "company": "三井不動産・三井不動産商業マネジメント",
+    "service": "三井ショッピングパークアプリ(会員情報)",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "情報流出確認",
+    "category": "不動産",
+    "title": "三井ショッピングパークアプリへの不正アクセスで会員約311万9千人分の情報が漏えい、アプリは11月18日から停止",
+    "summary": "三井不動産と三井不動産商業マネジメントは、三井ショッピングパークアプリへの第三者による不正アクセスで、会員約311万9千人分の情報が漏えいしたと11月26日に公表したと報じられています。会員番号、氏名、生年月日、住所、メールアドレスに加え、電話番号と性別が新たに判明しました。クレジットカード情報とパスワードは含まれないとされています。",
+    "note": "11月18日に不正アクセスを確認してサービスを停止し、11月19日の初報では件数を調査中としていました。個人情報保護委員会へ速報を行い、対象者へ順次連絡する方針です。報道時点でアプリ経由の不正利用など二次被害は未確認です。2026年9月公表の三井不動産グループの別件(mitsui-fudosan-2026)とは別事案です。公式発表本文は今回取得しておらず、報道に基づく記載です。",
+    "affected": [
+      {
+        "count": 3119000,
+        "unit": "people",
+        "description": "漏えいした会員情報の対象者数(約311万9千人、報道)",
+        "source_id": "mitsui-shopping-park-app-2026-1"
+      }
+    ],
+    "sources": [
+      "mitsui-shopping-park-app-2026-1",
+      "mitsui-shopping-park-app-2026-2",
+      "mitsui-shopping-park-app-2026-3"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-11",
+    "last_verified_at": "2026-12-11",
+    "verification_note": "一次発表は未取得。Business+IT(11/26)、NHK(11/26、一部有料で非表示)、Security NEXTの本文を確認し、不正アクセス、約311万9千人、11/18停止で一致。データ項目はBusiness+ITとSecurity NEXTで確認。"
   }
 ]
