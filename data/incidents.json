@@ -21250,5 +21250,86 @@
     "first_seen_at": "2026-12-10",
     "last_verified_at": "2026-12-10",
     "verification_note": "Woolworths Group公式発表(更新版)、iTnews(12/8)、The Record(12/10)の本文を確認。追加システムでの不正活動の可能性、オンライン販売等の停止範囲、実店舗の営業継続、返金、関係機関との連携で一致。データ窃取は未確認。"
+  },
+  {
+    "id": "nestle-unauthorized-access-2026",
+    "published_at": "2026-12-10",
+    "occurred_at": null,
+    "company": "Nestlé",
+    "service": "従業員・消費者・取引先データ",
+    "region": "GLOBAL",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "食品・製造",
+    "title": "ネスレ、第三者による従業員・消費者・取引先データへの不正アクセスを認める、Emperador・The Cabalが窃取を主張",
+    "summary": "ネスレは12月10日、権限のない第三者が従業員、一部の消費者、取引先に関するデータにアクセスしたことを確認したと発表しました。インシデントの封じ込めを進め、外部の専門家を起用し、当局と該当者への通知を開始したとしています。事業運営と顧客対応への影響はないとしています。",
+    "note": "12月6日以降、Emperador(8,000万ドルを要求)とThe Cabalがリークサイトに同社を掲載し、約98.8万件・98.7万件のレコードなどを窃取したと主張していますが、件数・内容はネスレが確認しておらず、本サイトでは件数を掲載していません。2グループのサンプルが一致したとの報告があり、同一の出所の可能性がありますが、侵入経路や影響人数は未公表です。",
+    "affected": [],
+    "sources": [
+      "nestle-unauthorized-access-2026-1",
+      "nestle-unauthorized-access-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-11",
+    "last_verified_at": "2026-12-11",
+    "verification_note": "SecurityWeek(12/10)とHackReadの本文を確認。ネスレが12/10に従業員・消費者・取引先データへの不正アクセスを認め、封じ込め・外部専門家・当局への通知を説明した点で一致。ネスレ公式ページは403で本文未確認。攻撃者主張の件数は未確認として除外。"
+  },
+  {
+    "id": "kose-maison-reservation-2026",
+    "published_at": "2026-11-13",
+    "occurred_at": null,
+    "company": "コーセー",
+    "service": "Maison KOSÉ 店頭体験・レッスン予約システム",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "情報流出確認",
+    "category": "小売",
+    "title": "コーセー、Maison KOSÉ銀座・表参道の予約システムへの不正アクセスで顧客28,098人の個人情報が漏えい",
+    "summary": "コーセーは11月13日、Maison KOSÉ公式サイトの店頭体験・レッスン予約システムへの不正アクセスで、28,098人の個人情報が漏えいしたと公表しました。11月9日に会員情報を短時間に繰り返し読み込む要求が確認され、アクセス制御の不備が悪用されたとしています。氏名、メールアドレス、電話番号、住所、生年月日、性別が対象で、パスワードとクレジットカード情報は含まれません。",
+    "note": "同社は予約システムを停止し、個人情報保護委員会と警察に報告しました。再開時期は未定です。11月19日公表のKARTE経由の別件(kose-addiction-karte-2026)とは別の事案です。",
+    "affected": [
+      {
+        "count": 28098,
+        "unit": "people",
+        "description": "予約システム利用者の漏えいした個人情報(人)",
+        "source_id": "kose-maison-reservation-2026-1"
+      }
+    ],
+    "sources": [
+      "kose-maison-reservation-2026-1"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-11",
+    "last_verified_at": "2026-12-11",
+    "verification_note": "コーセー公式お知らせ(11/13付)の本文を確認。発生経緯、28,098人、漏えい項目、パスワード・カード情報の非該当、システム停止、当局への報告を裏付け。"
+  },
+  {
+    "id": "kose-addiction-karte-2026",
+    "published_at": "2026-11-19",
+    "occurred_at": null,
+    "company": "コーセー / プレイド",
+    "service": "KARTE(ADDICTIONブランドサイト会員)",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "情報流出確認",
+    "category": "小売",
+    "title": "コーセー、プレイド「KARTE」への不正アクセスでADDICTION会員139,990件の氏名(カナ)が漏えい",
+    "summary": "コーセーは11月19日、顧客対応に利用するプレイド社のサービス「KARTE」への不正アクセスにより、ADDICTIONブランドサイトの会員情報139,990件が漏えいしたと公表しました。プレイドから11月13日に連絡があり、11月17日に漏えいした項目が氏名(カナ)のみと確認されました。",
+    "note": "メールアドレス、住所、電話番号、生年月日、パスワード、カード情報は含まれないとされています。KARTEは停止され認証情報が無効化されました。件数は会員情報の件数(records)で、人数には換算していません。11月13日公表の予約システムの件(kose-maison-reservation-2026)とは別の事案です。",
+    "affected": [
+      {
+        "count": 139990,
+        "unit": "records",
+        "description": "KARTEに保存されたADDICTION会員情報(件、氏名カナのみ)",
+        "source_id": "kose-addiction-karte-2026-1"
+      }
+    ],
+    "sources": [
+      "kose-addiction-karte-2026-1"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-11",
+    "last_verified_at": "2026-12-11",
+    "verification_note": "コーセー公式お知らせ(11/19付)の本文を確認。プレイドからの11/13連絡、11/17の項目確定、139,990件、氏名カナのみ、KARTE停止と対応を裏付け。"
   }
 ]
