@@ -1,5 +1,51 @@
 [
   {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-12",
+    "last_verified_at": "2026-12-12",
+    "id": "state-dept-shifts-2026",
+    "published_at": "2026-12-08",
+    "occurred_at": null,
+    "company": "米国務省",
+    "service": "海外勤務者向け支払システム「SHIFTS」",
+    "region": "海外",
+    "status": "confirmed_access",
+    "display_label": "侵害確認",
+    "category": "政府・公共",
+    "title": "米国務省、外交官・海外職員への支払いに使う非機密システムSHIFTSへの侵害を確認、約2週間前にオフラインとNBCが報道",
+    "summary": "米国務省は、海外の外交官らへの支払いに使う非機密システムSHIFTSで不審な活動を確認したと認め、脆弱性への対処を進めています。NBCは約2週間前にシステムが停止されたと報じました。",
+    "note": "国務省は「迅速に特定した」「機微情報を事前に保護した」と説明し、支払いは回避策で継続としています。攻撃者、悪用された脆弱性、データ流出の有無、影響人数は公表されていません。約2週間前の停止はNBC報道を引くThe Recordの記載で、Federal News Networkは停止に触れていません。",
+    "affected": [],
+    "sources": [
+      "state-dept-shifts-2026-1",
+      "state-dept-shifts-2026-2"
+    ],
+    "verification_note": "The Record(12/8)とFederal News Network(12/8)の本文を確認。国務省関係者・報道官によるSHIFTS侵害の確認、脆弱性対処、回避策での支払い継続、攻撃者・データ影響が未公表である点で一致。NBC原報道は未読。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-12",
+    "last_verified_at": "2026-12-12",
+    "id": "fortra-cobalt-strike-2026",
+    "published_at": "2026-12-08",
+    "occurred_at": null,
+    "company": "Fortra",
+    "service": "Cobalt Strike配布サーバー・ライセンス、関連クラウドサービス",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "サイバー事案で停止",
+    "category": "IT・サービス",
+    "title": "Fortra、「AI駆動のサイバーセキュリティ事案」でCobalt Strikeの全ライセンスキーを失効、配布サーバーを一時停止",
+    "summary": "Fortraは事案を受けCobalt Strikeのダウンロードサーバーを停止し、現行ライセンスキーをすべて失効させ、4.13.1と新ライセンスを順次提供しています。外部の調査会社も関与しています。",
+    "note": "顧客情報とダウンロード物は影響を受けていないとの見解ですが、調査は継続中で根拠は示されていません。事案をAI駆動とするのはFortra自身の表現で、AIがどう使われたか、侵入経路、全キー失効の理由は説明されておらず、AI攻撃とは断定しません。",
+    "affected": [],
+    "sources": [
+      "fortra-cobalt-strike-2026-1",
+      "fortra-cobalt-strike-2026-2"
+    ],
+    "verification_note": "The Record(12/8)とThe Hacker News(12/8)の本文を確認。配布サーバー停止、全キー失効、4.13.1公開、顧客情報影響なしとの見解、AI関与の詳細未説明で一致。BleepingComputerとDark Readingは403で本文未取得、Fortra公式ステータスページは未読。"
+  },
+  {
     "first_seen_at": "2026-12-08",
     "last_verified_at": "2026-12-08",
     "publication_status": "published",
