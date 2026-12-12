@@ -21415,5 +21415,105 @@
     "first_seen_at": "2026-12-11",
     "last_verified_at": "2026-12-11",
     "verification_note": "一次発表は未取得。Business+IT(11/26)、NHK(11/26、一部有料で非表示)、Security NEXTの本文を確認し、不正アクセス、約311万9千人、11/18停止で一致。データ項目はBusiness+ITとSecurity NEXTで確認。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-12",
+    "last_verified_at": "2026-12-12",
+    "id": "principal-outage-2026",
+    "published_at": "2026-12-06",
+    "occurred_at": "2026-12-02",
+    "company": "Principal Financial Group",
+    "service": "退職年金・投資・保険の顧客向けシステム",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "サービス障害",
+    "category": "保険・金融",
+    "title": "米Principal Financial、不審な活動を受け顧客向けシステムを停止、401(k)利用者が1週間以上口座にアクセス不能",
+    "summary": "米Principalは12月2日に技術環境での不審な活動を検知し、バックエンドを、翌3日に顧客向けシステムを予防的に停止しました。12月11日時点で一部は復旧したものの口座アクセスや取引処理は制限が続いています。",
+    "note": "公式は活動の性質を説明せず、データへの影響は調査中で、個人情報が影響を受けたと判断すれば個別に連絡するとしています。The Recordは攻撃手法や攻撃者は不明としています。顧客約8,400万人という数字は同社の事業規模であり、被害件数ではありません。",
+    "affected": [],
+    "sources": [
+      "principal-outage-2026-1",
+      "principal-outage-2026-2",
+      "principal-outage-2026-3"
+    ],
+    "verification_note": "Principal公式の更新(12/11)、The Record(12/11)、401(k) Specialist(12/7)の本文を確認。12/2検知、12/3の顧客向け停止、データ影響は調査中という点で一致。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-12",
+    "last_verified_at": "2026-12-12",
+    "id": "zenginkyo-pcic-2026",
+    "published_at": "2026-12-10",
+    "occurred_at": null,
+    "company": "全国銀行協会(全国銀行個人信用情報センター)",
+    "service": "インターネット本人申告・本人開示システム",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "金融",
+    "title": "全銀協の個人信用情報センター、ネット本人申告・本人開示システムへの不正アクセスで約12万4千人の情報が漏えいの可能性",
+    "summary": "全国銀行協会は12月10日、個人信用情報センターのインターネット本人申告・本人開示システムへの不正アクセスを12月9日に検知し、同日サービスを休止したと公表したと報じられています。",
+    "note": "漏えいの可能性があるのは約12万4千人(本人申告約11万2千人、本人開示約1万2千人)で、氏名、住所、生年月日、電話番号、メールアドレスなどが含まれえます。本人開示の約8千人は登録情報開示報告書も対象で、本人確認書類画像の人数は確認中と報じられています。センター本体のシステムとは別のインターネット受付用システムです。公式発表本文は取得できず、報道に基づく記載です。",
+    "affected": [
+      {
+        "count": 124000,
+        "unit": "people",
+        "description": "漏えいの可能性がある本人申告・本人開示の申込者数(約12万4千人、報道)",
+        "source_id": "zenginkyo-pcic-2026-2"
+      }
+    ],
+    "sources": [
+      "zenginkyo-pcic-2026-1",
+      "zenginkyo-pcic-2026-2"
+    ],
+    "verification_note": "一次発表は未取得。Security NEXT(12/11)とビジネス+IT本文で、12/9検知、約12万4千人、項目、サービス休止が一致。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-12",
+    "last_verified_at": "2026-12-12",
+    "id": "tv-asahi-business-system-2026",
+    "published_at": "2026-12-10",
+    "occurred_at": "2026-12-08",
+    "company": "テレビ朝日",
+    "service": "社内業務システム",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "メディア",
+    "title": "テレビ朝日、社内業務システムへの第三者による不正アクセスを確認、個人情報を含む情報が漏えいした恐れ",
+    "summary": "テレビ朝日は12月10日、12月8日に社内業務システムへの第三者による不正アクセスを確認し、外部通信の遮断と関係システムの停止を行ったと公表したと報じられています。",
+    "note": "個人情報を含む一部情報が漏えいした恐れがありますが、件数・情報の種類・手口は未公表です。個人情報保護委員会に報告済みで、放送への影響は12月10日時点で確認されていません。公式発表本文は取得できず、報道に基づく記載です。テレビ朝日メディアプレックスの別件とは別事案です。",
+    "affected": [],
+    "sources": [
+      "tv-asahi-business-system-2026-1",
+      "tv-asahi-business-system-2026-2"
+    ],
+    "verification_note": "一次発表は未取得。Security NEXT(12/11)とビジネス+IT本文で、12/8確認、12/10公表、漏えいの恐れ、放送影響なしが一致。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-12",
+    "last_verified_at": "2026-12-12",
+    "id": "isb-fit-sdm-2026",
+    "published_at": "2026-11-24",
+    "occurred_at": "2026-11-24",
+    "company": "アイ・エス・ビー",
+    "service": "MDM「FiT SDM」・デジタルサイネージ「FiT サイネージ」",
+    "region": "JP",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "IT・サービス",
+    "title": "アイ・エス・ビー、MDM「FiT SDM」とデジタルサイネージのサーバーへの不正アクセスを確認、両サービスを停止中",
+    "summary": "アイ・エス・ビーは11月24日、FiT SDMとFiT サイネージを運用するサーバーに外部からの不正アクセスの形跡を確認し、同日10時30分に両サービスを停止しました。11月30日の第2報で再開時期は未定としています。",
+    "note": "第2報時点で外部へのデータ流出は確認されていません。侵入経路・影響範囲・情報流出の有無は外部セキュリティ会社と調査中で、影響件数は未公表です。警察に相談済みです。発生日は形跡の確認日をそのまま記載しています。",
+    "affected": [],
+    "sources": [
+      "isb-fit-sdm-2026-1",
+      "isb-fit-sdm-2026-2"
+    ],
+    "verification_note": "ISB公式第2報(11/30)とScanNetSecurity(12/11)の本文を確認。11/24の不正アクセスの形跡、サービス停止、流出は未確認という点で一致。"
   }
 ]

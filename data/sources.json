@@ -10820,5 +10820,68 @@
     "type": "reporting",
     "url": "https://www.security-next.com/193159",
     "title": "三井ショッピングパークアプリで会員情報が流出"
+  },
+  {
+    "id": "principal-outage-2026-1",
+    "publisher": "Principal Financial Group",
+    "type": "primary",
+    "url": "https://www.principal.com/service-update",
+    "title": "Principal service update"
+  },
+  {
+    "id": "principal-outage-2026-2",
+    "publisher": "The Record",
+    "type": "reporting",
+    "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+    "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts"
+  },
+  {
+    "id": "principal-outage-2026-3",
+    "publisher": "401(k) Specialist",
+    "type": "reporting",
+    "url": "https://401kspecialistmag.com/principal-working-to-restore-systems-after-detecting-suspicious-activity/",
+    "title": "Principal Working to Restore Systems After Detecting 'Suspicious Activity'"
+  },
+  {
+    "id": "zenginkyo-pcic-2026-1",
+    "publisher": "Security NEXT",
+    "type": "reporting",
+    "url": "https://www.security-next.com/194095",
+    "title": "信用情報センターで個人情報流出の可能性 - 全銀協"
+  },
+  {
+    "id": "zenginkyo-pcic-2026-2",
+    "publisher": "ビジネス+IT",
+    "type": "reporting",
+    "url": "https://www.sbbit.jp/article/fj/189198",
+    "title": "全銀協の信用情報センターへの不正アクセス"
+  },
+  {
+    "id": "tv-asahi-business-system-2026-1",
+    "publisher": "Security NEXT",
+    "type": "reporting",
+    "url": "https://www.security-next.com/194064",
+    "title": "業務システムで情報流出か、放送への影響は確認されず - テレ朝"
+  },
+  {
+    "id": "tv-asahi-business-system-2026-2",
+    "publisher": "ビジネス+IT",
+    "type": "reporting",
+    "url": "https://www.sbbit.jp/article/cont1/189192",
+    "title": "テレビ朝日の業務システム不正アクセス"
+  },
+  {
+    "id": "isb-fit-sdm-2026-1",
+    "publisher": "アイ・エス・ビー",
+    "type": "primary",
+    "url": "https://www.isb.co.jp/newsroom/general-news/release20261130/",
+    "title": "FiT SDM・FiT サイネージへの不正アクセスについて(第2報)"
+  },
+  {
+    "id": "isb-fit-sdm-2026-2",
+    "publisher": "ScanNetSecurity",
+    "type": "reporting",
+    "url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57019.html",
+    "title": "アイ・エス・ビーが提供するMDMやデジタルサイネージに不正アクセス"
   }
 ]
