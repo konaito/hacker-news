@@ -1,6 +1,53 @@
 [
   {
     "publication_status": "published",
+    "first_seen_at": "2026-12-13",
+    "last_verified_at": "2026-12-13",
+    "id": "czech-interior-ministry-2026",
+    "published_at": "2026-12-11",
+    "occurred_at": "2026-12-10",
+    "company": "チェコ内務省",
+    "service": "内務省ネットワーク・旅券/身分証/運転免許の発行、電子身分証eDoklady等",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "サービス障害",
+    "category": "政府・公共",
+    "title": "チェコ内務省がサイバー攻撃を受けネットワークを遮断、旅券・身分証・運転免許の発行や市民ポータルが停止",
+    "summary": "チェコ内務省は12月10日夕方に攻撃を受けたとしてネットワークを公衆インターネットから切り離し、12月11日には旅券・身分証・運転免許の発行や移民関連窓口、市民ポータル、eDokladyが利用できなくなりました。",
+    "note": "データ窃取・漏えいは確認されたと報じられていません(内務省の初動発表も言及せず)。攻撃者・手口・ランサムウェアの有無は不明です。11月末にも別の攻撃で同じポータルが一時停止しており、関連は未確認です。復旧見通しは月曜(12/14)を目標とする大臣発言が報じられていますが確定ではありません。",
+    "affected": [],
+    "sources": [
+      "czech-interior-ministry-2026-1",
+      "czech-interior-ministry-2026-2",
+      "czech-interior-ministry-2026-3"
+    ],
+    "verification_note": "The Record(12/11)、Expats.cz、Cyprus Mailの本文を確認。12/10夕方の攻撃把握とシステム遮断、旅券等の発行停止、警察・緊急回線は通常稼働、データ影響が未確認である点で一致。内務省の一次発表(X)は未確認。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-13",
+    "last_verified_at": "2026-12-13",
+    "id": "github-internal-repos-2026",
+    "published_at": "2026-12-11",
+    "occurred_at": "2026-05-18",
+    "company": "GitHub",
+    "service": "GitHub社内リポジトリ・GitHub Enterprise Server",
+    "region": "海外",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "IT・クラウド",
+    "title": "GitHub、5月の侵害で社内リポジトリ約4,300件が複製されたと調査結果を更新、一部の企業顧客の限定的な情報も含まれると通知",
+    "summary": "GitHubは5月18日に従業員のVS Code拡張Nx Consoleの悪意ある更新で認証情報が盗まれた侵害について、複製された社内リポジトリが約4,300件(当初3,800件)だったと発表しました。アカウント管理・サポート・設定に関する限定的な顧客情報(氏名・業務連絡先を含む場合あり)が含まれ、該当する企業顧客へ通知しました。",
+    "note": "GitHubは顧客組織・リポジトリ内のデータへの影響はないとしています。GHES更新の署名鍵が複製されたため5月に交換済みで、管理者へ鍵のローテーションを再度呼びかけています。通知した顧客数は非公表です。TeamPCPが5月に犯行を主張し販売を持ちかけていましたが、その主張の真偽は本件の根拠にしていません。",
+    "affected": [],
+    "sources": [
+      "github-internal-repos-2026-1",
+      "github-internal-repos-2026-2"
+    ],
+    "verification_note": "SecurityWeek(12/11)とThe Next Web本文を確認。約4,300件、5/18の侵害開始、顧客データは限定的で顧客組織内のデータは影響なしという点で一致。GitHub公式ブログ(12/10)は未読。"
+  },
+  {
+    "publication_status": "published",
     "first_seen_at": "2026-12-12",
     "last_verified_at": "2026-12-12",
     "id": "state-dept-shifts-2026",
