@@ -21561,5 +21561,29 @@
       "isb-fit-sdm-2026-2"
     ],
     "verification_note": "ISB公式第2報(11/30)とScanNetSecurity(12/11)の本文を確認。11/24の不正アクセスの形跡、サービス停止、流出は未確認という点で一致。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-13",
+    "last_verified_at": "2026-12-13",
+    "id": "us-state-unemployment-systems-2026",
+    "published_at": "2026-12-10",
+    "occurred_at": null,
+    "company": "米国の複数の州(カンザス州、メリーランド州、ウィスコンシン州ほか)",
+    "service": "州の失業保険オンラインシステム",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "サービス障害",
+    "category": "行政・公共",
+    "title": "米国の複数州で失業保険システムが停止、サイバー攻撃の影響とされカンザス州は不審な活動を確認",
+    "summary": "AP通信などは、米国の少なくとも17州の失業保険システムが攻撃を受け、7州以上が一時的にポータルを停止したと報じています。カンザス州労働省は不審な活動を確認して公開アクセスを停止し、メリーランド州知事も停止を認めました。連邦労働省は州と連携していると報じられています。",
+    "note": "17州・7州という数は匿名の州職員を情報源とするAP報道の数字で、独立には検証されていません。停止の全てが攻撃によるかは不明です。『AI攻撃』との表現も報道上の見方で、AIの具体的な関与方法・攻撃者・情報流出の有無は未確認のため、AI関与の攻撃とは分類していません。発生日は不明のためnullです。",
+    "affected": [],
+    "sources": [
+      "us-state-unemployment-systems-2026-1",
+      "us-state-unemployment-systems-2026-2",
+      "us-state-unemployment-systems-2026-3"
+    ],
+    "verification_note": "The Record(12/11)、SecurityWeek掲載のAP記事(12/10)、GovTech(12/10)の本文を確認。複数州での停止とカンザス州の不審な活動確認は一致。件数と原因は匿名情報源に依拠し未検証。"
   }
 ]
