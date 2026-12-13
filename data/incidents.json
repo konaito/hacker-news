@@ -21585,5 +21585,28 @@
       "us-state-unemployment-systems-2026-3"
     ],
     "verification_note": "The Record(12/11)、SecurityWeek掲載のAP記事(12/10)、GovTech(12/10)の本文を確認。複数州での停止とカンザス州の不審な活動確認は一致。件数と原因は匿名情報源に依拠し未検証。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-13",
+    "last_verified_at": "2026-12-13",
+    "id": "medical-note-2026",
+    "published_at": "2026-12-01",
+    "occurred_at": "2026-11-25",
+    "company": "株式会社メディカルノート",
+    "service": "医療情報サービス・予約システム・会員サービス「Medical Note ID」",
+    "region": "日本",
+    "status": "confirmed_leak",
+    "display_label": "情報漏えい確認",
+    "category": "医療・ヘルスケア",
+    "title": "メディカルノートに不正アクセス、予約者の氏名・連絡先等が漏えいし全サービスを一時停止",
+    "summary": "メディカルノートは12月1日、第三者が同社サービスのシステムへ不正アクセスして情報を取得したと公表しました。ScanNetSecurityによると不正アクセスは11月25〜26日で、その後の調査で会員サービス「Medical Note ID」への不正アクセスも判明し、全サービスを一時停止しています。NHKは予約者の氏名・連絡先・予約内容などが漏えいしたと伝えています。",
+    "note": "ScanNetSecurityは予約に添付された健康保険証画像の漏えいがないことを確認とし、医師向けサービスの医師免許証画像は漏えい未確認だが取得された可能性があるものとして扱うと伝えています。公式発表本文は取得できず(本文が見出しのみで取得)、件数はNHK記事の本文が途中までしか読めずScanNetSecurityにも記載がないため、本レコードには影響件数を記載していません。",
+    "affected": [],
+    "sources": [
+      "medical-note-2026-1",
+      "medical-note-2026-2"
+    ],
+    "verification_note": "ScanNetSecurity(12/9)とNHK(12/2)の本文を確認。第三者による不正アクセスと個人情報の漏えいは両者で一致。公式発表は本文を読めず、独立した報道2媒体で公開要件を満たすと判断。件数は未確認。"
   }
 ]
