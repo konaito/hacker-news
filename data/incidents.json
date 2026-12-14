@@ -21861,5 +21861,70 @@
       "bunnings-2026-2"
     ],
     "verification_note": "iTnews(12/10)とSmartCompany(12/11)の本文を確認し、約7万件、データ項目、非該当項目が一致。公式発表は403で本文未確認。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-14",
+    "last_verified_at": "2026-12-14",
+    "id": "apexx-airlines-2026",
+    "published_at": "2026-12-12",
+    "occurred_at": null,
+    "region": "海外",
+    "company": "APEXX Global(決済事業者)/Ryanair・Jet2・Virgin Atlantic",
+    "service": "APEXX決済オーケストレーション基盤",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "旅行・交通",
+    "title": "英決済事業者APEXXの侵害で、Ryanair・Jet2・Virgin Atlanticの顧客情報が流出",
+    "summary": "英決済事業者APEXX Globalは、同社の侵害が複数の欧州航空会社の顧客に影響したと確認しました。Ryanairは約50万人の旅客の氏名・連絡先・予約番号が対象で決済情報は含まれないと説明し、Jet2は約7.5万人の限定的な個人情報と23人の決済情報、Virgin Atlanticは約100人が対象としています。",
+    "note": "侵害はAPEXX側のシステムで起きたとされ、侵入経路・攻撃者・APEXX全体の被害範囲は未公表です。TUIとASOSがAPEXX顧客と報じられていますが影響は未確認です。同時期のLOTポーランド航空(別の苦情処理委託先経由、PGLは無関係と説明)とWizz Air(12月10日検知、メールアドレスとパスワードハッシュ)は別事案として扱い、本件の件数に含めていません。",
+    "affected": [
+      {
+        "count": 500000,
+        "unit": "people",
+        "description": "Ryanairの影響旅客(同社説明)",
+        "source_id": "apexx-airlines-2026-2"
+      },
+      {
+        "count": 75000,
+        "unit": "people",
+        "description": "Jet2の影響顧客(BBC報道を引用)",
+        "source_id": "apexx-airlines-2026-2"
+      },
+      {
+        "count": 100,
+        "unit": "people",
+        "description": "Virgin Atlanticの影響顧客",
+        "source_id": "apexx-airlines-2026-2"
+      }
+    ],
+    "sources": [
+      "apexx-airlines-2026-1",
+      "apexx-airlines-2026-2"
+    ],
+    "verification_note": "The Record(12/14)とSecurityWeek(12/14)の本文を確認。APEXXの侵害確認、Ryanair約50万人、Jet2約7.5万人、Virgin Atlantic約100人で一致。一次発表は未確認で、数値は各社説明の報道経由。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-14",
+    "last_verified_at": "2026-12-14",
+    "id": "radnet-deephealth-2026",
+    "published_at": "2026-12-11",
+    "occurred_at": null,
+    "region": "US",
+    "company": "RadNet(DeepHealth)",
+    "service": "eRADソフトウェア・DeepHealthクラウド環境",
+    "status": "disruption",
+    "display_label": "業務障害・調査中",
+    "category": "医療",
+    "title": "米RadNet、eRAD・DeepHealthを巡る10〜12月の3件のサイバー事案をSECに届出、一部で患者データ流出の可能性",
+    "summary": "米医療画像大手RadNetは12月11日のForm 8-Kで、3件のサイバー事案を開示しました。10月は旧版eRADの脆弱性を突かれDeepHealth顧客1社のデータにアクセス、11月は第三者の連携サーバーで、いずれも患者データ流出の可能性を確認。12月はDeepHealthのクラウド環境で、一部顧客と同社傘下施設の業務が中断し復旧中です。",
+    "note": "患者数・データ項目・攻撃者は未公表で、データ窃取も確認されていません。12月分の情報影響は調査中です。同社は事業への重大な影響はないとしています。AI関与の証拠は示されておらず、AIを利用した侵入試行の増加への言及と本件は区別しています。",
+    "affected": [],
+    "sources": [
+      "radnet-deephealth-2026-1",
+      "radnet-deephealth-2026-2"
+    ],
+    "verification_note": "SEC Form 8-K(12/11付)本文とSecurityWeek(12/14)本文を確認。3件の時期・内容、調査中の点で一致。"
   }
 ]
