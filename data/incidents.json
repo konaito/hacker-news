@@ -21746,5 +21746,90 @@
       "dpp-member-system-2026-2"
     ],
     "verification_note": "The Record(12/9)とNHK(12/9)の本文を確認。党への不正アクセスと氏名・住所等の漏えい、最大900人規模で一致。NHKは有料部分があり手口の詳細は確認できず、データ項目の詳細・攻撃期間はThe Recordに依拠。公式発表は未読。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-14",
+    "last_verified_at": "2026-12-14",
+    "region": "JP",
+    "id": "seibu-prince-club-2026",
+    "published_at": "2026-12-07",
+    "occurred_at": "2026-11-19",
+    "company": "西武ホールディングス/西武・プリンスホテルズワールドワイド",
+    "service": "SEIBU PRINCE CLUB(会員照会機能・アプリ)",
+    "status": "confirmed_leak",
+    "display_label": "情報漏えい確認",
+    "category": "旅行・交通",
+    "title": "西武「SEIBU PRINCE CLUB」会員約286万人の情報が漏えい、アプリ向け照会機能に第三者が直接アクセス",
+    "summary": "西武ホールディングスと西武・プリンスホテルズワールドワイドは12月7日、会員組織SEIBU PRINCE CLUBの会員情報が漏えいしたと発表しました。第三者がアプリ向けの会員情報照会の仕組みに11月19日から12月1日にかけ直接アクセスを繰り返しました。対象は約286万人で、氏名、生年月日、住所、電話番号、メールアドレス、ポイント数、PASMO番号などが含まれます。ログインパスワードとクレジットカード番号は含まれないとされています。",
+    "note": "「興味・関心事」データが実際に変更・削除されたかは調査中です。公式発表PDFは本文を判読できず、ScanNetSecurityとテクノエッジの本文で確認しています。項目は会員が登録していた範囲に限られます。",
+    "affected": [
+      {
+        "count": 2860000,
+        "unit": "people",
+        "description": "漏えいした会員情報の対象会員数(約)",
+        "source_id": "seibu-prince-club-2026-1"
+      }
+    ],
+    "sources": [
+      "seibu-prince-club-2026-1",
+      "seibu-prince-club-2026-2"
+    ],
+    "verification_note": "ScanNetSecurity(12/14)とテクノエッジ(12/8)の本文を確認し、約286万人、期間、項目が一致。公式PDFは取得できたが本文を判読できず、一次確認とは扱わない。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-14",
+    "last_verified_at": "2026-12-14",
+    "region": "JP",
+    "id": "montbell-website-2026",
+    "published_at": "2026-12-08",
+    "occurred_at": "2026-12-03",
+    "company": "モンベル",
+    "service": "モンベル・ウェブサイト",
+    "status": "confirmed_leak",
+    "display_label": "情報漏えい確認",
+    "category": "小売・EC",
+    "title": "モンベル・ウェブサイトに不正アクセス、のべ約439万件の個人情報が漏えい、サイトは一時停止",
+    "summary": "モンベルは12月8日、同社ウェブサイトへの不正アクセスで会員や申込者の個人情報が第三者に取得されたと発表しました。12月7日に把握し、12月3日の取得を確認しています。対象は2015年10月から2026年12月2日までの会員・申込者で、のべ約439万件です。氏名、住所、電話番号、メールアドレス、暗号化されたパスワード、一部のカード番号と有効期限などが含まれる可能性があります。サイトは停止中です。",
+    "note": "439万件は重複を含む件数で、実人数は調査中です。9月に公表された海外向けサイトの事案(montbell-2026)とは別事案として扱います。侵入経路と不正取得期間は調査中です。フルのカード番号とセキュリティコードは保持していないとされています。",
+    "affected": [
+      {
+        "count": 4390000,
+        "unit": "records",
+        "description": "漏えい対象の個人情報の延べ件数(約・重複を含む)",
+        "source_id": "montbell-website-2026-2"
+      }
+    ],
+    "sources": [
+      "montbell-website-2026-1",
+      "montbell-website-2026-2",
+      "montbell-website-2026-3"
+    ],
+    "verification_note": "ScanNetSecurity、Impress Watch、NHKの本文を確認。約439万件、12/7把握、12/3取得で一致。NHKは本文が途中までで項目の詳細はImpress Watch等に依拠。公式発表は直接確認していない。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-14",
+    "last_verified_at": "2026-12-14",
+    "region": "GLOBAL",
+    "id": "hargreaves-lansdown-2026",
+    "published_at": "2026-12-09",
+    "occurred_at": null,
+    "company": "Hargreaves Lansdown",
+    "service": "投資プラットフォーム顧客データ",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "金融",
+    "title": "英Hargreaves Lansdown、第三者に顧客の個人情報と口座情報を取得されたと通知、氏名・生年月日・NI番号・保有残高など",
+    "summary": "英投資プラットフォームのHargreaves Lansdownは12月9日、第三者が顧客の個人情報と口座情報にアクセスしたと顧客に通知しました。氏名、生年月日、National Insurance番号、連絡先、保有残高を含む口座情報が含まれます。銀行口座情報、身分証明書の写し、パスワードは含まれないとされ、顧客資金・投資は安全だとしています。同社は事案は封じ込め済みとし、関係当局に通知しました。",
+    "note": "影響人数、侵入経路、侵入日は公表されていません。ITProは約220万人の顧客に通知メールが送られたと報じていますが、これは通知対象で被害人数ではないため件数としては記録していません。AIチャットボットが関与したとする初期報道は裏付けがなく採用していません。",
+    "affected": [],
+    "sources": [
+      "hargreaves-lansdown-2026-1",
+      "hargreaves-lansdown-2026-2",
+      "hargreaves-lansdown-2026-3"
+    ],
+    "verification_note": "The Register、Reuters(TimesLIVE配信)、ITProの本文を確認し、12/9の顧客通知、データ項目、非該当項目が一致。公式発表は直接確認していない。"
   }
 ]
