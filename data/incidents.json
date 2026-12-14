@@ -21831,5 +21831,35 @@
       "hargreaves-lansdown-2026-3"
     ],
     "verification_note": "The Register、Reuters(TimesLIVE配信)、ITProの本文を確認し、12/9の顧客通知、データ項目、非該当項目が一致。公式発表は直接確認していない。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-14",
+    "last_verified_at": "2026-12-14",
+    "region": "GLOBAL",
+    "id": "bunnings-2026",
+    "published_at": "2026-12-10",
+    "occurred_at": null,
+    "company": "Bunnings",
+    "service": "顧客・取引先アカウントデータベース",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "EC・小売",
+    "title": "豪Bunnings、データベースへの不正アクセスで顧客・取引先の約7万件の連絡先情報が閲覧される",
+    "summary": "豪ホームセンター大手Bunningsは、システムの脆弱性を突いた第三者にデータベースへアクセスされ、顧客・取引先の氏名、メールアドレス、場合により電話番号を含む約7万件の記録が閲覧されたと公表しました。親会社Wesfarmersも12月10日に市場へ通知しています。生年月日、クレジットカード情報、取引履歴、パスワードは対象外と説明されています。同社は脆弱性を修正し、影響を受けた顧客・取引先へ直接連絡し、豪州とNZの当局に通知しました。",
+    "note": "7万件は初期調査での記録件数で、人数ではありません。複数アカウントを持つ人が重複する可能性があります。侵入日・攻撃者は公表されていません。Bunnings公式発表は403で本文を取得できず、iTnewsとSmartCompanyの本文で確認しました。",
+    "affected": [
+      {
+        "count": 70000,
+        "unit": "records",
+        "description": "初期調査でアクセスされた顧客・取引先の記録",
+        "source_id": "bunnings-2026-1"
+      }
+    ],
+    "sources": [
+      "bunnings-2026-1",
+      "bunnings-2026-2"
+    ],
+    "verification_note": "iTnews(12/10)とSmartCompany(12/11)の本文を確認し、約7万件、データ項目、非該当項目が一致。公式発表は403で本文未確認。"
   }
 ]
