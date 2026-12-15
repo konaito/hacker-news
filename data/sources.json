@@ -11142,5 +11142,47 @@
     "type": "reporting",
     "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
     "title": "easyDNS Data Breach Impacts Customer Information(SecurityWeek 2026年12月1日)"
+  },
+  {
+    "id": "rakuten-sec-karte-2026-1",
+    "publisher": "楽天証券",
+    "type": "primary",
+    "url": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html",
+    "title": "外部委託先サービス「KARTE」への不正アクセスに伴う情報漏えいについて(12/10)"
+  },
+  {
+    "id": "rakuten-sec-karte-2026-2",
+    "publisher": "ScanNetSecurity",
+    "type": "reporting",
+    "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57049.html",
+    "title": "楽天証券、KARTEへの不正アクセスで顧客の年代や性別など最大約156.8万件が漏えい(12/15)"
+  },
+  {
+    "id": "musashino-ransom-2026-1",
+    "publisher": "学校法人武蔵野学院",
+    "type": "primary",
+    "url": "https://ef.musashino-u.ac.jp/news/20261130-9041.html",
+    "title": "不正アクセスに伴うシステム障害について(第三報)(11/30)"
+  },
+  {
+    "id": "musashino-ransom-2026-2",
+    "publisher": "ScanNetSecurity",
+    "type": "reporting",
+    "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57053.html",
+    "title": "VPN脆弱性とフィッシング等で取得された認証情報悪用 ~ 武蔵野大学へのランサムウェア攻撃(12/15)"
+  },
+  {
+    "id": "tabelog-dev-env-2026-1",
+    "publisher": "ScanNetSecurity",
+    "type": "reporting",
+    "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57048.html",
+    "title": "「食べログ」開発・検証環境に不正アクセス、氏名やメールなど約8.5万件が漏えいのおそれ(12/15)"
+  },
+  {
+    "id": "tabelog-dev-env-2026-2",
+    "publisher": "TECHNO-EDGE",
+    "type": "reporting",
+    "url": "https://www.techno-edge.net/article/2026/12/11/5977.html",
+    "title": "食べログの開発環境に不正アクセス、氏名など含むデータ約8.5万件が漏えいのおそれ(12/11)"
   }
 ]

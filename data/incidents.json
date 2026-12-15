@@ -21956,5 +21956,101 @@
       "easydns-aws-breach-2026-2"
     ],
     "verification_note": "easyDNS公式ブログ(11/27付、11/30更新)とSecurityWeek(12/1)の本文を確認。11/26発覚、流出項目、カード番号なし、対象外項目で一致。28,941件・6,413件はSecurityWeekのみの記載。"
+  },
+  {
+    "id": "rakuten-sec-karte-2026",
+    "published_at": "2026-12-10",
+    "occurred_at": null,
+    "region": "JP",
+    "company": "楽天証券",
+    "service": "外部委託先「KARTE」(プレイド提供)",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "金融・保険",
+    "title": "楽天証券、委託先KARTEへの不正アクセスで年代・性別など最大約156.8万件が漏えい",
+    "summary": "楽天証券は12月10日、Webサイトで利用する外部サービス「KARTE」(プレイド提供)への第三者の不正アクセスにより、顧客情報が漏えいしたと公表しました。プレイドが11月13日に不正アクセスを確認してサービスを停止し、11月25日に楽天証券分の漏えい範囲を報告、楽天証券が12月10日に対象を確認しました。",
+    "note": "対象は年代・年齢・性別・生年月日(年月)・登録情報の最終変更日が最大約156.8万件、ハッシュ化された支店コード・顧客コードが最大約6.4万件(いずれも件数単位で、人数ではありません)。住所・メール・電話番号、ログインID・パスワード、取引情報は含まれず、同社システム自体への侵入もないとしています。不正ログイン・不正取引は未確認で、侵入経路と原因はプレイドが調査中です。11月17日公表のテスト環境の事案とは別件です。",
+    "affected": [
+      {
+        "count": 1568000,
+        "unit": "records",
+        "description": "年代・年齢・性別等が漏えいした最大件数(件数単位)",
+        "source_id": "rakuten-sec-karte-2026-1"
+      },
+      {
+        "count": 64000,
+        "unit": "records",
+        "description": "ハッシュ化された支店コード・顧客コードの最大件数",
+        "source_id": "rakuten-sec-karte-2026-1"
+      }
+    ],
+    "sources": [
+      "rakuten-sec-karte-2026-1",
+      "rakuten-sec-karte-2026-2"
+    ],
+    "verification_note": "楽天証券公式お知らせ(12/10)とScanNetSecurity(12/15)の本文を確認。日付、2区分の件数、対象外項目、不正取引未確認で一致。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-15",
+    "last_verified_at": "2026-12-15"
+  },
+  {
+    "id": "musashino-univ-ransomware-2026",
+    "published_at": "2026-11-30",
+    "occurred_at": "2026-06-15",
+    "region": "JP",
+    "company": "武蔵野大学(学校法人武蔵野学院)",
+    "service": "学内管理サーバー",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "教育",
+    "title": "武蔵野大学、ランサムウェア被害で最終調査結果を公表 8,242人分の個人情報が対象、流出データは攻撃者サイトに掲載",
+    "summary": "武蔵野大学は11月30日の第三報で、6月15日に確認した学内サーバーへの不正アクセスとランサムウェア感染について、外部専門機関の調査結果を公表しました。VPNの脆弱性とフィッシング等で取得された認証情報の悪用が原因とみられ、一部データが外部に持ち出されました。",
+    "note": "対象は学生・生徒・園児6,204人、教職員1,546人、取引先関係者の業務情報492人で計8,242人。氏名・住所・連絡先・学籍/職員番号、成績・評価、アカウント・雇用関連情報などを含みます。マイナンバーとクレジットカード情報は対象外。流出データは攻撃者のサイトに掲載されたとされ悪用の可能性がありますが、被害は未確認です。初報は6月30日で、11月30日の第三報を反映しました。",
+    "affected": [
+      {
+        "count": 8242,
+        "unit": "people",
+        "description": "個人情報の対象者(学生・生徒・園児6,204、教職員1,546、取引先関係者492)",
+        "source_id": "musashino-ransom-2026-1"
+      }
+    ],
+    "sources": [
+      "musashino-ransom-2026-1",
+      "musashino-ransom-2026-2"
+    ],
+    "verification_note": "大学公式第三報(11/30)とScanNetSecurity(12/15)の本文を確認。6/15確認、原因、人数内訳、対象外情報を照合。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-15",
+    "last_verified_at": "2026-12-15"
+  },
+  {
+    "id": "tabelog-dev-env-2026",
+    "published_at": "2026-12-10",
+    "occurred_at": null,
+    "region": "JP",
+    "company": "カカクコム",
+    "service": "食べログ(開発・検証環境)",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "EC・サービス",
+    "title": "カカクコム、食べログの開発・検証環境に不正アクセス 識別番号付き氏名・メール等約8.5万件が漏えいのおそれ",
+    "summary": "カカクコムは12月10日、食べログの開発・検証環境が不正アクセスを受けたと公表しました。10月15日に侵入の可能性を認識してサーバーを隔離。開発パートナー向けの外部ゲートウェイのIP制限を回避され、不正プログラムを設置されたとしています。",
+    "note": "内部IDと氏名・メール・電話番号のいずれかを含むデータが約8.5万件(ユーザー約6.1万、飲食店約0.9万、従業員約1.5万)、公開情報付きが約33万件、IDのみが約88万件で、いずれも件数単位です。テストデータの架空情報や重複を含み、実在人数ではありません。本番環境への侵入は未確認、決済情報は対象外、二次被害は未確認。公式ページ本文は取得できず、報道2媒体の本文で確認しました。",
+    "affected": [
+      {
+        "count": 85000,
+        "unit": "records",
+        "description": "内部IDと氏名・メール・電話番号のいずれかを含むデータ(テストデータ・重複を含む)",
+        "source_id": "tabelog-dev-env-2026-2"
+      }
+    ],
+    "sources": [
+      "tabelog-dev-env-2026-1",
+      "tabelog-dev-env-2026-2"
+    ],
+    "verification_note": "ScanNetSecurity(12/15)とTECHNO-EDGE(12/11)の本文を確認。公式(corporate.kakaku.com/news/20261210)は題名のみ取得で本文未確認。10/15認識、12/10公表、件数3区分、本番未確認で一致。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-15",
+    "last_verified_at": "2026-12-15"
   }
 ]
