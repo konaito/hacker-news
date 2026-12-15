@@ -21926,5 +21926,35 @@
       "radnet-deephealth-2026-2"
     ],
     "verification_note": "SEC Form 8-K(12/11付)本文とSecurityWeek(12/14)本文を確認。3件の時期・内容、調査中の点で一致。"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-15",
+    "last_verified_at": "2026-12-15",
+    "id": "easydns-aws-breach-2026",
+    "published_at": "2026-11-27",
+    "occurred_at": "2026-11-25",
+    "region": "CA",
+    "company": "easyDNS",
+    "service": "easyRoute53連携・easyMail・顧客データベース",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "IT・クラウド",
+    "title": "カナダのeasyDNS、内部システム侵害で顧客情報とAWSキーが流出、easyMail 28,941件のSHA256ハッシュも対象",
+    "summary": "カナダのドメイン・DNS事業者easyDNSは11月27日、AWSアカウントへの不正ログインを起点に顧客情報が流出したと公表しました。11月26日に一部顧客の保存済みAWSキー(easyRoute53連携)の悪用報告を受けて調査し、同社は侵入口を特定して封じ込めたとしています。氏名・住所・メール・電話番号、一部顧客の請求情報の一部が対象です。",
+    "note": "同社はカード番号の取得を否定し、コントロールパネルのパスワードやAPIキーは対象外としています。easyMailのパスワードはソルトなしSHA256ハッシュで流出しました。SecurityWeekによると対象は28,941メールボックス、休眠アカウントのSMTPパスワード6,413件の旧ファイルも含まれますが、この件数は公式ブログには記載がなく、影響を受けた顧客数は未公表です。フォレンジックは継続中で、ドメイン・DNS等の運用への影響はないとしています。",
+    "affected": [
+      {
+        "count": 28941,
+        "unit": "accounts",
+        "description": "流出したeasyMailメールボックスのメールアドレスとソルトなしSHA256パスワードハッシュ(SecurityWeek報道の件数)",
+        "source_id": "easydns-aws-breach-2026-2"
+      }
+    ],
+    "sources": [
+      "easydns-aws-breach-2026-1",
+      "easydns-aws-breach-2026-2"
+    ],
+    "verification_note": "easyDNS公式ブログ(11/27付、11/30更新)とSecurityWeek(12/1)の本文を確認。11/26発覚、流出項目、カード番号なし、対象外項目で一致。28,941件・6,413件はSecurityWeekのみの記載。"
   }
 ]
