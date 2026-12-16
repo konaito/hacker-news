@@ -22152,5 +22152,35 @@
     "publication_status": "published",
     "first_seen_at": "2026-12-16",
     "last_verified_at": "2026-12-16"
+  },
+  {
+    "id": "gdo-list-attack-2026",
+    "published_at": "2026-11-25",
+    "occurred_at": "2026-11-21",
+    "region": "JP",
+    "company": "ゴルフダイジェスト・オンライン",
+    "service": "GDOの会員向けサービス(会員情報変更画面)",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "EC・サービス",
+    "title": "ゴルフダイジェスト・オンライン、リスト型攻撃で1,001アカウントに不正ログイン、会員情報変更画面が閲覧される",
+    "summary": "同社は11月25日、11月21日7時ごろに不正ログインを検知し、リスト型攻撃とみられる攻撃で1,001アカウントの会員情報変更画面が閲覧されたと公表しました。10月の不正アクセスとは別の事案です。",
+    "note": "閲覧された可能性のある項目はメールアドレス、ログインID、氏名、性別、生年月日、住所、電話番号、世帯年収などです。通常利用カード設定者のみカード番号の上4桁・下4桁、有効期限、名義も表示されました(完全なカード番号・セキュリティコードは非表示)。会員情報の変更や不正購入・予約は確認されていません。件数は11月25日時点の暫定値です。ScanNetSecurityは12月7日に報じました。",
+    "affected": [
+      {
+        "count": 1001,
+        "unit": "accounts",
+        "description": "不正ログインされたアカウント(会員情報変更画面を閲覧)。11月25日時点",
+        "source_id": "gdo-list-attack-2026-1"
+      }
+    ],
+    "sources": [
+      "gdo-list-attack-2026-1",
+      "gdo-list-attack-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-16",
+    "last_verified_at": "2026-12-16",
+    "verification_note": "GDO公式発表(11/25)とScanNetSecurity(12/7)の本文を確認。10月の別事案(gdo-2026)とは区別。"
   }
 ]
