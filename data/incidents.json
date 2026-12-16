@@ -22052,5 +22052,35 @@
     "publication_status": "published",
     "first_seen_at": "2026-12-15",
     "last_verified_at": "2026-12-15"
+  },
+  {
+    "id": "unhcr-irhis-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": null,
+    "region": "INT",
+    "company": "UNHCR(国連難民高等弁務官事務所)",
+    "service": "統合難民保健情報システム(iRHIS)",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "公共・行政",
+    "title": "UNHCR、難民保健情報システムiRHISの侵害で約66万人に影響のおそれ 約14万人は健康情報を含む",
+    "summary": "UNHCRは12月4日、保健・栄養データを扱うiRHISが脆弱性を突かれ、11か国の約66万人の個人情報に影響するおそれがあると発表しました。システムを停止し、脆弱性を修正して調査中です。",
+    "note": "氏名・メール・職業情報等が対象で、約14万人は医療・健康情報を含むとされます。攻撃発生時期・攻撃者は不明で犯行声明もありません。数値は影響のおそれがある人数で、データ窃取の確認件数ではありません。UNHCR公式は403で本文未取得、報道2媒体の本文で確認しました。",
+    "affected": [
+      {
+        "count": 660000,
+        "unit": "people",
+        "description": "影響のおそれがある人数(うち約14万人は健康情報を含む)",
+        "source_id": "unhcr-irhis-2026-1"
+      }
+    ],
+    "sources": [
+      "unhcr-irhis-2026-1",
+      "unhcr-irhis-2026-2"
+    ],
+    "verification_note": "The Record(12/7)とBitdefender(12/8)の本文を確認。約66万人、約14万人、11か国、iRHIS、攻撃者不明で一致。公式は403で未確認。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-16",
+    "last_verified_at": "2026-12-16"
   }
 ]
