@@ -22082,5 +22082,75 @@
     "publication_status": "published",
     "first_seen_at": "2026-12-16",
     "last_verified_at": "2026-12-16"
+  },
+  {
+    "id": "trendmicro-partner-portal-2026",
+    "published_at": "2026-12-15",
+    "occurred_at": null,
+    "region": "JP",
+    "company": "トレンドマイクロ",
+    "service": "パートナーポータル(IISサーバー1台)",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "IT・サービス",
+    "title": "トレンドマイクロ、IIS脆弱性「NemesIIS」の悪用でパートナーポータルの顧客情報が流出、ログインパスワードも対象",
+    "summary": "トレンドマイクロは12月15日、MicrosoftのIIS脆弱性「NemesIIS」を悪用した攻撃を受け、IISサーバー1台から一部顧客の情報が流出したと発表しました。対象は氏名・会社名・メールアドレス・ユーザー名・ポータルのログインパスワードです。",
+    "note": "同社は対象パスワードをすべてリセットし、個別に通知中で、流出情報を使った不正ログインは確認されていないとしています。製品・サービス・契約への影響はないとしています。流出件数・人数、侵害時期、パスワードの保存方式は公表されていません。グループ内の5万超の資産が攻撃手法の影響を受け得ると特定し対策したと公式は説明しています。",
+    "affected": [],
+    "sources": [
+      "trendmicro-partner-portal-2026-1",
+      "trendmicro-partner-portal-2026-2",
+      "trendmicro-partner-portal-2026-3"
+    ],
+    "verification_note": "トレンドマイクロ公式お知らせ(12/15 16:50更新)、ITmedia(12/16)、The Record(12/16)の本文を確認。IISサーバー1台、流出項目、パスワードリセット、不正ログイン未確認で一致。件数は非公表。資産数はITmediaが『5,000超』と記載し公式・The Recordの5万超と食い違うため公式を採用。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-16",
+    "last_verified_at": "2026-12-16"
+  },
+  {
+    "id": "metlife-group-benefits-2026",
+    "published_at": "2026-12-15",
+    "occurred_at": "2026-11-18",
+    "region": "海外",
+    "company": "MetLife",
+    "service": "U.S. Group Benefitsポータル",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "保険・金融",
+    "title": "米MetLife、U.S. Group Benefitsポータルで11月18日に検知したセキュリティ事案でデータが露出したとSECに届出",
+    "summary": "MetLifeは12月15日付のSEC提出書類で、11月18日に米国の団体保険向けポータルでセキュリティ事案を把握し、一部システムを1日未満停止したこと、ポータル内の一部データが露出したと判断したことを開示しました。",
+    "note": "露出したデータの種類・影響人数・攻撃者は公表されていません。外部フォレンジック専門家を起用し法執行機関に通知済みで、データの不正利用や未遂は把握していないとしています。業務や財務への重大な影響はないとの見解です。発生日は検知日(11月18日)を採用しています。",
+    "affected": [],
+    "sources": [
+      "metlife-group-benefits-2026-1",
+      "metlife-group-benefits-2026-2"
+    ],
+    "verification_note": "SEC提出書類(Form 8-K)とThe Record(12/15)の本文を確認。11/18検知、1日未満の停止、データ露出、種類・人数非公表で一致。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-16",
+    "last_verified_at": "2026-12-16"
+  },
+  {
+    "id": "liberty-mutual-photo-vendor-2026",
+    "published_at": "2026-12-07",
+    "occurred_at": null,
+    "region": "海外",
+    "company": "Liberty Mutual",
+    "service": "住宅保険クレーム用モバイルアプリの写真提出ベンダー(非公表)",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "保険・金融",
+    "title": "米Liberty Mutual、写真提出を担う委託先ベンダーへのサイバー攻撃を調査、恐喝グループRedwireが顧客にメールで流出を主張",
+    "summary": "Liberty Mutualは、住宅保険のクレームでアプリ経由の写真提出に使う第三者ベンダーのサイバー攻撃を調査中と説明しました。恐喝グループRedwireが顧客にメールを送り、リークサイトの公開を主張しています。",
+    "note": "同社はベンダーのサービスをアプリ内で停止し、影響は当該サービスで写真を提出した顧客に限り、SMS・メールで送った写真は対象外としています。Redwireは約16.5万件の記録と約25.7万枚の写真(47GB)を主張しますが、同社は件数・内容を確認しておらず、攻撃者の主張で真正性は未確認のため件数は掲載していません。ベンダー名は非公表です。公式発表は未取得で、報道2媒体の本文で確認しました。",
+    "affected": [],
+    "sources": [
+      "liberty-mutual-photo-vendor-2026-1",
+      "liberty-mutual-photo-vendor-2026-2"
+    ],
+    "verification_note": "TechRadar(12/7)とMalwarebytes(12/7)の本文で、同社の声明(委託先ベンダー、写真提出顧客のみ対象)とRedwireの未検証主張を区別して確認。公式本文は未取得。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-16",
+    "last_verified_at": "2026-12-16"
   }
 ]
