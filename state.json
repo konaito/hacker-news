@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "completed_at": "2026-12-16T21:26:59.218381+00:00",
+  "completed_at": "2026-12-17T01:00:55.382206+00:00",
   "candidates": [
     {
       "title": "テキサス州環境当局のサイバー攻撃(The Record)",
@@ -65,38 +65,6 @@
       "decision": "deferred",
       "incident_id": null,
       "reason": "今回は再取得せず(選択済み20件のうち本文確認を優先した件以外は未再調査)、前回の判断を維持して次回へ持越し。"
-    },
-    {
-      "title": "N0nによる海運・港湾企業の主張",
-      "url": "https://www.ransomlook.io/recent",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "検索で10/12に38組織を掲載した主張とCydomeの共通ベンダー仮説を確認したが、被害組織の公式確認はなく攻撃者主張のまま。本文は未精査で持越し。"
-    },
-    {
-      "title": "Silent Ransom GroupのSNSリード",
-      "url": "https://www.reddit.com/r/RecommandedVPN/comments/1x1fbsh/leaked_chat_logs_show_a_ransomware_gang_made_200/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "今回は再調査せず(時間配分)。SNSは発見経路のみ、持越し。"
-    },
-    {
-      "title": "公開SNSでのKimberly-Clark被害主張",
-      "url": "https://www.reddit.com/r/pwnhub/comments/1wfia4i/shinyhunters_claims_new_victim_kimberlyclark/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "今回は再調査せず(時間配分)。攻撃者主張のみ、持越し。"
-    },
-    {
-      "title": "ネットオーダーで侵害、サービスを停止 - ミスド",
-      "url": "https://www.security-next.com/193086",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "再検索で11/15の不正アクセスと利用停止、12/4の福袋先行予約中止を検索要約で確認したがダスキン公式本文と独立第2報道は未読のため持越し。"
     },
     {
       "title": "アサインナビのプログラム不具合による情報取得の可能性",
@@ -227,22 +195,6 @@
       "reason": "The Record本文(12/8)を確認。Clinique Bizetが約150件の手術を中止、パリ検察がサイバー攻撃を確認し捜査。ランサムウェアは未確定でデータ侵害も不明。1媒体のため持越し。"
     },
     {
-      "title": "SaaS管理「applog」に不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "ITmedia本文(12/7)を確認。オロのapplogで12/4以降に不正アクセス、外部サービスID・パスワード、APIキー、2FA設定情報などが漏えい。検索結果では12/9第2報と261社の報道あり。公式適時開示(minkabu)は403で本文未確認、ITmedia以外の本文も未確認のため持越し。"
-    },
-    {
-      "title": "個人情報含むデータが外部に流出 - 富士ユナイトHD",
-      "url": "https://www.security-next.com/193313",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "今回は本文を再取得せず(時間配分で未再調査)。前回の判断を維持して持越し。単一媒体。"
-    },
-    {
       "title": "10th Known ICS Malware Turntag Hit Hundreds of PLCs",
       "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
       "priority": "normal",
@@ -251,28 +203,12 @@
       "reason": "今回は本文を再取得せず(時間配分で未再調査)。前回の判断を維持して持越し。"
     },
     {
-      "title": "CIAの非機密システム侵害(AP報道)",
-      "url": "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "今回は本文を再取得せず(時間配分で未再調査)。前回の判断を維持して持越し。匿名関係者のみ。"
-    },
-    {
       "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
       "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
       "priority": "normal",
       "decision": "deferred",
       "incident_id": null,
       "reason": "今回は本文を再取得せず(時間配分で未再調査)。前回の判断を維持して持越し。"
-    },
-    {
-      "title": "FBI Investigating Apparent Hack of Its Key National Criminal Justice Database",
-      "url": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "今回は本文を再取得せず(時間配分で未再調査)。前回の判断を維持して持越し。公式確認なし。"
     },
     {
       "title": "Five European Airlines Disclose Customer Data Breaches",
@@ -337,14 +273,6 @@
       "decision": "deferred",
       "incident_id": null,
       "reason": "一覧の見出しのみ。本文未読、時間不足で次回へ(重要候補)。"
-    },
-    {
-      "title": "英労働党のサイバーインシデント",
-      "url": "https://therecord.media/uk-labour-party-cyberattack",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しのみ。本文未読、次回へ。"
     },
     {
       "title": "NemesIIS脆弱性悪用(米政府サーバー・国内被害)",
@@ -667,22 +595,6 @@
       "reason": "今回は再取得せず。BleepingComputerは403。匿名情報源のみでFBI公式確認なし。持越し。"
     },
     {
-      "title": "NTT西日本 大学向け証明書発行サービスで侵害",
-      "url": "https://www.security-next.com/194161",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "Security NEXT本文のみ確認。件数不明、公式・第2媒体未確認のため未掲載。"
-    },
-    {
-      "title": "テレビ朝日 業務システムで情報流出の可能性",
-      "url": "https://www.security-next.com/194064",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "Security NEXT本文のみ確認。公式・第2媒体未確認のため未掲載。"
-    },
-    {
       "title": "厚労省 臨床研究関連システム侵害",
       "url": "https://www.security-next.com/193894",
       "priority": "normal",
@@ -781,14 +693,6 @@
     {
       "title": "Poland's national airline confirms data theft",
       "url": "https://therecord.media/poland-airline-cyberattack-europe",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しのみ確認。本文未読、既存レコードとの照合も今回は未了のため次回以降(新着ループ含む)で検証。"
-    },
-    {
-      "title": "エンジン製造業者へのサプライチェーン攻撃(数百組織)",
-      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
       "priority": "high",
       "decision": "deferred",
       "incident_id": null,
@@ -1035,14 +939,6 @@
       "reason": "一覧の見出しのみ確認。本文未読で既存レコードとの照合も未了。新着ループまたは次回に委ねるため持越し。"
     },
     {
-      "title": "トレンドマイクロ 顧客情報流出(NemesIIS悪用)",
-      "url": "https://www.security-next.com/194244",
-      "priority": "high",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しのみ確認。本文未読で既存レコードとの照合も未了。新着ループまたは次回に委ねるため持越し。"
-    },
-    {
       "title": "武蔵野大学 ランサムウェア攻撃(VPN脆弱性・認証情報悪用)",
       "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57053.html",
       "priority": "normal",
@@ -1051,44 +947,140 @@
       "reason": "一覧の見出しのみ確認。本文未読で既存レコードとの照合も未了。新着ループまたは次回に委ねるため持越し。"
     },
     {
-      "title": "ニッセン通販サイトに不正アクセス",
-      "url": "https://www.security-next.com/194015",
-      "priority": "normal",
-      "decision": "deferred",
-      "incident_id": null,
-      "reason": "一覧の見出しのみ確認。本文未読で既存レコードとの照合も未了。新着ループまたは次回に委ねるため持越し。"
-    },
-    {
-      "title": "Scottish health board hack (two decades of patient data)",
-      "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+      "title": "N0nによる海運・港湾企業の主張",
+      "url": "https://www.ransomlook.io/recent",
       "priority": "high",
       "decision": "deferred",
       "incident_id": null,
-      "reason": "一覧の見出しのみ確認。本文未読で既存レコードとの照合も未了。新着ループまたは次回に委ねるため持越し。"
+      "reason": "再検索で10/12に38組織を掲載した主張と、Cydomeが共通ベンダー(CyberLogitec)の可能性を指摘した記事を確認。被害組織の公式確認はなく攻撃者主張のまま未検証。検索結果の要約のみで各記事本文は未精査のため持越し。"
     },
     {
-      "title": "City of Omaha and county offices closed after cyberattack",
+      "title": "Silent Ransom GroupのSNSリード",
+      "url": "https://www.reddit.com/r/RecommandedVPN/comments/1x1fbsh/leaked_chat_logs_show_a_ransomware_gang_made_200/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "今回は再調査せず(時間配分)。SNSは発見経路のみで検証材料にならないため持越し。"
+    },
+    {
+      "title": "公開SNSでのKimberly-Clark被害主張",
+      "url": "https://www.reddit.com/r/pwnhub/comments/1wfia4i/shinyhunters_claims_new_victim_kimberlyclark/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "検索で、ShinyHuntersが9/13ごろリークサイトに掲載した主張を脅威インテリ各社が伝えていることを確認したが、Kimberly-Clarkの公式確認は見つからず。攻撃者主張のまま未検証で持越し。"
+    },
+    {
+      "title": "個人情報含むデータが外部に流出 - 富士ユナイトHD",
+      "url": "https://www.security-next.com/193313",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "Security NEXT(11/26)本文を再確認。11/5に第三者のサーバアクセスと個人情報の一部漏えいを確認、件数なし。公式本文と独立した第2報道は未確認の単一媒体のため持越し。"
+    },
+    {
+      "title": "CIAの非機密システム侵害(AP報道)",
+      "url": "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "SecurityWeek本文の取得を試みたがHTTP 403で本文確認できず。匿名関係者のみで公式確認なし、未検証のまま持越し。"
+    },
+    {
+      "title": "FBI Investigating Apparent Hack of Its Key National Criminal Justice Database",
+      "url": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "SecurityWeek本文の取得を試みたがHTTP 403で本文確認できず。公式確認なし、未検証のまま持越し。"
+    },
+    {
+      "title": "名鉄観光サービスに不正アクセス、パスポート番号など最大約400万件が漏えいの可能性",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57081.html",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "ScanNetSecurity本文で12/15公表、12/10の外部アクセス、最大約400万件、予約停止を確認。公式PDFは本文を読めず、独立した第2報道も未確認の単一媒体のためpending相当。次回優先で再調査。"
+    },
+    {
+      "title": "City of Omaha and surrounding county government offices closed after cyberattack",
       "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
       "priority": "high",
       "decision": "deferred",
       "incident_id": null,
-      "reason": "一覧の見出しのみ確認。本文未読で既存レコードとの照合も未了。新着ループまたは次回に委ねるため持越し。"
+      "reason": "The Record本文でオマハ市・ダグラス郡の電話・ネットワーク障害とサイバー攻撃の説明を確認。WOWT(12/14)本文は障害のみで原因不明と記載、攻撃確認の独立報道は未取得のため持越し。"
     },
     {
-      "title": "Woolworths(豪)サイバー攻撃で棚が空に",
-      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+      "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
       "priority": "high",
       "decision": "deferred",
       "incident_id": null,
-      "reason": "一覧の見出しのみ確認。本文未読で既存レコードとの照合も未了。新着ループまたは次回に委ねるため持越し。"
+      "reason": "NHS Dumfries and Gallowayの2024年の事案に対する12月の制裁金の続報。The Record本文は確認したが原事案が対象期間外で既存レコードもないため、掲載判断は次回に持越し。"
     },
     {
-      "title": "MetLife・Athene・Allstate 米保険各社のサイバー攻撃",
+      "title": "ニッセンの通販サイトに不正アクセス - 顧客の個人情報流出",
+      "url": "https://www.security-next.com/194015",
+      "priority": "high",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "Security NEXT(12/14)本文で11/26〜12/8のログイン中閲覧者の一部の個人情報・カード一部が漏えいしたと確認。件数未公表。公式本文と第2報道は未確認で、第三者ブログのみのため持越し。"
+    },
+    {
+      "title": "「m3.com」のポイント交換サービス「Point Club」委託先に不正アクセス",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57078.html",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧の見出しのみ確認。既存m3-mrkun-2026との関係や本文は未精査のため持越し。"
+    },
+    {
+      "title": "試験申込・受験システムに不正アクセス、ログインID・パスワードを改ざんし不正ログイン",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57075.html",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧の見出しのみ確認。本文未精査のため持越し。"
+    },
+    {
+      "title": "サッポロドラッグストアー委託先のサイバーエージェントで個人情報を含むファイルを誤って公開",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57076.html",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧の見出しのみ確認。設定不備による公開の可能性があり本文未精査のため持越し。"
+    },
+    {
+      "title": "中古ゴルフ用品通販サイトに不正アクセス - 個人情報流出",
+      "url": "https://www.security-next.com/194275",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "一覧の見出しのみ確認。本文未精査のため持越し。"
+    },
+    {
+      "title": "UK Labour Party cyber incident / Israeli company destructive attack",
+      "url": "https://therecord.media/uk-labour-party-cyberattack",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "The Record一覧の見出しのみ確認。本文未精査のため持越し。"
+    },
+    {
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
       "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-      "priority": "high",
+      "priority": "normal",
       "decision": "deferred",
       "incident_id": null,
-      "reason": "一覧の見出しのみ確認。本文未読で既存レコードとの照合も未了。新着ループまたは次回に委ねるため持越し。"
+      "reason": "SecurityWeek一覧の見出しのみ確認。MetLifeは既存(metlife-group-benefits-2026)だがAthene・Allstateは本文未精査のため持越し。"
+    },
+    {
+      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+      "priority": "normal",
+      "decision": "deferred",
+      "incident_id": null,
+      "reason": "SecurityWeek一覧の見出しのみ確認。本文未精査のため持越し。"
     },
     {
       "title": "内部サーバー侵害と過去の取引文書流出に関する続報を検証中",
@@ -1175,7 +1167,7 @@
     "https://socradar.io/data-breach/kimberly-clark-shinyhunters-extortion-2026/": "2026-12-16T08:03:32.179343+00:00",
     "https://www.itmedia.co.jp/news/article/2610/05/2000001998/": "2026-12-14T14:55:31Z",
     "rakuten-data-sale-claim-2026": "2026-12-16T08:51:41.006667+00:00",
-    "https://www.reddit.com/r/pwnhub/comments/1wfia4i/shinyhunters_claims_new_victim_kimberlyclark/": "2026-12-14T05:03:17.942050Z",
+    "https://www.reddit.com/r/pwnhub/comments/1wfia4i/shinyhunters_claims_new_victim_kimberlyclark/": "2026-12-17T01:00:25Z",
     "ftapi-2026": "2026-12-16T08:51:41.006667+00:00",
     "tottori-care-provider-email-2026": "2026-12-16T08:51:41.006667+00:00",
     "solar-russian-medical-network-2026": "2026-12-16T08:51:41.006667+00:00",
@@ -1192,10 +1184,10 @@
     "https://www.ransomlook.io/group/the%20gentlemen": "2026-12-16T18:58:16Z",
     "https://www.ransomlook.io/group/inc%20ransom": "2026-12-16T18:58:16Z",
     "https://www.security-next.com/190136": "2026-12-14T14:55:31Z",
-    "https://www.ransomlook.io/recent": "2026-12-14T05:03:17.942050Z",
+    "https://www.ransomlook.io/recent": "2026-12-17T01:00:25Z",
     "https://www.yazoul.net/intel/claim/2026-10-11-cnesten-ransomware-claim-by-qilin-october-2026/": "2026-12-14T22:33:10Z",
     "https://www.derp.ca/ransomware/thegentlemen/": "2026-12-14T14:55:31Z",
-    "https://www.reddit.com/r/RecommandedVPN/comments/1x1fbsh/leaked_chat_logs_show_a_ransomware_gang_made_200/": "2026-12-14T05:03:17.942050Z",
+    "https://www.reddit.com/r/RecommandedVPN/comments/1x1fbsh/leaked_chat_logs_show_a_ransomware_gang_made_200/": "2026-12-17T01:00:25Z",
     "https://haveibeenpwned.com/breach/neogen": "2026-12-15T14:29:35Z",
     "https://haveibeenpwned.com/breach/cyrusone": "2026-12-14T22:33:10Z",
     "https://www.yazoul.net/intel/claim/2026-10-11-helwan-university-ransomware-claim-by-umbra-oct-2026/": "2026-12-14T22:33:10Z",
@@ -1236,20 +1228,19 @@
     "https://therecord.media/west-virginia-legislature-cyberattack": "2026-12-13T22:17:50.870029+00:00",
     "https://www.securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim/": "2026-12-15T14:29:35Z",
     "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/": "2026-12-16T08:03:32.179343+00:00",
-    "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/": "2026-12-14T14:55:31Z",
+    "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/": "2026-12-17T01:00:25Z",
     "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/": "2026-12-14T14:55:31Z",
     "https://therecord.media/fbi-cyberattack-data-breach": "2026-12-16T21:26:32.419421+00:00",
     "https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/": "2026-12-15T14:29:35Z",
     "https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/": "2026-12-13T22:17:50.870029+00:00",
-    "https://www.security-next.com/193086": "2026-12-14T05:03:17.942050Z",
     "https://scan.netsecurity.ne.jp/article/2026/11/24/56875.html": "2026-12-15T16:47:50+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/11/24/56871.html": "2026-12-15T16:47:50+00:00",
     "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/": "2026-12-16T18:58:16Z",
     "https://scan.netsecurity.ne.jp/article/2026/11/25/56888.html": "2026-12-16T21:26:32.419421+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/11/25/56890.html": "2026-12-16T21:26:32.419421+00:00",
-    "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/": "2026-12-14T14:55:31Z",
+    "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/": "2026-12-17T01:00:25Z",
     "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/": "2026-12-15T14:29:35Z",
-    "https://www.security-next.com/193313": "2026-12-14T14:55:31Z",
+    "https://www.security-next.com/193313": "2026-12-17T01:00:25Z",
     "https://scan.netsecurity.ne.jp/article/2026/11/27/56917.html": "2026-12-16T21:26:32.419421+00:00",
     "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/": "2026-12-16T18:58:16Z",
     "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html": "2026-12-15T16:47:50+00:00",
@@ -1281,8 +1272,7 @@
     "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/": "2026-12-16T08:03:32.179343+00:00",
     "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/": "2026-12-16T18:58:16Z",
     "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739": "2026-12-14T14:55:31Z",
-    "https://therecord.media/uk-labour-party-cyberattack": "2026-12-14T22:33:10Z",
-    "https://www.itmedia.co.jp/news/article/2612/07/2000003798/": "2026-12-14T14:55:31Z",
+    "https://therecord.media/uk-labour-party-cyberattack": "2026-12-17T01:00:25Z",
     "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/": "2026-12-14T14:55:31Z",
     "https://www.security-next.com/193164": "2026-12-16T21:26:32.419421+00:00",
     "https://therecord.media/runa-britain-gift-card-cyberattacks": "2026-12-14T22:33:10Z",
@@ -1297,34 +1287,35 @@
     "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/": "2026-12-14T14:55:31Z",
     "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/": "2026-12-16T08:51:41.006667+00:00",
     "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/": "2026-12-14T14:55:31Z",
-    "https://www.security-next.com/194161": "2026-12-16T08:03:32.179343+00:00",
     "https://www.itmedia.co.jp/news/article/2612/11/2000003945/": "2026-12-14T14:55:31Z",
-    "https://www.security-next.com/194015": "2026-12-16T21:26:32.419421+00:00",
+    "https://www.security-next.com/194015": "2026-12-17T01:00:25Z",
     "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "2026-12-14T22:33:10Z",
     "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/": "2026-12-14T22:33:10Z",
     "https://scan.netsecurity.ne.jp/article/2026/12/15/57051.html": "2026-12-15T16:47:50+00:00",
     "https://therecord.media/poland-airline-cyberattack-europe": "2026-12-16T08:51:41.006667+00:00",
-    "https://www.security-next.com/194064": "2026-12-16T08:03:32.179343+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/15/57046.html": "2026-12-15T16:47:50+00:00",
     "https://www.security-next.com/193894": "2026-12-16T08:03:32.179343+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/16/57067.html": "2026-12-16T21:26:32.419421+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/16/57071.html": "2026-12-16T08:51:41.006667+00:00",
-    "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/": "2026-12-16T08:51:41.006667+00:00",
-    "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/": "2026-12-16T21:26:32.419421+00:00",
-    "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/": "2026-12-16T21:26:32.419421+00:00",
-    "https://therecord.media/omaha-and-county-offices-closed-cyberattack": "2026-12-16T21:26:32.419421+00:00",
-    "https://therecord.media/nhs-cyberattack-scotland-ransomware": "2026-12-16T21:26:32.419421+00:00",
+    "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/": "2026-12-17T01:00:25Z",
+    "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/": "2026-12-17T01:00:25Z",
+    "https://therecord.media/omaha-and-county-offices-closed-cyberattack": "2026-12-17T01:00:25Z",
+    "https://therecord.media/nhs-cyberattack-scotland-ransomware": "2026-12-17T01:00:25Z",
     "https://scan.netsecurity.ne.jp/article/2026/12/16/57070.html": "2026-12-16T21:26:32.419421+00:00",
     "https://scan.netsecurity.ne.jp/article/2026/12/16/57066.html": "2026-12-16T21:26:32.419421+00:00",
-    "https://www.security-next.com/194244": "2026-12-16T21:26:32.419421+00:00",
-    "https://scan.netsecurity.ne.jp/article/2026/12/15/57053.html": "2026-12-16T21:26:32.419421+00:00"
+    "https://scan.netsecurity.ne.jp/article/2026/12/15/57053.html": "2026-12-16T21:26:32.419421+00:00",
+    "https://scan.netsecurity.ne.jp/article/2026/12/17/57081.html": "2026-12-17T01:00:25Z",
+    "https://scan.netsecurity.ne.jp/article/2026/12/17/57078.html": "2026-12-17T01:00:25Z",
+    "https://scan.netsecurity.ne.jp/article/2026/12/17/57075.html": "2026-12-17T01:00:25Z",
+    "https://scan.netsecurity.ne.jp/article/2026/12/17/57076.html": "2026-12-17T01:00:25Z",
+    "https://www.security-next.com/194275": "2026-12-17T01:00:25Z"
   },
   "last_success": {
     "fresh": {
-      "completed_at": "2026-12-16T18:58:16Z",
-      "summary": "新規3件を掲載(トレンドマイクロ、MetLife、Liberty Mutual)。BleepingComputer等403の再調査対象5件は本文未取得のためdeferred維持、Domino's・INC Ransom・BigIDは時間制約で再調査せず持越し。Omaha・NHS Scotland等は本文未読でdeferred。",
-      "run_id": "49877641379",
-      "main_sha": "0b98c95671d184d38198ad74ced2f55a8da04fad"
+      "completed_at": "2026-12-17T01:00:25Z",
+      "summary": "直近72時間の新着を確認し、オロapplog、NTT西日本証明書発行サービス、ミスドネットオーダーの3件を新規掲載し、チェコ内務省を続報で更新した。必須再調査8件のうちミスド・applogは解決、他6件は未検証のまま持越し。名鉄観光サービス(最大約400万件)など単一媒体の重要候補はdeferred。BleepingComputerは403で取得不可、X本文は読めていない。",
+      "run_id": "49945761824",
+      "main_sha": "c5272822b7226fec1b3526620e3a2c66c2d5fbb0"
     },
     "historical": {
       "completed_at": "2026-12-16T21:26:32.419421+00:00",
@@ -1334,11 +1325,11 @@
     }
   },
   "last_attempt": {
-    "mode": "historical",
-    "run_id": "49908196462",
-    "completed_at": "2026-12-16T21:26:59.218381+00:00",
+    "mode": "fresh",
+    "run_id": "49945761824",
+    "completed_at": "2026-12-17T01:00:55.382206+00:00",
     "result": "success",
     "error": null,
-    "main_sha": "d12f38e7775648c3a38fcc3180c0344e861db251"
+    "main_sha": "c5272822b7226fec1b3526620e3a2c66c2d5fbb0"
   }
 }
