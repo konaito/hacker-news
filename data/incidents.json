@@ -22433,5 +22433,29 @@
     "publication_status": "published",
     "first_seen_at": "2026-12-17",
     "last_verified_at": "2026-12-17"
+  },
+  {
+    "publication_status": "published",
+    "first_seen_at": "2026-12-17",
+    "last_verified_at": "2026-12-17",
+    "id": "latitude-sh-megaport-2026",
+    "published_at": "2026-12-09",
+    "occurred_at": "2026-12-07",
+    "company": "Latitude.sh(Megaport傘下)",
+    "service": "ベアメタルホスティング基盤・APIとコントロールプレーン",
+    "region": "GLOBAL",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "IT・クラウド",
+    "title": "ベアメタル事業者Latitude.sh、侵害で顧客サーバー5台が乗っ取られ、親会社Megaportが確認",
+    "summary": "Latitude.shは12月7日にAPIを停止して仮想マシンを一時停止しました。親会社Megaportは約1万3千台分のログ調査で顧客物理サーバー20台への不正アクセスと5台の侵害を確認し、バックオフィスDBの限定的な顧客情報にもアクセスされた模様です。",
+    "note": "調査は約1.6万台のうち約1.3万台分で、件数は暫定です。侵入経路・原因・データ窃取の有無は未公表です。暗号資産が盗まれたとの利用者の投稿は未検証で、被害との関係は確認できていません。MegaportのASX開示とLatitude.shの告知の原文は未取得で、報道本文で確認しました。7日はAPI停止日で、攻撃の発生日は未確認です。",
+    "affected": [],
+    "sources": [
+      "latitude-sh-megaport-2026-1",
+      "latitude-sh-megaport-2026-2",
+      "latitude-sh-megaport-2026-3"
+    ],
+    "verification_note": "Unchained、Gridinsoft、Daily Security Reviewの本文を確認。API停止(12/7)、約1.3万台調査で20台アクセス・5台侵害、バックオフィスDBへのアクセス、侵入経路未公表で一致。暗号資産被害は未検証として扱った。一次の開示原文は未確認。"
   }
 ]
