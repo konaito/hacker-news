@@ -2,7 +2,7 @@
   {
     "publication_status": "published",
     "first_seen_at": "2026-12-13",
-    "last_verified_at": "2026-12-13",
+    "last_verified_at": "2026-12-17",
     "id": "czech-interior-ministry-2026",
     "published_at": "2026-12-11",
     "occurred_at": "2026-12-10",
@@ -13,15 +13,17 @@
     "display_label": "サービス障害",
     "category": "政府・公共",
     "title": "チェコ内務省がサイバー攻撃を受けネットワークを遮断、旅券・身分証・運転免許の発行や市民ポータルが停止",
-    "summary": "チェコ内務省は12月10日夕方に攻撃を受けたとしてネットワークを公衆インターネットから切り離し、12月11日には旅券・身分証・運転免許の発行や移民関連窓口、市民ポータル、eDokladyが利用できなくなりました。",
-    "note": "データ窃取・漏えいは確認されたと報じられていません(内務省の初動発表も言及せず)。攻撃者・手口・ランサムウェアの有無は不明です。11月末にも別の攻撃で同じポータルが一時停止しており、関連は未確認です。復旧見通しは月曜(12/14)を目標とする大臣発言が報じられていますが確定ではありません。",
+    "summary": "チェコ内務省は12月10日に攻撃を受けてネットワークを公衆インターネットから切り離し、旅券・身分証・運転免許の発行や市民ポータル、eDokladyが一時利用できなくなりました。12月12日までに主要な発行システムは復旧しましたが、内部業務の完全復旧には数か月かかる可能性があります。",
+    "note": "内務相は市民の個人情報は盗まれていないと考えていますが、フォレンジック調査中で未確認です。12月15日の会見では、警察労組が運営する外部公開アプリの休眠アカウント(2014年からパスワード未変更、攻撃中に再有効化)が侵入に使われたと説明され、データ抽出の可能性は否定されていません。攻撃者・手口・ランサムウェアの有無は不明です。2023年10月〜2025年2月の別の侵入との関連も疑われていますが未確定です。11月末にも別の攻撃でポータルが一時停止しています。",
     "affected": [],
     "sources": [
       "czech-interior-ministry-2026-1",
       "czech-interior-ministry-2026-2",
-      "czech-interior-ministry-2026-3"
+      "czech-interior-ministry-2026-3",
+      "czech-interior-ministry-2026-4",
+      "czech-interior-ministry-2026-5"
     ],
-    "verification_note": "The Record(12/11)、Expats.cz、Cyprus Mailの本文を確認。12/10夕方の攻撃把握とシステム遮断、旅券等の発行停止、警察・緊急回線は通常稼働、データ影響が未確認である点で一致。内務省の一次発表(X)は未確認。"
+    "verification_note": "The Record(12/11)、Expats.cz、Cyprus Mailの本文を確認。12/10夕方の攻撃把握とシステム遮断、旅券等の発行停止、警察・緊急回線は通常稼働、データ影響が未確認である点で一致。内務省の一次発表(X)は未確認。 12/17続報: The Record(12/16)とSecurity Affairsの本文を確認し、12/12の主要システム復旧、12/15会見の侵入経路説明、データ被害未確認を反映。"
   },
   {
     "publication_status": "published",
@@ -22182,5 +22184,89 @@
     "first_seen_at": "2026-12-16",
     "last_verified_at": "2026-12-16",
     "verification_note": "GDO公式発表(11/25)とScanNetSecurity(12/7)の本文を確認。10月の別事案(gdo-2026)とは区別。"
+  },
+  {
+    "id": "oro-applog-2026",
+    "published_at": "2026-12-07",
+    "occurred_at": "2026-12-04",
+    "company": "オロ",
+    "service": "SaaS・IT資産管理サービス「applog」",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "情報漏えい確認",
+    "category": "IT・クラウド",
+    "title": "オロの「applog」に不正アクセス、261社の連携情報・個人情報が漏えい、外部サービスのID・パスワードやAPIキーも対象でサービス停止中",
+    "summary": "オロは12月7日、SaaS管理サービス「applog」で12月4日以降に第三者が不正アクセスしたと公表しました。12月9日の第2報では、影響企業は261社で、外部サービスとの連携情報や利用者の個人情報が閲覧・窃取されたと説明しています。",
+    "note": "連携情報は91社1,314件で、うち495件はAPIキー、Client Secret、連携先のIDとパスワード、二段階認証の設定情報などの認証情報を含みます。暗号化保存でしたが、不正に使われたアカウントの権限で復号された状態で閲覧されました。OAuthトークンは漏えいしていません。利用者情報は132社40,427件です。件数は第三者が閲覧できた情報で、第2報(12/9 15時時点)の暫定値です。8社から連携先での不正アクセスの可能性が報告されています。侵入手口は調査中で、サービスは停止中です。",
+    "affected": [
+      {
+        "count": 1314,
+        "unit": "records",
+        "description": "外部サービス連携情報(91社分、うち495件は認証情報を含む)。第2報、12月9日15時時点",
+        "source_id": "oro-applog-2026-1"
+      },
+      {
+        "count": 40427,
+        "unit": "records",
+        "description": "applog登録ユーザー情報(132社分。氏名・メール・所属等)。第2報、12月9日15時時点",
+        "source_id": "oro-applog-2026-1"
+      }
+    ],
+    "verification_note": "オロ公式の第2報(12/9)本文を確認し、ITmedia(12/7)・innovaTopia本文とも日付・漏えい項目が一致。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-17",
+    "last_verified_at": "2026-12-17",
+    "sources": [
+      "oro-applog-2026-1",
+      "oro-applog-2026-2",
+      "oro-applog-2026-3"
+    ]
+  },
+  {
+    "id": "ntt-west-certificate-service-2026",
+    "published_at": "2026-12-11",
+    "occurred_at": null,
+    "company": "NTT西日本",
+    "service": "大学向け証明書発行サービス",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "教育・研究",
+    "title": "NTT西日本の大学向け証明書発行サービスに不正アクセスの可能性、12月10日から停止し一部の証明書が不正にダウンロードされた可能性",
+    "summary": "NTT西日本は12月11日、大学などが利用する証明書発行サービスが第三者に不正アクセスされた可能性が高いとして、12月10日からサービスを停止していると公表しました。一部の大学で学生などの証明書が不正にダウンロードされた可能性があります。",
+    "note": "2026年6月末時点で191校が導入しています。対象の大学・証明書の種類や件数は調査中で、再開時期は未定です。NTT西日本は調査状況と再開時期を利用大学に連絡し、自社サイトでも公表するとしています。不正アクセスの開始時期は不明のためoccurred_atはnullです。",
+    "affected": [],
+    "verification_note": "共同通信(12/11)とSecurity NEXT(12/14)の本文を確認。停止日、不正ダウンロードの可能性、件数調査中の点で一致。NTT西日本公式本文は未確認。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-17",
+    "last_verified_at": "2026-12-17",
+    "sources": [
+      "ntt-west-certificate-service-2026-1",
+      "ntt-west-certificate-service-2026-2"
+    ]
+  },
+  {
+    "id": "duskin-misdo-net-order-2026",
+    "published_at": "2026-11-24",
+    "occurred_at": "2026-11-15",
+    "company": "ダスキン(ミスタードーナツ)",
+    "service": "ミスドネットオーダー",
+    "region": "JP",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "飲食",
+    "title": "ミスタードーナツの「ミスドネットオーダー」に不正アクセス、11月15日から利用停止、福袋の先行予約も中止",
+    "summary": "ダスキンは、ミスドネットオーダーが11月15日に不正アクセスを受けたとして、安全のためサービスを停止しています。12月4日には停止の影響で「ミスド福袋2027」のネット先行予約中止と店頭販売日の変更を発表しました。",
+    "note": "12月4日の発表本文では、顧客情報が閲覧・漏えいしたかどうかは示されていません。件数も未公表で、再開時期も確認できていません。公表日は本文で確認できたSecurity NEXTの記事日(11/24)を使っており、ダスキンの初報はそれ以前の可能性があります。",
+    "affected": [],
+    "verification_note": "ダスキン発表(12/4、PR TIMES配信の転載)とImpress Gourmet Watch(12/4)、Security NEXT(11/24)の本文を確認。漏えいの有無は各本文で不明。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-17",
+    "last_verified_at": "2026-12-17",
+    "sources": [
+      "duskin-misdo-net-order-2026-1",
+      "duskin-misdo-net-order-2026-2",
+      "duskin-misdo-net-order-2026-3"
+    ]
   }
 ]
