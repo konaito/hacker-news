@@ -22403,5 +22403,35 @@
       "eco-megane-2026-2"
     ],
     "verification_note": "Security NEXT(11/17)とScanNetSecurity(12/15)の本文を照合。公式発表の本文は未確認のため独立2媒体で掲載。顧客情報の漏えいは可能性として扱い、交換件数は人数に換算していない。"
+  },
+  {
+    "id": "changi-airport-cloud-2026",
+    "published_at": "2026-12-10",
+    "occurred_at": "2026-12-06",
+    "region": "GLOBAL",
+    "company": "チャンギ空港グループ(シンガポール)",
+    "service": "空港支援システムを稼働させるクラウド環境",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "旅行・交通",
+    "title": "シンガポール・チャンギ空港グループ、クラウド環境への不正アクセスで乗客約170万人分のパスポート情報など予約関連データが流出",
+    "summary": "チャンギ空港グループは12月6日に侵害を検知し、12月10日に公表しました。支援システムを稼働するクラウド環境から、フライト予約に紐づくパスポート情報を含む約170万人分のデータが取得されました。",
+    "note": "クレジットカード・銀行口座情報は含まれないと説明されています。対象期間・攻撃者・侵入手口は未公表で、管制など重要システムや運航への影響はないとされています。公式声明の原文は未取得で、ScanNetSecurityとThe Next Webの本文で確認しました。12/6は検知日で攻撃発生日は未確認のため、occurred_atは検知日です。",
+    "affected": [
+      {
+        "count": 1700000,
+        "unit": "people",
+        "description": "パスポート情報などが取得された乗客数(約)",
+        "source_id": "changi-airport-cloud-2026-1"
+      }
+    ],
+    "sources": [
+      "changi-airport-cloud-2026-1",
+      "changi-airport-cloud-2026-2"
+    ],
+    "verification_note": "ScanNetSecurity(12/15)とThe Next Webの本文を確認。12/6検知・12/10公表・約170万人・パスポート情報・カード/銀行情報は対象外で一致。公式原文は未確認。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-17",
+    "last_verified_at": "2026-12-17"
   }
 ]
