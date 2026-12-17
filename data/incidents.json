@@ -22304,5 +22304,58 @@
       "assign-navi-2026-2"
     ],
     "verification_note": "会社公式お知らせ(11/30)とScanNetSecurity(12/10)の本文を確認。2件の不具合、修正日10/28、件数、取得可能性の扱いを会社発表で照合。"
+  },
+  {
+    "first_seen_at": "2026-12-17",
+    "last_verified_at": "2026-12-17",
+    "publication_status": "published",
+    "id": "meitetsu-world-travel-2026",
+    "published_at": "2026-12-15",
+    "occurred_at": "2026-12-10",
+    "company": "名鉄観光サービス",
+    "service": "旅行予約等のWEBシステム",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "旅行・交通",
+    "title": "名鉄観光サービスのWEBサーバーに不正アクセス、パスポート番号を含む顧客情報が最大約400万件漏えいの可能性",
+    "summary": "名鉄観光サービスは12月15日、旅行予約などに使うWEBサーバーへの12月10日の外部からの不正アクセスにより、顧客の個人情報を含むデータが流出した可能性があると公表しました。予約・変更のWEBサービスは停止中です。",
+    "note": "対象の可能性がある情報は氏名、生年月日、性別、住所、連絡先、パスポート番号等です。約400万件は流出が確認された件数ではなく調査対象データの総数で、調査は継続中です。二次被害は確認されていないとしています。個人情報保護委員会、警察、監督官庁へ届出・報告済みで、再開時期は未定です。",
+    "affected": [
+      {
+        "count": 4000000,
+        "unit": "records",
+        "description": "調査対象データの上限(流出確認件数ではない)",
+        "source_id": "meitetsu-world-travel-2026-1"
+      }
+    ],
+    "sources": [
+      "meitetsu-world-travel-2026-1",
+      "meitetsu-world-travel-2026-2"
+    ],
+    "verification_note": "ScanNetSecurity(12/17)とビジネス+IT本文で、12/10の不正アクセス、12/15公表、情報項目、最大約400万件が調査対象総数であること、サービス停止、二次被害未確認を照合。公式PDFは接続拒否で本文未確認。"
+  },
+  {
+    "first_seen_at": "2026-12-17",
+    "last_verified_at": "2026-12-17",
+    "publication_status": "published",
+    "id": "omaha-douglas-county-2026",
+    "published_at": "2026-12-15",
+    "occurred_at": "2026-12-13",
+    "company": "オマハ市・ダグラス郡(米ネブラスカ州)",
+    "service": "市・郡の電話・インターネット・業務システム",
+    "region": "海外",
+    "status": "disruption",
+    "display_label": "サイバー攻撃で障害",
+    "category": "政府・公共",
+    "title": "米オマハ市とダグラス郡がサイバー攻撃で電話・ネットワーク障害、保健所や選挙管理部門などが閉鎖・停止",
+    "summary": "オマハ市とネブラスカ州ダグラス郡は、12月13日未明に始まった障害がサイバー攻撃によるものと確認しました。郡の電話・インターネットが使えず、保健所など一部窓口の閉鎖や有権者登録の処理停止が生じています。",
+    "note": "緊急通報911は通常稼働しています。復旧には数日から数週間かかる見通しで、州・連邦機関を含む刑事捜査が進行中です。攻撃者、身代金要求の有無、データ窃取の有無は公表されていません。",
+    "affected": [],
+    "sources": [
+      "omaha-douglas-county-2026-1",
+      "omaha-douglas-county-2026-2"
+    ],
+    "verification_note": "The Record(12/16)とWOWT(12/15)の本文で、12/13開始の障害、サイバー攻撃の確認、911稼働、窓口閉鎖、復旧見通し、データ窃取の言及なしを照合。"
   }
 ]
