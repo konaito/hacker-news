@@ -22774,5 +22774,28 @@
     "publication_status": "published",
     "first_seen_at": "2026-12-18",
     "last_verified_at": "2026-12-18"
+  },
+  {
+    "id": "nissen-online-2026",
+    "published_at": "2026-12-09",
+    "occurred_at": "2026-11-26",
+    "company": "ニッセン",
+    "service": "通販サイト「ニッセンオンライン」",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "情報流出",
+    "category": "EC・小売",
+    "title": "ニッセンの通販サイトに不正アクセス、ログイン中の一部顧客の個人情報が流出",
+    "summary": "ニッセンは、第三者がサイトの一部機能を悪用し、11月26日〜12月8日にログイン中の一部顧客の個人情報が流出したと公表しました。",
+    "note": "対象項目は氏名、住所、電話番号、生年月日、メールアドレス、カード番号の一部(先頭6桁・末尾2桁)と有効期限・名義、訪問者ID、アプリ認証トークンの一部。12月7〜8日にはQ&A自動通知のメールやプッシュ通知を悪用した不審な通知も送られました。件数は調査中で未公表です。同社は不正アクセスの遮断、該当機能の修正、不正データの削除、トークン無効化を実施しました。",
+    "affected": [],
+    "sources": [
+      "nissen-online-2026-1",
+      "nissen-online-2026-2"
+    ],
+    "verification_note": "ニッセン公式お知らせ(12/8付URL、12/9初報)とSecurity NEXT(12/14)本文で、期間、情報項目、不審通知、対応を照合。件数は両者とも未公表。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-18",
+    "last_verified_at": "2026-12-18"
   }
 ]
