@@ -22593,5 +22593,186 @@
       "alberta-gov-cyber-2026-3"
     ],
     "verification_note": "The Record(12/17)とGlobal News(12/16)本文で、大臣声明による個人情報へのアクセス確認、規模未公表、Azurの主張を照合。CTV News(12/16)は侵害確認の要旨のみ本文で確認。州公式声明本文はX投稿のため未取得。"
+  },
+  {
+    "id": "konami-style-2026",
+    "published_at": "2026-12-17",
+    "occurred_at": "2026-12-16",
+    "company": "コナミデジタルエンタテインメント",
+    "service": "コナミスタイル",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "流出のおそれ",
+    "category": "EC・小売",
+    "title": "「コナミスタイル」に不正アクセス、登録情報最大約224万件と配送情報延べ最大約600万件が流出のおそれ、サービス停止中",
+    "summary": "コナミデジタルエンタテインメントは12月17日、オンラインショッピングサービス「コナミスタイル」が12月16日に第三者から不正アクセスを受けたと公表しました。外部アクセスを遮断してサービスを停止し、原因と範囲を調査しています。",
+    "note": "2003年7月24日〜2026年12月16日の顧客登録情報(氏名・生年月日・電話番号・住所・メールアドレス・購入履歴・ログインID)が最大約224万件、配送先情報(氏名・電話番号・住所)が延べ最大約600万件で、両者は対象者が重複する可能性があります。パスワードとクレジットカード情報は含まれないと説明。販売済みを含むゲームのデジタルコードの一部も流出した可能性があります。原因は未公表で、個人情報保護委員会へ12月17日に報告済み、対象者にはメールで個別連絡する方針です。",
+    "affected": [
+      {
+        "count": 2240000,
+        "unit": "records",
+        "description": "顧客登録情報(最大約)",
+        "source_id": "konami-style-2026-1"
+      },
+      {
+        "count": 6000000,
+        "unit": "records",
+        "description": "配送先情報(延べ最大約、登録情報と重複の可能性)",
+        "source_id": "konami-style-2026-1"
+      }
+    ],
+    "sources": [
+      "konami-style-2026-1",
+      "konami-style-2026-2"
+    ],
+    "verification_note": "コナミ公式お知らせ(12/17)とSecurity NEXT(12/18)本文で、12/16の不正アクセス、件数(224万件・延べ600万件)、情報項目、パスワード・カード情報の除外、PPC報告を照合。原因は未公表。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-18",
+    "last_verified_at": "2026-12-18"
+  },
+  {
+    "id": "hmrc-weblogic-2026",
+    "published_at": "2026-12-18",
+    "occurred_at": null,
+    "company": "英国歳入関税庁(HMRC)",
+    "service": "コールセンター記録システム",
+    "region": "GB",
+    "status": "confirmed_leak",
+    "display_label": "情報取得確認",
+    "category": "官公庁・公共",
+    "title": "英国HMRC、未修正のWebLogic脆弱性を悪用され2023年にコールセンター記録約850万人分を窃取、ICOが戒告し本人への通知はせず",
+    "summary": "英国の情報コミッショナー事務所(ICO)は12月18日、HMRCに対する戒告を公表しました。2017年公表のOracle WebLogic脆弱性(CVE-2017-10271)が放置され、2023年に侵入されて約850万人分の連絡記録が取得されたと報じられています。",
+    "note": "対象はコールセンター記録の氏名・住所・問い合わせ日時など。顧客アカウントへのアクセスは確認されていないとされます。HMRCは2023年3月に脆弱性の報告を受けながらリスクを許容と判断し、2024年1月に国家サイバーセキュリティセンターから警告されて発覚しました。HMRCは調査結果を全面的に受け入れる一方、当該約850万人には連絡しない方針です。侵入時期はThe Recordが2023年後半、City AMが2023年9月1日の悪用と10月の複数回の侵入と報じており、本サイトでは発生日を確定していません。ICO文書の原本は未取得です。",
+    "affected": [
+      {
+        "count": 8500000,
+        "unit": "people",
+        "description": "影響を受けたとされる人数(約。City AMは約850万件の連絡記録と記載)",
+        "source_id": "hmrc-weblogic-2026-1"
+      }
+    ],
+    "sources": [
+      "hmrc-weblogic-2026-1",
+      "hmrc-weblogic-2026-2"
+    ],
+    "verification_note": "The Record(12/18)とCity AM(12/18)本文で、ICO戒告、約850万、情報項目、WebLogic脆弱性、HMRCが本人に連絡しない方針を照合。ICO・HMRC原本は未取得で、侵入時期と人数単位(人/記録)は報道間で表現差あり。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-18",
+    "last_verified_at": "2026-12-18"
+  },
+  {
+    "id": "orlen-tauron-2026",
+    "published_at": "2026-12-18",
+    "occurred_at": "2026-12-17",
+    "company": "Orlen・Tauron(ポーランド)",
+    "service": "Orlen社内ITシステム/Tauron小売子会社",
+    "region": "PL",
+    "status": "disruption",
+    "display_label": "業務停止・影響",
+    "category": "エネルギー",
+    "title": "ポーランドの石油大手Orlenがサイバー攻撃で給油所決済やガス取引に障害、デジタル相がランサムウェアと言及、Tauronも顧客データ漏えいの可能性",
+    "summary": "Orlenは12月17日にサイバー攻撃を受けたと公表しました。ポーランドの給油所でのカード決済障害、ポーランド電力取引所でのガス取引停止、チェコ卸売注文の制限、リトアニア30店とスロバキア約100店の給油所閉鎖などが報じられています。",
+    "note": "デジタル担当相がOrlenへの攻撃でランサムウェアが使われたと述べたとThe Recordが報じていますが、身代金要求の有無や攻撃者は未確認で、Orlenは「東方から」の可能性に言及するにとどまります(ロシア関与の公式断定はなし)。製油所・発電所は稼働を継続し、18日までに給油や電子システムの段階的復旧が進んでいます。国営電力Tauronも同日、小売子会社2社のIT侵害の可能性を公表し、多数の顧客の個人データが漏えいした可能性があるとしましたが、件数・情報項目は未公表で、Orlenとの関連を示す情報もありません。",
+    "affected": [],
+    "sources": [
+      "orlen-tauron-2026-1",
+      "orlen-tauron-2026-2",
+      "orlen-tauron-2026-3"
+    ],
+    "verification_note": "The Record(12/18)、Intellinews(12/18)、TVP World(12/17)本文で、障害の内容・各国の給油所閉鎖・「東方から」発言を照合。ランサムウェア使用はThe Recordが伝える閣僚発言のみで他紙本文では未確認。Orlen/Tauronの公式発表原本は未取得。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-18",
+    "last_verified_at": "2026-12-18"
+  },
+  {
+    "id": "deloitte-us-payroll-2026",
+    "published_at": "2026-12-14",
+    "occurred_at": "2026-09-21",
+    "company": "Deloitte(米国法人)",
+    "service": "米国従業員の給与関連記録",
+    "region": "US",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "IT・サービス",
+    "title": "Deloitte米国法人、給与記録への不正アクセスで約38.9万人の従業員情報が対象、SSN・銀行口座番号などを含む",
+    "summary": "Deloitteは米国の従業員に対し、9月21日に検知した第三者による内部の給与関連データへの不正アクセスで、個人情報が含まれていたと通知しました。通知状は12月11日付で、カリフォルニア州司法長官にも提出されています。",
+    "note": "対象情報は氏名・生年月日・社会保障番号・銀行口座番号と送金先番号・報酬情報・企業クレジットカード番号(有効期限・セキュリティコードなし)で、人により異なります。9月21日に検知し、11月12日に個人情報が含まれると判断、約3か月後の通知です。Deloitteは顧客やクライアントのシステムは影響なし、悪用や公開の証拠なしとし、24か月のExperian監視を提供しています。人数約38.9万人(389,450人)はテキサス州司法長官提出に基づくと報じる集約サイトの記載で、公的提出の原本は未確認です。10月にTheGentlemenがDeloitteへの侵害を主張しましたが、本件との関連は未確認で、攻撃者は特定されていません。",
+    "affected": [
+      {
+        "count": 389450,
+        "unit": "people",
+        "description": "通知対象とされる人数(テキサス州司法長官提出に基づくとの報道。原本未確認)",
+        "source_id": "deloitte-us-payroll-2026-3"
+      }
+    ],
+    "sources": [
+      "deloitte-us-payroll-2026-1",
+      "deloitte-us-payroll-2026-2",
+      "deloitte-us-payroll-2026-3"
+    ],
+    "verification_note": "Help Net Security(12/14)とIBTimes UK(12/14)本文で、9/21検知、11/12判断、12/11付通知、情報項目、24か月監視、顧客影響なしを照合。人数はBreachNews本文のテキサス州提出の記載のみで、州当局原本とBleepingComputer(403)は未取得。Deloitte公式発表は未取得。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-18",
+    "last_verified_at": "2026-12-18"
+  },
+  {
+    "id": "kanken-web-order-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": "2026-11-27",
+    "company": "日本漢字能力検定協会",
+    "service": "団体向けWeb書籍注文サイト(委託先フライトソリューションズ)",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "教育",
+    "title": "日本漢字能力検定協会の団体向けWeb書籍注文サイトに委託先経由で不正アクセス、会場情報20万6,740件が漏えい",
+    "summary": "日本漢字能力検定協会は12月4日、委託先のサービス管理サイトの脆弱性を突かれ、11月27日未明に同協会のサーバーへ不正アクセスされたと公表しました。団体の会場情報20万6,740件(会場番号・会場名・住所・電話・FAX等)が対象です。",
+    "note": "攻撃者は委託先フライトソリューションズの管理サイトの脆弱性を悪用してサーバー認証情報を窃取し、連携経路から協会サーバーに侵入したとされます。受検者の個人情報の漏えいは確認されておらず、協会はクレジットカード情報を保有しないと説明。12月1日から注文サイトを停止中で、再開日は未定です。個人情報保護委員会と警察に報告済みです。",
+    "affected": [
+      {
+        "count": 206740,
+        "unit": "records",
+        "description": "団体の会場情報",
+        "source_id": "kanken-web-order-2026-1"
+      }
+    ],
+    "sources": [
+      "kanken-web-order-2026-1",
+      "kanken-web-order-2026-2"
+    ],
+    "verification_note": "協会公式お知らせ(12/4)とScanNetSecurity(12/18)本文で、11/27の侵入経路、20万6,740件、情報項目、受検者情報は未確認、12/1停止を照合。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-18",
+    "last_verified_at": "2026-12-18"
+  },
+  {
+    "id": "menicon-clickmiru-2026",
+    "published_at": "2026-12-04",
+    "occurred_at": "2026-12-02",
+    "company": "メニコン",
+    "service": "コンタクトレンズ注文サービス「ClickMiru」",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "流出のおそれ",
+    "category": "EC・小売",
+    "title": "メニコンのコンタクトレンズ注文サービス「ClickMiru」に不正アクセス、顧客813件の情報が漏えいした可能性",
+    "summary": "メニコンは12月4日、12月2日にサーバーへの外部からの不正アクセスを検知したと公表しました。顧客813件の情報が漏えいした可能性があります。",
+    "note": "対象は会員IDと顧客ID、氏名、生年月日、性別、住所、電話番号、メールアドレス、レンズ仕様。クレジットカード情報とパスワードは対象外とみられます。対象サーバーを停止し外部専門機関が調査中で、原因は未公表。ClickMiruと関連システムClub Meniconは利用できず、復旧時期は未定です。二次被害は確認されていません。",
+    "affected": [
+      {
+        "count": 813,
+        "unit": "records",
+        "description": "漏えいの可能性がある顧客情報",
+        "source_id": "menicon-clickmiru-2026-1"
+      }
+    ],
+    "sources": [
+      "menicon-clickmiru-2026-1",
+      "menicon-clickmiru-2026-2"
+    ],
+    "verification_note": "メニコン公式お知らせ(12/4)とScanNetSecurity(12/18)本文で、12/2検知、813件、情報項目、カード・パスワード対象外、サーバー停止を照合。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-18",
+    "last_verified_at": "2026-12-18"
   }
 ]
