@@ -1,5 +1,71 @@
 [
   {
+    "region": "JP",
+    "first_seen_at": "2026-12-18",
+    "last_verified_at": "2026-12-18",
+    "publication_status": "published",
+    "published_at": "2026-12-18",
+    "id": "satudora-cyberagent-2026",
+    "occurred_at": "2025-07-16",
+    "company": "サッポロドラッグストアー / サイバーエージェント",
+    "service": "サツドラ公式アプリ開発用クラウド保管領域(LINE公式アカウント友だち登録者データ)",
+    "status": "confirmed_leak",
+    "display_label": "データ取得確認",
+    "category": "小売",
+    "title": "サツドラの委託先サイバーエージェントが顧客データを公開設定で保管、22万9,026件が約1年4か月閲覧可能で第三者の取得9回を確認",
+    "summary": "サッポロドラッグストアーは、委託先のサイバーエージェントが開発用クラウド保管領域に顧客データのファイルを公開設定で置いていたと公表しました。2025年7月16日から外部報告で判明した2026年11月18日まで公開状態で、ログの残る2026年1月3日〜10月31日に第三者による取得が9回確認されています。",
+    "note": "外部からの攻撃ではなく設定不備が原因です。2025年7月16日〜12月11日はアクセスログがなく、その期間の不正取得は否定できません。メールアドレス、生年月日、名、EZOCA番号、購入総額などが対象で、姓・住所・電話番号・カード情報・パスワードは含まれないとされています。公式発表の原本は取得できておらず、ScanNetSecurityとテクノエッジの本文で確認しました。",
+    "affected": [
+      {
+        "count": 229026,
+        "unit": "records",
+        "description": "LINE公式アカウント友だち登録者の一部の顧客データ(件)",
+        "source_id": "satudora-cyberagent-2026-1"
+      }
+    ],
+    "sources": [
+      "satudora-cyberagent-2026-1",
+      "satudora-cyberagent-2026-2"
+    ],
+    "verification_note": "ScanNetSecurity(12/17)とテクノエッジ(11/25)の本文で、229,026件、公開期間、11/18判明、2026年1/3〜10/31の9回の取得、含まれる項目が一致。公式原本は未取得。"
+  },
+  {
+    "region": "JP",
+    "first_seen_at": "2026-12-18",
+    "last_verified_at": "2026-12-18",
+    "publication_status": "published",
+    "published_at": "2026-12-18",
+    "id": "cbts-exam-credentials-2026",
+    "occurred_at": "2026-11-28",
+    "company": "シー・ビー・ティ・ソリューションズ",
+    "service": "試験申込・受験システム(ニュース時事能力検定ほか9試験)",
+    "status": "confirmed_access",
+    "display_label": "不正閲覧確認",
+    "category": "教育",
+    "title": "CBTの試験申込システムに不正アクセス、N検など9試験で計約121万件のIDとパスワードが改ざんされ、N検約53万件はマイページも閲覧",
+    "summary": "シー・ビー・ティ・ソリューションズは、11月28日に第三者から不正なリクエストを受け、同社の試験申込・受験システムでログインIDとパスワードが書き換えられたと12月2日に公表しました。ニュース時事能力検定では約53万件で、改ざん後のIDでマイページが閲覧された形跡があり、他の8試験の約68万件は改ざんのみとされています。",
+    "note": "原因となった具体的な脆弱性は公表されていません。マイページの閲覧が確認されたのはN検のみで、他8試験の閲覧・持ち出しは確認されていません。決済情報や試験問題の漏えいはないとされています。件数の重複有無は不明で、121万は報道による合計です。CBT公式発表の原本は取得できておらず、ScanNetSecurityとテクノエッジの本文で確認しました。",
+    "affected": [
+      {
+        "count": 530000,
+        "unit": "records",
+        "description": "N検のIDとパスワードが改ざんされマイページ閲覧の形跡がある件数(約)",
+        "source_id": "cbts-exam-credentials-2026-2"
+      },
+      {
+        "count": 680000,
+        "unit": "records",
+        "description": "他の複数試験でIDとパスワードのみ改ざんされた件数(約、閲覧は未確認)",
+        "source_id": "cbts-exam-credentials-2026-2"
+      }
+    ],
+    "sources": [
+      "cbts-exam-credentials-2026-1",
+      "cbts-exam-credentials-2026-2"
+    ],
+    "verification_note": "ScanNetSecurity(12/17)とテクノエッジ(12/2)の本文で、11/28の不正リクエスト、12/2復旧、N検約53万件と他約68万件の区別が一致。公式原本は未取得。"
+  },
+  {
     "id": "kyoto-bank-ntt-data-loan-2026",
     "published_at": "2026-12-02",
     "occurred_at": "2026-11-30",

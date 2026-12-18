@@ -11632,5 +11632,33 @@
     "type": "reporting",
     "url": "https://www.security-next.com/194015",
     "title": "ニッセンの通販サイトに不正アクセス - 顧客の個人情報流出"
+  },
+  {
+    "id": "cbts-exam-credentials-2026-1",
+    "publisher": "ScanNetSecurity",
+    "type": "reporting",
+    "url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57075.html",
+    "title": "試験申込・受験システムへの不正ログイン"
+  },
+  {
+    "id": "cbts-exam-credentials-2026-2",
+    "publisher": "テクノエッジ",
+    "type": "reporting",
+    "url": "https://www.techno-edge.net/article/2026/12/02/5878.html",
+    "title": "ニュース検定など9試験の申込システムに不正アクセス、計約121万件でIDとパスワード改ざん ニュース検定の約53万件はマイページも閲覧"
+  },
+  {
+    "id": "satudora-cyberagent-2026-1",
+    "publisher": "ScanNetSecurity",
+    "type": "reporting",
+    "url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57076.html",
+    "title": "サッポロドラッグストアー委託先で個人情報ファイル誤公開"
+  },
+  {
+    "id": "satudora-cyberagent-2026-2",
+    "publisher": "テクノエッジ",
+    "type": "reporting",
+    "url": "https://www.techno-edge.net/article/2026/11/25/5814.html",
+    "title": "北海道のドラッグストアチェーンで個人情報22万9026件が流出、委託先サイバーエージェントがクラウドに「公開設定」で配置 約1年4か月公開状態"
   }
 ]
