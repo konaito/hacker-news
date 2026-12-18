@@ -1005,20 +1005,35 @@
     "company": "京王電鉄グループ",
     "service": null,
     "region": "JP",
-    "status": "disruption",
-    "display_label": "業務障害・調査中",
+    "status": "confirmed_leak",
+    "display_label": "個人情報漏えいを確認",
     "category": "交通・物流",
-    "title": "ランサムウェアで一部の営業システムに障害",
-    "summary": "グループのサーバーにランサムウェア攻撃を確認。一部グループ会社の営業システムに支障が生じ、ネットワーク遮断などの対応を実施しました。",
-    "note": "9月26日の発表時点では情報漏洩の事実は確認されておらず、影響範囲を調査中。鉄道の運行に支障はないとしています。",
-    "affected": [],
+    "title": "京王電鉄グループのランサムウェア被害、従業員・採用応募者ら約1.2万人の漏えいを確認、顧客ら最大約1,063万人は漏えいの可能性",
+    "summary": "京王電鉄は11月24日、9月26日に検知したランサムウェア攻撃の調査結果を公表しました。賃貸契約者・採用応募者・従業員等の個人情報漏えいを確認し、顧客・取引先などでも漏えいの可能性があるとしています。",
+    "note": "漏えい確認は賃貸契約者約150人、採用応募者約160人、従業員・退職者と扶養家族約12,000人(重複を含む可能性)。漏えいの可能性は顧客・取引先約1,063万人(氏名・住所・電話・メール、マイナンバーカード写し6件、約20,000件の百貨店カード番号等を含む)ほか。金銭被害や悪用は確認されていません。公式発表PDFは未取得で、数値はImpress Watchの本文によります。",
+    "affected": [
+      {
+        "count": 12150,
+        "unit": "people",
+        "description": "漏えいを確認した人数(約・重複を含む可能性)",
+        "source_id": "keio-2"
+      },
+      {
+        "count": 10630000,
+        "unit": "people",
+        "description": "漏えいの可能性がある顧客・取引先(約)",
+        "source_id": "keio-2"
+      }
+    ],
     "sources": [
-      "keio-1"
+      "keio-1",
+      "keio-2",
+      "keio-3"
     ],
     "publication_status": "published",
     "first_seen_at": "2026-10-06",
-    "last_verified_at": "2026-10-06",
-    "verification_note": "既存記事から移行。報道のみの事案は追加検証まで非公開。"
+    "last_verified_at": "2026-12-18",
+    "verification_note": "Impress Watch本文で11/24公表の確認済み約12,150人・可能性約1,063万人等を確認。ScanNetSecurity(11/30)本文は見出しレベルの「マイナンバー・カード情報の漏えい可能性」のみを裏付け。公式PDFは未確認。"
   },
   {
     "id": "eplus-2026",
@@ -22523,5 +22538,60 @@
       "mhlw-crb-system-2026-2"
     ],
     "verification_note": "厚労省報道発表(12/7)本文とSecurity NEXT(12/8)本文で、12/4報告・システム停止、PDF約5,700個(非公開約2,500個)、5システム停止を照合。トモイク事案とは別件。"
+  },
+  {
+    "first_seen_at": "2026-12-18",
+    "last_verified_at": "2026-12-18",
+    "publication_status": "published",
+    "id": "justsystems-just-myshop-2026",
+    "published_at": "2026-12-14",
+    "occurred_at": null,
+    "company": "ジャストシステム",
+    "service": "Just MyShop(直営ECサイト)",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "閲覧可能状態",
+    "category": "EC・小売",
+    "title": "ジャストシステムの直営EC「Just MyShop」に不正アクセス、会員情報最大148万5,216件が閲覧可能な状態に",
+    "summary": "ジャストシステムは12月14日、直営ECサイト「Just MyShop」が外部から不正アクセスを受け、会員情報が閲覧可能な状態だったと公表しました。12月8日に把握したとしています。",
+    "note": "対象は氏名・生年月日・住所・電話番号・メールアドレス・会員種別・法人名で最大148万5,216件。パスワードとクレジットカード情報は含まれないと説明しています。実際に閲覧された事実は確認しておらず、不特定多数がインターネット上で閲覧できる状態ではなかったとしています。侵入手口・原因・期間は未公表で、同社は調査完了と再発防止策の実施を述べています。",
+    "affected": [
+      {
+        "count": 1485216,
+        "unit": "records",
+        "description": "閲覧可能な状態となった会員情報(最大・件)",
+        "source_id": "justsystems-just-myshop-2026-1"
+      }
+    ],
+    "sources": [
+      "justsystems-just-myshop-2026-1",
+      "justsystems-just-myshop-2026-2",
+      "justsystems-just-myshop-2026-3"
+    ],
+    "verification_note": "Security NEXT(12/17)、テクノエッジ(12/15)、GameBusiness.jp(12/16)の本文で、12/8把握・12/14公表、最大1,485,216件、情報項目、閲覧確認なし、カード・パスワード非該当を照合。同社の公式発表本文は未取得のため独立3報道で掲載。"
+  },
+  {
+    "first_seen_at": "2026-12-18",
+    "last_verified_at": "2026-12-18",
+    "publication_status": "published",
+    "id": "alberta-gov-cyber-2026",
+    "published_at": "2026-12-16",
+    "occurred_at": null,
+    "company": "アルバータ州政府(カナダ)",
+    "service": "州政府システム",
+    "region": "CA",
+    "status": "confirmed_access",
+    "display_label": "個人情報へのアクセス確認",
+    "category": "官公庁・自治体",
+    "title": "カナダ・アルバータ州政府がサイバー攻撃で住民の個人情報にアクセスされたと認める、Azurが523GBを主張",
+    "summary": "アルバータ州のグルビッシュ技術革新相は12月16日、州政府がサイバーセキュリティ上の侵害に対応しており、一部住民の個人情報にアクセスされたと表明しました。",
+    "note": "大臣は12月14日には侵害の証拠はないと説明していましたが、16日に個人情報へのアクセスを認めました。対象人数・情報の種類・影響システムは未公表で、範囲を評価中とし、影響を受けた人へ個別に通知するとしています。恐喝グループAzurは政府データ523GBを窃取したと主張していますが、この件数・内容は未検証です。州は州内500万人超に警告したと報じられていますが、これは被害者数ではありません。",
+    "affected": [],
+    "sources": [
+      "alberta-gov-cyber-2026-1",
+      "alberta-gov-cyber-2026-2",
+      "alberta-gov-cyber-2026-3"
+    ],
+    "verification_note": "The Record(12/17)とGlobal News(12/16)本文で、大臣声明による個人情報へのアクセス確認、規模未公表、Azurの主張を照合。CTV News(12/16)は侵害確認の要旨のみ本文で確認。州公式声明本文はX投稿のため未取得。"
   }
 ]
