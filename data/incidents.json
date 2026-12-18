@@ -1,5 +1,41 @@
 [
   {
+    "id": "kyoto-bank-ntt-data-loan-2026",
+    "published_at": "2026-12-02",
+    "occurred_at": "2026-11-30",
+    "company": "京都銀行 / NTTデータ",
+    "service": "NTTデータ提供「ローンデジタルプラットフォーム」(京都銀行の個人向けローンWeb申込)",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "金融",
+    "title": "NTTデータのローンデジタルプラットフォームに不正アクセス、京都銀行の申込者10,638人分の情報と本人確認書類画像26人分が漏えい",
+    "summary": "NTTデータは11月30日に同社提供のローンデジタルプラットフォームへの不審なアクセスを検知し、外部からのアクセスを遮断してサービスを停止しました。京都銀行のローン申込者10,638人の氏名・住所・電話番号・申込情報と、26人の運転免許証・マイナンバーカード・健康保険証の画像が漏えいしたと12月2日に公表されています。",
+    "note": "原因・全容は調査中で、悪用は公表時点で確認されていません。同基盤を使う他の金融機関もサービスを停止していますが、漏えいは確認されていません。京都銀行の発表PDFは本文を読み取れず、NTTデータの一次発表とScanNetSecurityの本文で確認しました。",
+    "affected": [
+      {
+        "count": 10638,
+        "unit": "people",
+        "description": "メッセージボックスの氏名・住所・電話番号・申込情報(京都銀行の利用者)",
+        "source_id": "kyoto-bank-ntt-data-loan-2026-1"
+      },
+      {
+        "count": 26,
+        "unit": "people",
+        "description": "運転免許証・マイナンバーカード・健康保険証の画像",
+        "source_id": "kyoto-bank-ntt-data-loan-2026-1"
+      }
+    ],
+    "sources": [
+      "kyoto-bank-ntt-data-loan-2026-1",
+      "kyoto-bank-ntt-data-loan-2026-2"
+    ],
+    "verification_note": "NTTデータ公式発表(12/2)とScanNetSecurity(12/16)の本文を確認。11/30検知、10,638人と26人の件数、サービス停止で一致。",
+    "first_seen_at": "2026-12-18",
+    "last_verified_at": "2026-12-18",
+    "publication_status": "published"
+  },
+  {
     "publication_status": "published",
     "first_seen_at": "2026-12-13",
     "last_verified_at": "2026-12-17",
