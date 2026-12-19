@@ -22940,5 +22940,41 @@
     "publication_status": "published",
     "first_seen_at": "2026-12-19",
     "last_verified_at": "2026-12-19"
+  },
+  {
+    "id": "biccamera-delivery-corporate-2026",
+    "published_at": "2026-12-19",
+    "occurred_at": "2026-11-01",
+    "company": "ビックカメラ・コジマ・ソフマップ",
+    "service": "ビックカメラの一部システム(個人・法人顧客情報の保管領域)",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "流出のおそれ",
+    "category": "小売",
+    "title": "ビックカメラの一部システムに不正アクセス、配送情報1,160件と法人取引先のメール・担当者名152,874件が漏えいした可能性",
+    "summary": "ビックカメラ、コジマ、ソフマップは11月27日、ビックカメラの一部システムの個人・法人顧客情報を保管する領域に不正アクセスの形跡を確認したと公表しました。11月1日に侵入の形跡を把握し、18日に個人情報が含まれる領域への侵入を確認したとされます。",
+    "note": "法人分はメールアドレスと担当者氏名で計152,874件、個人の配送情報は氏名・住所・電話番号・配送商品・配送日で計1,160件。クレジットカード等の決済情報、法人の取引履歴・口座情報は含まれないとされます。外部への持出しの証拠は確認されておらず、閲覧・取得の可能性を否定できないとの説明です。アララ経由の約1,490万件などの先行事案とは別件とされています。公式PDFの本文は今回未確認です。",
+    "affected": [
+      {
+        "count": 152874,
+        "unit": "records",
+        "description": "法人顧客のメールアドレス・担当者氏名(ビックカメラ87,851・コジマ42,838・ソフマップ22,185)",
+        "source_id": "biccamera-delivery-corporate-2026-2"
+      },
+      {
+        "count": 1160,
+        "unit": "records",
+        "description": "個人の配送情報(ビックカメラ921・コジマ199・ソフマップ40)",
+        "source_id": "biccamera-delivery-corporate-2026-2"
+      }
+    ],
+    "sources": [
+      "biccamera-delivery-corporate-2026-1",
+      "biccamera-delivery-corporate-2026-2"
+    ],
+    "verification_note": "ScanNetSecurity(12/14)本文で11/1の形跡確認・11/18の個人情報領域侵入確認・11/27公表・外部持出し証拠なしを、ビジネス+IT(11/29)本文で件数内訳と情報項目・別件との区別を確認。公式PDFは未読。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-19",
+    "last_verified_at": "2026-12-19"
   }
 ]
