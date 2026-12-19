@@ -11667,5 +11667,26 @@
     "type": "reporting",
     "url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57082.html",
     "title": "ソースネクスト 2,251万件の最終報告"
+  },
+  {
+    "id": "redis-dev-systems-2026-1",
+    "publisher": "Redis",
+    "type": "primary",
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "title": "Security Incident: Update on Redis development systems and software releases"
+  },
+  {
+    "id": "redis-dev-systems-2026-2",
+    "publisher": "The Hacker News",
+    "type": "reporting",
+    "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "title": "Attacker uses two Redis engineers' GitHub accounts to go after package signing key"
+  },
+  {
+    "id": "abbott-cancer-diagnostics-2026-1",
+    "publisher": "Abbott",
+    "type": "primary",
+    "url": "https://www.abbott.com/en-us/corpnewsroom/diagnostics-testing/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business.html",
+    "title": "Abbott statement on cyber incident in Cancer Diagnostics business"
   }
 ]

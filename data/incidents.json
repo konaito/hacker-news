@@ -22865,5 +22865,50 @@
     "publication_status": "published",
     "first_seen_at": "2026-12-18",
     "last_verified_at": "2026-12-18"
+  },
+  {
+    "id": "redis-dev-systems-2026",
+    "published_at": "2026-12-16",
+    "occurred_at": "2026-12-13",
+    "company": "Redis",
+    "service": "開発・テスト環境、GitHubリポジトリ、顧客バックアップ保管領域",
+    "region": "GLOBAL",
+    "status": "confirmed_leak",
+    "display_label": "情報流出確認",
+    "category": "IT・クラウド",
+    "title": "Redis、開発システムが侵害され、エントリー層の顧客DB 26件のバックアップ8.4MBが取得されたと公表",
+    "summary": "Redisは、攻撃者が侵害したGitHubトークン等で開発・テスト環境に不正なワークフローを実行し、一部の認証情報の露出と、顧客データベース26件のバックアップ約8.4MBの取得があったと公表しました。",
+    "note": "攻撃者は12月13日にテスト結果管理サービスへ侵入し、14日にGitHub Actionsで不正コードを実行。公開9リポジトリに不正ワークフローが追加されましたが、モジュール系は承認待ちで実行されませんでした。Redisは17日にソフトウェアのリリース物は改変されていないと発表し、APT/RPMの署名鍵を念のため交換しました。顧客データの対象(26データベース、合計約8.4MB。人数・レコード数は未公表)は第三者経由で購入されたエントリー層の26データベースのバックアップで、所有者へ個別連絡済みです。初期侵入の原因は公表されていません。新規リリースは一時停止中です。",
+    "affected": [],
+    "sources": [
+      "redis-dev-systems-2026-1",
+      "redis-dev-systems-2026-2"
+    ],
+    "verification_note": "Redis公式ブログ(12/16公開、12/17更新)とThe Hacker News本文で、12/13〜14の経過、26DB・8.4MB、リリース物未改変の確認、署名鍵交換を照合。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-19",
+    "last_verified_at": "2026-12-19"
+  },
+  {
+    "id": "abbott-cancer-diagnostics-2026",
+    "published_at": "2026-12-11",
+    "occurred_at": null,
+    "company": "Abbott",
+    "service": "Cancer Diagnostics事業(旧Exact Sciences)の社内システム",
+    "region": "US",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "医療・ヘルスケア",
+    "title": "Abbott、がん診断事業の社内システムへの不正アクセスで個人情報・健康情報の影響者へ通知を開始",
+    "summary": "Abbottは、がん診断事業の限られた社内システムに7月に不正アクセスがあり、個人情報・健康情報が含まれていたとして、調査完了後に対象者への通知を進めていると公表しました。",
+    "note": "公式声明によると、攻撃はボイスフィッシング(ビッシング)で、暗号化型マルウェアではありません。情報の種類は個人ごとに異なります。事業運営・製品供給・他のAbbott事業への影響はないと説明しています。影響人数は公式には未公表です。ShinyHuntersによる大量データ窃取の主張や報道上の1,450万人という数字は、本文を確認できておらず記録していません。",
+    "affected": [],
+    "sources": [
+      "abbott-cancer-diagnostics-2026-1"
+    ],
+    "verification_note": "Abbott公式声明(7/16初出、8/5・12/11更新)の本文で、7月の不正アクセス、ビッシング、個人情報・健康情報、通知開始、他事業への影響なしを確認。件数は未公表。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-19",
+    "last_verified_at": "2026-12-19"
   }
 ]
