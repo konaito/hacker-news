@@ -22910,5 +22910,35 @@
     "publication_status": "published",
     "first_seen_at": "2026-12-19",
     "last_verified_at": "2026-12-19"
+  },
+  {
+    "id": "suzuki-world-inquiry-2026",
+    "published_at": "2026-10-14",
+    "occurred_at": "2026-07-29",
+    "company": "スズキ二輪",
+    "service": "スズキワールド公式Webサイトの問い合わせフォーム",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "流出のおそれ",
+    "category": "製造",
+    "title": "スズキ二輪のスズキワールドサイトに不正アクセス、問い合わせ情報約4,400件が閲覧・取得された可能性",
+    "summary": "スズキ二輪は10月14日、7月29日に「スズキワールド」サイトへの不正アクセスを検知したと公表しました。問い合わせフォームの送信ログ約4,400件が第三者に閲覧または取得された可能性があります。",
+    "note": "対象は氏名、メールアドレス、電話番号、住所、問い合わせ内容。ページの改ざんと外部サイトへのリンク設置も確認されました。社外への流出の証拠は現時点でないと会社は説明し、顧客管理システムは別サーバーで影響なしとしています。個人情報保護委員会へ報告済みです。",
+    "affected": [
+      {
+        "count": 4400,
+        "unit": "records",
+        "description": "問い合わせフォーム送信ログ(約)",
+        "source_id": "suzuki-world-inquiry-2026-1"
+      }
+    ],
+    "sources": [
+      "suzuki-world-inquiry-2026-1",
+      "suzuki-world-inquiry-2026-2"
+    ],
+    "verification_note": "スズキ二輪の公式発表(10/14)とScanNetSecurity(10/28)本文で、7/29検知、約4,400件、情報項目、流出の証拠なし、顧客管理システム影響なしを照合。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-19",
+    "last_verified_at": "2026-12-19"
   }
 ]
