@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "completed_at": "2026-12-19T21:44:23.877241+00:00",
+  "completed_at": "2026-12-19T23:01:34.226971+00:00",
   "candidates": [
     {
       "title": "工場見学予約システムで予約者情報流出の可能性 - 三菱自動車",
@@ -1280,11 +1280,11 @@
     }
   },
   "last_attempt": {
-    "mode": "historical",
-    "run_id": "50543115057",
-    "completed_at": "2026-12-19T21:44:23.877241+00:00",
-    "result": "success",
-    "error": null,
+    "mode": "fresh",
+    "run_id": "50551099777",
+    "completed_at": "2026-12-19T23:01:34.226971+00:00",
+    "result": "failure",
+    "error": "Missing or unsafe JSON input: .audit/research-result/.audit/fresh/current-report.json",
     "main_sha": "ddee2424a6c8caeda068595cd8cbabbed551951d"
   }
 }
