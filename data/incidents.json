@@ -22977,5 +22977,29 @@
     "publication_status": "published",
     "first_seen_at": "2026-12-19",
     "last_verified_at": "2026-12-19"
+  },
+  {
+    "region": "JP",
+    "first_seen_at": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "publication_status": "published",
+    "published_at": "2026-12-22",
+    "id": "token-corp-ransomware-2026",
+    "occurred_at": "2026-10-27",
+    "company": "東建コーポレーション",
+    "service": "社内ネットワーク・基幹システム(会計・営業・契約・請求ほか)",
+    "status": "disruption",
+    "display_label": "サービス障害",
+    "category": "不動産・建設",
+    "title": "東建コーポレーションがランサムウェア攻撃で基幹システムが停止、バックアップも一部破壊され決算発表を延期",
+    "summary": "東建コーポレーションは12月10日、10月27日未明に受けたランサムウェア攻撃により、社内PC、仮想化環境、基幹データベースなどが暗号化され、会計・営業・契約・請求などの業務システムが停止したと公表しました。一部のバックアップも破壊され、2027年4月期第2四半期の決算発表を延期しています。",
+    "note": "被害件数は公表されていません。ScanNetSecurityは顧客・関係者の一部情報(氏名・住所・電話番号・生年月日)の漏えい確認に触れていますが、ビジネス+ITとNHKの本文では情報漏えいは確認できず、情報流出は確定扱いにしていません。公式発表の原本は取得できておらず、報道3媒体の本文で確認しました。",
+    "affected": [],
+    "sources": [
+      "token-corp-ransomware-2026-1",
+      "token-corp-ransomware-2026-2",
+      "token-corp-ransomware-2026-3"
+    ],
+    "verification_note": "ScanNetSecurity(12/22)、ビジネス+IT、NHK(12/10)の本文で、10/27の攻撃、基幹システム暗号化、決算発表延期が一致。NHK本文は有料表示で途中までの確認。個人情報漏えいはScanNetのみの記述で未確定。公式原本は未取得。"
   }
 ]
