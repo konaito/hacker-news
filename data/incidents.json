@@ -23160,5 +23160,71 @@
       "uk-labour-party-cyber-incident-2026-2"
     ],
     "verification_note": "The Record(12/22)本文で党の声明(限定的な個人データへのアクセス、主要会員・寄付システムは対象外)を確認。ITPro(12/11)本文でツール停止、NCSC支援、ICO通知を確認。発生日・人数は未公表。"
+  },
+  {
+    "id": "gakken-id-2026",
+    "published_at": "2026-12-22",
+    "occurred_at": "2026-12-09",
+    "company": "学研ホールディングス(学研プロダクツサポート運営)",
+    "service": "共通会員IDサービス「Gakken ID」",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいのおそれ",
+    "category": "教育",
+    "title": "学研「Gakken ID」に不正アクセス、利用者情報最大262万5,279件が漏えいのおそれ、連携サービスを停止",
+    "summary": "学研ホールディングスは12月10日、子会社の学研プロダクツサポートが運営するGakken IDポータルのシステム上の脆弱性を第三者に突かれたと公表しました。12月9日に判明し、同日中にポータルと連携サイトを停止、個人情報保護委員会へ報告しています。",
+    "note": "Gakken ID・氏名・生年月日・性別・住所・電話番号・メールアドレス(サイトにより異なる)で、未成年者の情報を含みます。ログイン用パスワード、クレジットカード情報、マイナンバー等は含まれないと説明されています。件数は人数ではありません。第1報時点で二次被害は未確認で、12/11夕方から段階的に復旧したとScanNetSecurityが報じています。",
+    "affected": [
+      {
+        "count": 2625279,
+        "unit": "records",
+        "description": "Gakken ID利用者情報(最大)",
+        "source_id": "gakken-id-2026-1"
+      }
+    ],
+    "sources": [
+      "gakken-id-2026-1",
+      "gakken-id-2026-2"
+    ],
+    "verification_note": "学研HD公式第1報(12/10)とScanNetSecurity(12/23)本文で、12/9判明、最大2,625,279件、情報項目、パスワード・カード情報の除外、脆弱性悪用、PPC報告を照合。第2報(復旧)の公式本文は未取得でScanNetSecurity経由。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-22",
+    "last_verified_at": "2026-12-22"
+  },
+  {
+    "id": "cainz-member-2026",
+    "published_at": "2026-12-22",
+    "occurred_at": "2026-12-06",
+    "company": "カインズ",
+    "service": "会員情報・ECサイト",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいのおそれ",
+    "category": "EC・小売",
+    "title": "カインズに不正アクセス、会員情報最大175万8,036件と非会員EC利用者1万7,344件が漏えいのおそれ(第3報)",
+    "summary": "カインズは12月21日の第3報で、12月6〜8日の不正アクセスにより会員情報最大1,758,036件(2025年5月17日以降の退会者132,244件を含む)とEC利用者(主に非会員)情報最大17,344件が漏えいした可能性があると公表しました。12月8日に経路を遮断しています。",
+    "note": "会員は会員番号・氏名・住所・電話・メール・生年月・性別・職業等の一部、EC利用者は氏名・住所・電話・メール・購入商品・金額。クレジットカード情報とログインパスワードは含まれないとされます。原因は脆弱性の悪用とみられますが経路は調査中で、二次被害は未確認です。最初の事案(12/10第1報)と同一攻撃者の可能性があります。件数は人数ではありません。",
+    "affected": [
+      {
+        "count": 1758036,
+        "unit": "records",
+        "description": "会員情報(最大、退会者132,244件を含む)",
+        "source_id": "cainz-member-2026-1"
+      },
+      {
+        "count": 17344,
+        "unit": "records",
+        "description": "ECサイト利用者(主に非会員)情報(最大)",
+        "source_id": "cainz-member-2026-1"
+      }
+    ],
+    "sources": [
+      "cainz-member-2026-1",
+      "cainz-member-2026-2"
+    ],
+    "verification_note": "カインズ公式第3報(12/21)とScanNetSecurity(12/23)本文で、不正アクセス期間、件数、情報項目、カード・パスワード除外を照合。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-22",
+    "last_verified_at": "2026-12-22"
   }
 ]
