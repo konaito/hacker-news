@@ -23226,5 +23226,78 @@
     "publication_status": "published",
     "first_seen_at": "2026-12-22",
     "last_verified_at": "2026-12-22"
+  },
+  {
+    "region": "JP",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "published_at": "2026-12-18",
+    "id": "majica-inquiry-2026",
+    "occurred_at": "2026-12-16",
+    "company": "パン・パシフィック・インターナショナルホールディングス(PPIH)/ パン・パシフィック・インターナショナルフィナンシャルサービス",
+    "service": "電子マネー「majica」の問い合わせ記録サーバー",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "EC・小売",
+    "title": "ドン・キホーテのPPIH、電子マネー「majica」の問い合わせ記録サーバーに不正アクセス、顧客の問い合わせ記録74万8,515件などが漏えい",
+    "summary": "PPIHと子会社は12月18日、majicaの店舗・コールセンター問い合わせ記録を保管するサーバーへの不正アクセスを12月16日に検知し、同日サーバーを停止したと公表しました。問い合わせ記録74万8,515件、キャンペーン管理システムのmajica番号36件、取引先645社の担当者情報が漏えいしました。",
+    "note": "情報項目は電話番号566,967件、氏名261,457件、メール124,181件など。クレジットカード番号547件、銀行口座番号582件、パスポート番号169件、VISAプリペイド番号1,212件を含みます。項目別件数は重複しており合算できません。カードのセキュリティコード・有効期限は含まれないとされます。侵入は脆弱性悪用と推測されていますが調査中で、18日15時時点で二次被害は未確認です。取引先645社の担当者情報(氏名・電話・メール)も対象です。",
+    "affected": [
+      {
+        "count": 748515,
+        "unit": "records",
+        "description": "店舗・コールセンターの問い合わせ記録(顧客)",
+        "source_id": "majica-inquiry-2026-1"
+      },
+      {
+        "count": 36,
+        "unit": "records",
+        "description": "キャンペーン管理システムのmajica番号",
+        "source_id": "majica-inquiry-2026-2"
+      }
+    ],
+    "sources": [
+      "majica-inquiry-2026-1",
+      "majica-inquiry-2026-2",
+      "majica-inquiry-2026-3"
+    ],
+    "verification_note": "ScanNetSecurity(12/23)、Impress Watch(12/20)、ビジネス+IT本文で、検知日・公表日・件数・情報項目・除外項目を照合。PPIH公式PDFは本文を読めず出典に含めていない。"
+  },
+  {
+    "region": "JP",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "published_at": "2026-12-18",
+    "id": "nojima-mobile-analytics-2026",
+    "occurred_at": "2026-12-16",
+    "company": "ノジマ",
+    "service": "ノジマモバイル会員情報(データ分析用社内システム)",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "EC・小売",
+    "title": "ノジマ、データ分析用の社内システムへの不正アクセスでノジマモバイル会員情報最大約1,848万件と従業員398名分が漏えい、11月の事案とは別",
+    "summary": "ノジマは12月18日、データ分析用の社内システムの一部が第三者に不正アクセスされ、12月16日に検知・遮断、17日に漏えいを確認したと公表しました。ノジマモバイル会員の情報最大約1,848万件と従業員情報398名分が対象です。",
+    "note": "会員情報はメール・生年月日・性別・郵便番号と町域住所・ポイントカード番号で、氏名・電話・番地以降の住所・カード情報・パスワードは含まれないとされます。従業員は氏名・社員コード・所属店舗・社内メール・暗号化パスワード。件数は記録数で人数ではありません。11月2日公表のノジマオンライン事案(約700万件)とは別システムで、関連は公表されていません。原因・範囲は調査中、二次被害は未確認です。",
+    "affected": [
+      {
+        "count": 18480000,
+        "unit": "records",
+        "description": "ノジマモバイル会員情報(最大、約)",
+        "source_id": "nojima-mobile-analytics-2026-1"
+      },
+      {
+        "count": 398,
+        "unit": "people",
+        "description": "従業員情報",
+        "source_id": "nojima-mobile-analytics-2026-1"
+      }
+    ],
+    "sources": [
+      "nojima-mobile-analytics-2026-1",
+      "nojima-mobile-analytics-2026-2"
+    ],
+    "verification_note": "ScanNetSecurity(12/23)とビジネス+IT(12/19)本文で、検知・確認・公表日、件数、情報項目、除外項目、11月事案との別事案性を照合。ノジマ公式の12/18付PDFは未取得。"
   }
 ]
