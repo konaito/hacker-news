@@ -23077,5 +23077,88 @@
     "first_seen_at": "2026-12-22",
     "last_verified_at": "2026-12-22",
     "verification_note": "Security NEXT(12/21)本文で件数・項目・期間を確認。共同通信配信(12/14)本文で約2.6万人、約1.9万人のカード下4桁、約99%が2011〜2013年の注文であることが一致。公式原本は未取得、NHKは403で未確認。"
+  },
+  {
+    "published_at": "2026-12-22",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "id": "afb-forit-unauthorized-access-2026",
+    "occurred_at": "2026-12-05",
+    "company": "FORiT",
+    "service": "アフィリエイトサービス「afb」",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "Webサービス",
+    "title": "アフィリエイトサービス「afb」に不正アクセス、パートナー最大約48万件・広告主最大約1万件の情報が漏えいした可能性",
+    "summary": "FORiTは、afbのデータベースへ12月5〜6日に第三者が脆弱性を悪用して不正アクセスし、12月7日に検知したと公表しました。パートナーの氏名・住所・連絡先・口座情報・ログインIDなど一部はダウンロードされた痕跡が確認されています。",
+    "note": "件数は最大値で、パートナー約48万件、広告主約1万件(いずれもレコード単位、人数ではありません)。ハッシュ化パスワードや生年月日などはダウンロード痕跡が未確認ですが漏えいは否定できないとされています。侵入経路は遮断済みで、外部機関による調査を予定し、サービスは継続しています。",
+    "affected": [
+      {
+        "count": 480000,
+        "unit": "records",
+        "description": "漏えいの可能性があるパートナー登録情報(最大値)",
+        "source_id": "afb-forit-unauthorized-access-2026-1"
+      },
+      {
+        "count": 10000,
+        "unit": "records",
+        "description": "漏えいの可能性がある広告主登録情報(最大値)",
+        "source_id": "afb-forit-unauthorized-access-2026-1"
+      }
+    ],
+    "sources": [
+      "afb-forit-unauthorized-access-2026-1",
+      "afb-forit-unauthorized-access-2026-2",
+      "afb-forit-unauthorized-access-2026-3"
+    ],
+    "verification_note": "FORiTの12/10・12/17公式お知らせ本文で、侵入日、検知日、対象項目、最大件数、ダウンロード痕跡の有無を確認(12/17版は件数を記載せず範囲変更なしと説明)。ScanNetSecurity本文とも一致。"
+  },
+  {
+    "published_at": "2026-12-22",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "id": "yazio-analytics-breach-2026",
+    "occurred_at": "2026-11-15",
+    "company": "YAZIO",
+    "service": "栄養・カロリー管理アプリ「YAZIO」",
+    "region": "DE",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "Webサービス",
+    "title": "栄養管理アプリYAZIO、侵害された認証情報で内部分析環境に不正アクセス、メール・氏名・生年月日・身体情報などが対象",
+    "summary": "YAZIOは、2026年11月中旬に侵害された技術的認証情報を使って内部のデータ分析環境へ第三者がアクセスしたと公表しました。メールアドレス、氏名、生年月日、体重・身長・目標、購入・請求情報などが対象となり得ます。",
+    "note": "パスワード、カード番号全桁、銀行口座番号は対象外とされています。CyberInsiderは米テキサス州司法長官への届出に基づき2,650万人と報じていますが、YAZIO自身は人数を公表しておらず、本サイトでは件数として採用していません。Polar連携トークンは無効化されました。",
+    "affected": [],
+    "sources": [
+      "yazio-analytics-breach-2026-1",
+      "yazio-analytics-breach-2026-2"
+    ],
+    "verification_note": "CyberInsider(12/20)とTECHBOOK(12/4)本文で、11月中旬の侵害、認証情報の悪用、対象項目、パスワード・カード全桁非該当、Polar連携遮断を確認。YAZIO公式アドバイザリは403で未取得、SecurityWeekも403。人数は未確認。"
+  },
+  {
+    "published_at": "2026-12-22",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "id": "uk-labour-party-cyber-incident-2026",
+    "occurred_at": null,
+    "company": "英国労働党(Labour Party)",
+    "service": "党員管理・選挙運動用デジタルシステム",
+    "region": "GB",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "政府・公共",
+    "title": "英労働党、デジタルシステムへのサイバーインシデントで一部の党員データにアクセスされたと確認",
+    "summary": "英労働党は党員へのメールで、他のデジタルシステムに保存された「限定的な個人データ」にアクセスされたと認めました。12月11日ごろに選挙運動用ツールがオフラインになり、NCSC、ICO、警察へ報告済みです。",
+    "note": "党の主要な会員・寄付システムと金融情報には不正アクセスはなかったとしています。影響人数、攻撃者、侵入経路は未公表で、2027年1月に詳細を通知する予定です。",
+    "affected": [],
+    "sources": [
+      "uk-labour-party-cyber-incident-2026-1",
+      "uk-labour-party-cyber-incident-2026-2"
+    ],
+    "verification_note": "The Record(12/22)本文で党の声明(限定的な個人データへのアクセス、主要会員・寄付システムは対象外)を確認。ITPro(12/11)本文でツール停止、NCSC支援、ICO通知を確認。発生日・人数は未公表。"
   }
 ]
