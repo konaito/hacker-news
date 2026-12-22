@@ -12912,21 +12912,30 @@
     "company": "Quest Diagnostics",
     "service": "Quanum Lab Services Manager(検査オーダー・結果照会システム)",
     "region": "US",
-    "status": "possible_leak",
-    "display_label": "漏洩の可能性",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
     "category": "医療・ヘルスケア",
-    "title": "米臨床検査大手Quest Diagnosticsで検査オーダー・結果照会システムに不正アクセス、患者記録に接触の可能性、法執行機関に通報",
-    "summary": "Quest Diagnosticsは米SECへの提出書類(Form 8-K)で、一部の顧客が検査の発注や結果照会に使うQuanum LSMシステムへの不正アクセスを10月21日に把握したと開示しました。連邦法執行機関に通報し外部専門家を起用、第三者が一部の患者記録にアクセスしたとみています。The Recordによると、同社は10月22日にこのシステムを停止し、顧客には紙の依頼書を案内しています。",
-    "note": "影響を受けた患者数・情報の種類・侵入経路は調査中で未公表です。8-Kは事業運営への重大な支障はないとしています。攻撃者の犯行声明はThe Record掲載時点で確認されていません。2016年や2019年の過去の事案とは別の事案です。",
-    "affected": [],
+    "title": "米臨床検査大手Quest Diagnosticsの検査オーダー・結果照会システムから約245万人分の患者情報が流出、SSN・検査結果・保険情報を含む",
+    "summary": "Quest Diagnosticsは12月18日付のForm 8-Kで、10月21日に把握したQuanum Lab Services Managerへの不正アクセスにより、第三者が患者情報を取得したと確認し、約245万人へ郵送で通知すると開示しました。情報は人により異なり、氏名・連絡先・性別・生年月日、社会保障番号、検査オーダー・診断コード・結果、医療保険プラン名や会員番号などを含みます。",
+    "note": "約245万人は同社が通知対象とした人数です。The Recordによると、同社は10月にこのシステムを数日間停止し、紙の依頼書で対応しました。8-Kは事業運営への重大な支障はないとしています。The Record掲載時点で犯行声明は確認されていません。",
+    "affected": [
+      {
+        "count": 2450000,
+        "unit": "people",
+        "description": "通知対象の個人(約)",
+        "source_id": "quest-lsm-2026-3"
+      }
+    ],
     "sources": [
       "quest-lsm-2026-1",
-      "quest-lsm-2026-2"
+      "quest-lsm-2026-2",
+      "quest-lsm-2026-3",
+      "quest-lsm-2026-4"
     ],
     "publication_status": "published",
     "first_seen_at": "2026-10-23",
-    "last_verified_at": "2026-10-23",
-    "verification_note": "SEC提出のForm 8-K本文(10月22日付署名、10月21日に把握、患者記録へのアクセスと調査中の範囲)とThe Record本文(10月22日にシステム停止、紙の依頼書、犯行声明なし)で一致を確認。"
+    "last_verified_at": "2026-12-22",
+    "verification_note": "10/23時点の8-KとThe Recordに加え、12/18付の追加8-K本文(約245万人、情報項目、Kroll提供)とThe Record 12/21本文(Quanum LSM、約2.45百万人、SSN・検査情報、10月に数日間停止、犯行声明なし)で一致を確認。"
   },
   {
     "id": "digitalarts-cloud-2026",
@@ -23001,5 +23010,64 @@
       "token-corp-ransomware-2026-3"
     ],
     "verification_note": "ScanNetSecurity(12/22)、ビジネス+IT、NHK(12/10)の本文で、10/27の攻撃、基幹システム暗号化、決算発表延期が一致。NHK本文は有料表示で途中までの確認。個人情報漏えいはScanNetのみの記述で未確定。公式原本は未取得。"
+  },
+  {
+    "id": "eurostar-supplier-app-2026",
+    "published_at": "2026-12-22",
+    "occurred_at": "2026-12-17",
+    "company": "Eurostar",
+    "service": "運行部門が使う外部提供業者のアプリケーション",
+    "region": "GB",
+    "status": "possible_leak",
+    "display_label": "漏えいの可能性",
+    "category": "旅行・交通",
+    "title": "欧州高速鉄道Eurostar、外部委託先のアプリで不正活動を検知、氏名・メール・12月の旅程などが漏えいした可能性",
+    "summary": "Eurostarは12月17日、運行チームが使う外部提供業者のアプリケーションで不正な活動を検知したと明らかにしました。封じ込めと調査を進め、影響を受けた顧客に通知したとしています。氏名、メールアドレス、12月の旅行日・経路・予約番号・座席情報などが対象となり得ます。",
+    "note": "一部の記録には電話番号、生年月日、介助の要望が含まれる可能性があります。決済情報、パスポート情報、パスワードは侵害されていないと同社は説明しています。影響人数と委託先名は未公表です。他の交通関連事案との関連は確認されていません。",
+    "affected": [],
+    "sources": [
+      "eurostar-supplier-app-2026-1",
+      "eurostar-supplier-app-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "verification_note": "The Record(12/21)とDH(AFP配信、12/20)の本文で、12/17検知、委託先アプリ、対象情報、決済・パスポート・パスワード非該当、人数未公表が一致。公式原本は未取得。"
+  },
+  {
+    "id": "lacoste-japan-online-store-2026",
+    "published_at": "2026-12-14",
+    "occurred_at": null,
+    "company": "ラコステ ジャパン",
+    "service": "公式オンラインストア",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "漏えい確認",
+    "category": "EC・小売",
+    "title": "ラコステ ジャパンの公式オンラインストアに不正アクセス、購入者2万6,701人の個人情報が流出、大半は2013年以前の注文",
+    "summary": "ラコステ ジャパンは、12月8日に公式オンラインストアへの第三者による不正アクセスを確認したと公表しました。2011年5月9日から2026年11月1日までの購入者2万6,701人の氏名・住所・電話番号・生年月日・メールアドレスなどが対象で、1万9,612人にはカードの下4桁・ブランド・名義も含まれます。",
+    "note": "Security NEXTによると、対象データの約99%は2011〜2013年の注文です。2025〜2026年の注文8件ではセキュリティコードも流出しました。カード全桁番号・有効期限・パスワードは対象外とされています。個人情報保護委員会等へ報告済みで、対象者へメールで通知しています。",
+    "affected": [
+      {
+        "count": 26701,
+        "unit": "people",
+        "description": "個人情報が閲覧・取得された購入者数",
+        "source_id": "lacoste-japan-online-store-2026-1"
+      },
+      {
+        "count": 19612,
+        "unit": "people",
+        "description": "カード下4桁・ブランド・名義が含まれる購入者数",
+        "source_id": "lacoste-japan-online-store-2026-1"
+      }
+    ],
+    "sources": [
+      "lacoste-japan-online-store-2026-1",
+      "lacoste-japan-online-store-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "verification_note": "Security NEXT(12/21)本文で件数・項目・期間を確認。共同通信配信(12/14)本文で約2.6万人、約1.9万人のカード下4桁、約99%が2011〜2013年の注文であることが一致。公式原本は未取得、NHKは403で未確認。"
   }
 ]
