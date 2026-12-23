@@ -23407,5 +23407,65 @@
     "first_seen_at": "2026-12-23",
     "last_verified_at": "2026-12-23",
     "verification_note": "The Record(12/14)とReuters配信のThe Star(12/12)の本文を確認。委託先の認証情報の悪用、LOTデータの一部への不正アクセスと一部のダウンロード、即時遮断、件数・データ種類が分析中である点を照合。"
+  },
+  {
+    "id": "niigata-heartmatch-2026",
+    "published_at": "2026-12-08",
+    "occurred_at": "2026-12-07",
+    "company": "新潟県(保守事業者:愛媛電算)",
+    "service": "婚活マッチングシステム「ハートマッチにいがた」",
+    "region": "JP",
+    "status": "confirmed_leak",
+    "display_label": "情報流出を確認",
+    "category": "行政・公共",
+    "title": "新潟県の婚活マッチングシステム「ハートマッチにいがた」に不正アクセス、退会者含む会員6,529件の登録情報が漏えい",
+    "summary": "新潟県は12月8日、同県が運営し愛媛電算が保守する「ハートマッチにいがた」のサーバーへの不正アクセスを12月7日に保守事業者が検知し、退会者を含む会員6,529件の登録データが漏えいしたと公表しました。氏名・生年月日・住所・連絡先のほか学歴、職業、年収などが含まれ、プロフィール写真等の画像は含まれないとしています。サービスは停止されています。",
+    "note": "件数は会員登録データの件数(records)で、人数には換算していません。県の第1報の本文で確認しました。検索結果の要旨では12月18日の第3報でサポーター・協力企業担当者の連絡先なども閲覧・漏えいのおそれとされていますが、第3報本文は未確認です。原因・手口は調査中です。",
+    "affected": [
+      {
+        "count": 6529,
+        "unit": "records",
+        "description": "退会者を含む会員登録データの件数。人数には換算しない。",
+        "source_id": "niigata-heartmatch-2026-1"
+      }
+    ],
+    "sources": [
+      "niigata-heartmatch-2026-1",
+      "niigata-heartmatch-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "verification_note": "新潟県の第1報本文(12/8更新)で、12/7検知、6,529件の会員データ漏えい、項目、画像データ非該当、サービス停止を確認。ScanNetSecurity本文も同内容。"
+  },
+  {
+    "id": "guitar-center-2026",
+    "published_at": "2026-12-16",
+    "occurred_at": "2026-11-27",
+    "company": "Guitar Center",
+    "service": "ECシステム(オンライン注文)",
+    "region": "US",
+    "status": "confirmed_leak",
+    "display_label": "情報流出を確認",
+    "category": "小売・EC",
+    "title": "米楽器小売Guitar Center、ECシステムへの攻撃で決済カード情報など約437万人分が流出と州当局に届出",
+    "summary": "Guitar Centerは11月27日に攻撃を検知し、12月16日に州当局へ届け出ました。オレゴン州の届出では影響を受けた人は4,372,397人で、2015年から2026年11月27日までのオンライン注文に関するカード番号、氏名、住所、メール、電話番号、有効期限が対象とされます。セキュリティコードは含まれないものの、カード番号を暗号化する鍵も取得されたと報じられています。",
+    "note": "件数は州当局の届出に基づく人数(people)の報道値です。報道2媒体の本文で確認しましたが、届出書(州当局サイト)の本文は取得できていません。攻撃者の犯行声明や侵入経路は未確認で、Hackreadは侵害データの出所を会社が説明していないとしています。",
+    "affected": [
+      {
+        "count": 4372397,
+        "unit": "people",
+        "description": "オレゴン州司法省への届出で報じられた全体の影響人数。",
+        "source_id": "guitar-center-2026-1"
+      }
+    ],
+    "sources": [
+      "guitar-center-2026-1",
+      "guitar-center-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "verification_note": "The Record(12/22)とHackread(12/21)の本文で、11/27検知、12/16届出、4,372,397人、カード情報の種類、犯行声明なしを照合。州届出書は未取得。"
   }
 ]
