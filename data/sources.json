@@ -9541,13 +9541,6 @@
     "title": "デジタル庁のファイル共有サービスに正規外アクセス、一部ファイルが漏えいした可能性"
   },
   {
-    "id": "1password-github-2026-1",
-    "publisher": "SecurityWeek",
-    "type": "reporting",
-    "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-    "title": "1Password Breach Exposes Customer Data, Internal Source Code"
-  },
-  {
     "id": "1password-github-2026-2",
     "publisher": "The Hacker News",
     "type": "reporting",
@@ -11025,13 +11018,6 @@
     "title": "Cyberattack shuts some Czech interior ministry systems and services"
   },
   {
-    "id": "github-internal-repos-2026-1",
-    "publisher": "SecurityWeek",
-    "type": "reporting",
-    "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-    "title": "GitHub Confirms Customer Data Stolen in May Cyberattack"
-  },
-  {
     "id": "github-internal-repos-2026-2",
     "publisher": "The Next Web",
     "type": "reporting",
@@ -11905,5 +11891,54 @@
     "type": "reporting",
     "url": "https://www.sbbit.jp/article/cont1/189464",
     "title": "ノジマモバイル会員情報の漏えい(ビジネス+IT)"
+  },
+  {
+    "id": "tohan-ehon-2026-1",
+    "publisher": "Security NEXT",
+    "type": "reporting",
+    "url": "https://www.security-next.com/194548",
+    "title": "全国書店ネットワークe-hon、会員情報流出の可能性(Security NEXT)"
+  },
+  {
+    "id": "tohan-ehon-2026-2",
+    "publisher": "ビジネス+IT",
+    "type": "reporting",
+    "url": "https://www.sbbit.jp/article/cont1/189470",
+    "title": "トーハン「e-hon」会員約300万人の情報が漏えいした可能性(ビジネス+IT)"
+  },
+  {
+    "id": "doj-alert-system-2026-1",
+    "publisher": "Cybersecurity Dive",
+    "type": "reporting",
+    "url": "https://cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163",
+    "title": "Justice Department cyberattack hits emergency alert system(Cybersecurity Dive)"
+  },
+  {
+    "id": "doj-alert-system-2026-2",
+    "publisher": "The Hacker News",
+    "type": "reporting",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "title": "Hackers breach U.S. Justice Department emergency alert system(The Hacker News)"
+  },
+  {
+    "id": "github-internal-repos-2026-3",
+    "publisher": "GitHub",
+    "type": "primary",
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "title": "Update on the May 2026 GitHub security incident(GitHub)"
+  },
+  {
+    "id": "1password-github-2026-3",
+    "publisher": "1Password",
+    "type": "primary",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "title": "Security incident root cause and remediation(1Password)"
+  },
+  {
+    "id": "1password-github-2026-4",
+    "publisher": "1Password",
+    "type": "primary",
+    "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+    "title": "Update on November 2026 security incident(1Password)"
   }
 ]

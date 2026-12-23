@@ -130,7 +130,7 @@
   {
     "publication_status": "published",
     "first_seen_at": "2026-12-13",
-    "last_verified_at": "2026-12-13",
+    "last_verified_at": "2026-12-23",
     "id": "github-internal-repos-2026",
     "published_at": "2026-12-11",
     "occurred_at": "2026-05-18",
@@ -145,10 +145,10 @@
     "note": "GitHubは顧客組織・リポジトリ内のデータへの影響はないとしています。GHES更新の署名鍵が複製されたため5月に交換済みで、管理者へ鍵のローテーションを再度呼びかけています。通知した顧客数は非公表です。TeamPCPが5月に犯行を主張し販売を持ちかけていましたが、その主張の真偽は本件の根拠にしていません。",
     "affected": [],
     "sources": [
-      "github-internal-repos-2026-1",
-      "github-internal-repos-2026-2"
+      "github-internal-repos-2026-2",
+      "github-internal-repos-2026-3"
     ],
-    "verification_note": "SecurityWeek(12/11)とThe Next Web本文を確認。約4,300件、5/18の侵害開始、顧客データは限定的で顧客組織内のデータは影響なしという点で一致。GitHub公式ブログ(12/10)は未読。"
+    "verification_note": "GitHub公式ブログ(12/10)とThe Next Webの本文を確認し、約4,300件の複製、5/18のNx Console経由の侵害、5/23封じ込め、顧客組織内データへの影響なし、限定的な顧客情報を裏付け。SecurityWeekは今回403で再確認できず出典から外した。"
   },
   {
     "publication_status": "published",
@@ -19458,7 +19458,7 @@
   {
     "id": "1password-github-2026",
     "published_at": "2026-11-25",
-    "occurred_at": null,
+    "occurred_at": "2026-11-14",
     "company": "1Password",
     "service": "社内GitHubアカウント・バックエンド・CI/CD",
     "region": "海外",
@@ -19466,17 +19466,18 @@
     "display_label": "不正アクセス確認",
     "category": "IT・クラウド",
     "title": "1Password、従業員のGitHubアカウント侵害でソースコードと一部顧客の管理情報にアクセスされたと公表、保管庫は影響なし",
-    "summary": "1Passwordは、従業員の社内GitHubアカウントが侵害され、攻撃者が非公開リポジトリのソースコードやCI/CD、一部顧客のアカウント情報にアクセスしたと公表しました。",
-    "note": "11月19日に調査を開始。顧客保管庫と暗号鍵への不正アクセスの証拠はないと説明。影響を受けた顧客数は非公表で、招待・プロビジョニング・復旧中だった「少数」に個別通知。最初の侵入経路は不明。1Password公式ブログ本体は未確認で、独立2媒体の本文で確認。",
+    "summary": "1Passwordは、従業員の社内GitHubアカウントが侵害され、攻撃者が非公開リポジトリのソースコードやCI/CD、バックエンドの一部ユーザー記録にアクセスしたと公表しました。12月17日の原因報告で、偽の採用面接で開発者の私用PCが侵害され、GitHubトークンが盗まれたことが判明しました。",
+    "note": "11月14日に偽の面接課題が実行され、17日に非公開リポジトリが複製され、19日に悪意あるコードが本番の1サービスに約24分間展開されて米国ホストの2つのDBテーブルの一部行(氏名・メール・公開鍵・SRPパラメータ・一部の招待/復旧メールのトークンなど)が取得されました。暗号化された保管庫は取得されていないとされ、最後の不正アクセスの形跡は11月26日。影響を受けた顧客数は非公表で、CrowdStrikeが調査を検証中です。",
     "affected": [],
     "sources": [
-      "1password-github-2026-1",
-      "1password-github-2026-2"
+      "1password-github-2026-2",
+      "1password-github-2026-3",
+      "1password-github-2026-4"
     ],
     "publication_status": "published",
     "first_seen_at": "2026-11-27",
-    "last_verified_at": "2026-11-27",
-    "verification_note": "SecurityWeekとThe Hacker Newsの本文を確認(両者が1Password発表を引用)。公式本体は未確認。件数は非公表のため記録していない。"
+    "last_verified_at": "2026-12-23",
+    "verification_note": "1Password公式ブログ2本(更新情報と12/17の原因報告)とThe Hacker News(11/26)の本文を確認。SecurityWeekは今回403で再確認できず出典から外した。件数は非公表のため記録していない。"
   },
   {
     "id": "rikisha-easy-rez-2026",
@@ -23299,5 +23300,58 @@
       "nojima-mobile-analytics-2026-2"
     ],
     "verification_note": "ScanNetSecurity(12/23)とビジネス+IT(12/19)本文で、検知・確認・公表日、件数、情報項目、除外項目、11月事案との別事案性を照合。ノジマ公式の12/18付PDFは未取得。"
+  },
+  {
+    "id": "tohan-ehon-2026",
+    "region": "JP",
+    "first_seen_at": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "publication_status": "published",
+    "published_at": "2026-12-18",
+    "occurred_at": "2026-12-14",
+    "company": "トーハン",
+    "service": "全国書店ネットワークe-hon",
+    "status": "possible_leak",
+    "display_label": "漏えいのおそれ",
+    "category": "EC・小売",
+    "title": "トーハンのネット書店「e-hon」に不正アクセス、会員約300万人の情報が書き出された痕跡、サイトは停止中",
+    "summary": "トーハンは、運営するネット書店「全国書店ネットワークe-hon」が不正アクセスを受け、会員約300万人の情報が外部に漏えいした可能性があると12月18日の第2報で公表しました。12月14日10時08分から12時16分の間に不正アクセスがあった、または影響が及んだ可能性があり、会員情報が書き出された痕跡が確認されています。",
+    "note": "漏えいのおそれがあるのは氏名・住所・電話番号・生年月日・性別・メールアドレス・ログイン用パスワードで、カード番号は保持しないため対象外とされています。パスワードの保存方式や原因は未公表で調査中。個人情報保護委員会へ報告済みで、サイトは再開時期未定のまま停止しています。公式発表の原本は未取得で、Security NEXTとビジネス+ITの本文で確認しました。",
+    "affected": [
+      {
+        "count": 3000000,
+        "unit": "people",
+        "description": "e-hon会員(約300万人、漏えいの可能性)",
+        "source_id": "tohan-ehon-2026-2"
+      }
+    ],
+    "sources": [
+      "tohan-ehon-2026-1",
+      "tohan-ehon-2026-2"
+    ],
+    "verification_note": "Security NEXT(12/22)とビジネス+IT(12/20)の本文で、約300万人、12/14の時間帯、書き出し痕跡、漏えいのおそれのある項目が一致。公式原本は未取得。NHK(12/19)は本文の一部のみ確認。"
+  },
+  {
+    "id": "doj-alert-system-2026",
+    "region": "US",
+    "first_seen_at": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "publication_status": "published",
+    "published_at": "2026-12-16",
+    "occurred_at": "2026-12-10",
+    "company": "米国司法省(DOJ)",
+    "service": "連邦職員向け緊急通知システム(旧システム)",
+    "status": "confirmed_access",
+    "display_label": "不正アクセス確認",
+    "category": "官公庁・公共",
+    "title": "米司法省、運用終了予定だった旧システムが攻撃を受けたと認め停止、セキュリティ会社は緊急通知システムのデータが複製されたと説明",
+    "summary": "米司法省の報道官は、廃止予定だった旧システムが攻撃の影響を受け、システムをオフラインにして調査中だと説明しました。Gambit Securityは、12月10日に連邦職員向けの緊急通知システムに侵入され、ユーザー一覧やハッシュ化パスワードのDBなどが複製されたと報告しています。",
+    "note": "司法省が認めたのは旧システムへの影響とオフライン化のみで、システムの詳細・原因・データ流出の有無や件数は公表していません。盗まれたデータの内容(電話番号・テキスト通信など)や攻撃者のAI利用はGambit Securityの説明であり、司法省による確認ではありません。攻撃者は不明で、SOCRadarは別グループが標的リストに載せたが攻撃はしていないとしています。件数は不明です。",
+    "affected": [],
+    "sources": [
+      "doj-alert-system-2026-1",
+      "doj-alert-system-2026-2"
+    ],
+    "verification_note": "Cybersecurity Dive(12/17)とThe Hacker News(12/17)の本文で、司法省報道官の「廃止予定の旧システムが影響を受けた」との説明とオフライン化、12/10の侵入というGambitの説明を確認。司法省の一次発表は未取得。BleepingComputerは403で本文未確認。"
   }
 ]
