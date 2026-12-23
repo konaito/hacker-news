@@ -4973,17 +4973,18 @@
     "category": "IT・クラウド",
     "title": "約1億100万件の楽天会員データ販売との主張、真正性・漏洩元は未確認",
     "summary": "セキュリティ対策Labは、10月4日に楽天会員データと称する販売投稿が犯罪フォーラムに出たと報じました。10月6日のASCIIと10月7日のITmediaの取材に楽天は、情報漏洩の事実やサンプルに該当するアカウントは確認されていないと回答しています。",
-    "note": "約1億100万件は販売者の主張で、実在データの件数や被害人数ではありません。投稿・報道の存在と侵害の確認を区別し、真正性・漏洩元が未確認のためpendingで追跡します。楽天ドライブ事案との関連も未確認です。",
+    "note": "約1億100万件は販売者の主張で、実在データの件数や被害人数ではありません。投稿・報道の存在と侵害の確認を区別し、真正性・漏洩元が未確認のためpendingで追跡します。楽天ドライブ事案との関連も未確認です。 12月6日に産経新聞が同様の販売を報じ、楽天は12月7日に、当該情報が同社会員情報であることや楽天証券の漏えい事案との関連を示す事実は確認されていないと発表しました(ScanNetSecurity 12/14本文で確認)。報道機関への情報提供依頼は未回答とされています。",
     "affected": [],
     "sources": [
       "rakuten-data-sale-claim-2026-1",
       "rakuten-data-sale-claim-2026-2",
-      "rakuten-data-sale-claim-2026-3"
+      "rakuten-data-sale-claim-2026-3",
+      "rakuten-data-sale-claim-2026-4"
     ],
     "publication_status": "pending",
     "first_seen_at": "2026-10-06",
-    "last_verified_at": "2026-10-07",
-    "verification_note": "既存のセキュリティ対策Lab・ASCIIと、新たな10月7日のITmedia記事の全本文を通常HTTPSで確認。会社回答の続報を追加したが、販売データの真正性や漏洩元、侵害の事実を独立して裏付ける記事ではないため非公開・集計対象外を維持。主張件数はaffectedへ入れない。"
+    "last_verified_at": "2026-12-23",
+    "verification_note": "既存のセキュリティ対策Lab・ASCIIと、新たな10月7日のITmedia記事の全本文を通常HTTPSで確認。会社回答の続報を追加したが、販売データの真正性や漏洩元、侵害の事実を独立して裏付ける記事ではないため非公開・集計対象外を維持。主張件数はaffectedへ入れない。 2026-12-23再調査: ScanNetSecurity(12/14)本文で楽天の12/7見解を確認。侵害の事実や真正性の裏付けはなく、pendingを維持。"
   },
   {
     "id": "temairazu-2026",
@@ -23353,5 +23354,35 @@
       "doj-alert-system-2026-2"
     ],
     "verification_note": "Cybersecurity Dive(12/17)とThe Hacker News(12/17)の本文で、司法省報道官の「廃止予定の旧システムが影響を受けた」との説明とオフライン化、12/10の侵入というGambitの説明を確認。司法省の一次発表は未取得。BleepingComputerは403で本文未確認。"
+  },
+  {
+    "id": "jfa-passport-2026",
+    "published_at": "2026-12-09",
+    "occurred_at": "2026-10-17",
+    "company": "日本サッカー協会(JFA)",
+    "service": "公式アプリ「JFA Passport」・JFA ID",
+    "region": "JP",
+    "status": "possible_leak",
+    "display_label": "漏えいのおそれ",
+    "category": "スポーツ",
+    "title": "JFA公式アプリへの不正アクセス、JFA ID会員約250万件に漏えいのおそれ",
+    "summary": "JFAは12月9日の第4報で、10月17日に検知したJFA Passportへの不正アクセスについて、第三者が何らかの方法で入手したアプリの認証情報を使い、JFA IDの会員情報を閲覧・取得できた可能性を否定できないと公表しました。当初の10月22日の第2報では漏えいは未確認としていました。",
+    "note": "対象は約250万件で、アプリ未利用でもJFA IDを持つ会員を含みます。氏名、生年月日、都道府県、KICKOFFの審判・指導者等の登録情報が対象で、アプリ利用者は会員証顔写真や利用履歴なども含まれる可能性があります。クレジットカード情報、メールアドレス、ログインパスワードは含まれません。実際の外部送信や二次被害は確認されておらず、認証情報の窃取時期・経路は不明です。件数は人数ではありません。",
+    "affected": [
+      {
+        "count": 2500000,
+        "unit": "records",
+        "description": "JFA IDの会員情報(約250万件、漏えいのおそれ)",
+        "source_id": "jfa-passport-2026-1"
+      }
+    ],
+    "sources": [
+      "jfa-passport-2026-1",
+      "jfa-passport-2026-2"
+    ],
+    "verification_note": "JFA公式第4報本文とScanNetSecurity(12/23)本文を確認。10/17検知、約250万件、情報項目、カード情報等の除外、漏えい未確認だが否定できない旨、第三者が窃取した認証情報が原因という記述を照合。",
+    "publication_status": "published",
+    "first_seen_at": "2026-12-23",
+    "last_verified_at": "2026-12-23"
   }
 ]
