@@ -23384,5 +23384,28 @@
     "publication_status": "published",
     "first_seen_at": "2026-12-23",
     "last_verified_at": "2026-12-23"
+  },
+  {
+    "id": "lot-claims-provider-2026",
+    "published_at": "2026-12-12",
+    "occurred_at": null,
+    "company": "ポーランド航空グループ(PGL)・LOTポーランド航空",
+    "service": "苦情・補償請求処理の外部委託先",
+    "region": "GLOBAL",
+    "status": "confirmed_leak",
+    "display_label": "情報流出を確認",
+    "category": "運輸・航空",
+    "title": "LOTポーランド航空の親会社PGL、苦情・補償処理の委託先の認証情報が悪用され、同社データの一部が不正に取得されたと公表",
+    "summary": "ポーランド航空グループ(PGL)は12月12日、LOTの旅客からの苦情・補償請求を扱う外部委託先から入手された認証情報を使い、攻撃者がLOTの一部データに不正アクセスし、一部がダウンロードされたと公表しました。セキュリティシステムが検知し、アクセスは直ちに遮断されたとしています。",
+    "note": "委託先名、侵入時期、流出したデータの種類、影響を受けた人数は公表されていません(PGL広報は「分析中」と説明)。PGLの一次発表本文は取得できておらず、報道2媒体の本文で確認しました。",
+    "affected": [],
+    "sources": [
+      "lot-claims-provider-2026-1",
+      "lot-claims-provider-2026-2"
+    ],
+    "publication_status": "published",
+    "first_seen_at": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "verification_note": "The Record(12/14)とReuters配信のThe Star(12/12)の本文を確認。委託先の認証情報の悪用、LOTデータの一部への不正アクセスと一部のダウンロード、即時遮断、件数・データ種類が分析中である点を照合。"
   }
 ]
